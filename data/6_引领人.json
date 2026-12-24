@@ -1,0 +1,891 @@
+{
+  "categoryId": "cat6",
+  "category": "2025长期证引领人",
+  "shortName": "引领人",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 17,
+    "judge": 31,
+    "total": 48
+  },
+  "questions": [
+    {
+      "id": "cat6-s-001",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "办证中心对申办单位提供引领人资料的完整性进行审核后，申办人员需要向（　　）(2025)",
+      "options": {
+        "A": "办证中心预约培训及考核",
+        "B": "运控中心预约培训及考核",
+        "C": "安检护卫部预约培训及考核",
+        "D": "飞行区管理部预约培训及考核"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-002",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人需持有白云机场(　　），并通过相关考核。(2025)",
+      "options": {
+        "A": "控制区长期通行证",
+        "B": "控制区驾驶证",
+        "C": "员工证",
+        "D": "控制区一次性（临时）通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-003",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人职责的是：( )(2025)",
+      "options": {
+        "A": "全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。",
+        "B": "为被引领人介绍应急逃生通道及员工通道位置，随后任由其自行在控制区内活动。",
+        "C": "引领被引领人通过员工通道后，返回岗位继续工作。",
+        "D": "带领被引领人进入控制区后,让其他不具备引领资格的同事陪同"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-004",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人需要满足的要求是( )(2025)",
+      "options": {
+        "A": "思想觉悟高、责任意识强，熟悉白云机场生产运营环境",
+        "B": "未办理控制区通行证",
+        "C": "不熟悉白云机场生产运营环境，但业务能力强",
+        "D": "具有控制区驾驶证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-005",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如果引领人（　　），引领人将会被扣分。(2025)",
+      "options": {
+        "A": "未对被引领人全程引领的",
+        "B": "未对被引领人提供饮用水的",
+        "C": "未对被引领人播放企业宣传片",
+        "D": "未对被引领人进行驾驶资格审查"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-006",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人员职责的是：( )(2025)",
+      "options": {
+        "A": "无条件的配合被引领人工作,如被引领人需要超过其授权区域进入其他控制区域,应当为其开启门禁给予通行。",
+        "B": "提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，须及时制止并上报。",
+        "C": "协助被引领人携带未经申报的限制物品进入控制区",
+        "D": "陪同被引领人开展与工作无关的活动。"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-007",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入未授权区域",
+        "C": "带领被引领人进入授权区域",
+        "D": "带领被引领人前往吸烟区吸烟的"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-008",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证，申办单位需（ ）。(2025)",
+      "options": {
+        "A": "控制区通行证持有人可以不按照白云机场规定在控制区内开展相关作业",
+        "B": "指定持有控制区长、短期通行证的人进行引领",
+        "C": "要求机场股份公司安检护卫部派人全程引领",
+        "D": "要求专办员提前与机场股份公司安检护卫部报备"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-009",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申办单位应当向（　　） 提出引领人资质申请(2025)",
+      "options": {
+        "A": "飞行区管理部",
+        "B": "地勤公司",
+        "C": "办证中心",
+        "D": "运控中心"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-010",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证的，( )(2025)",
+      "options": {
+        "A": "被引领人可随意在控制区内走动",
+        "B": "引领人无需对被引领人的行为负责",
+        "C": "引领人应对被引领人的行为负责",
+        "D": "引领人带领被引领人进入员工通道后任务就完成了"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-011",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人有以下情况之一的，将被扣分（　　）(2025)",
+      "options": {
+        "A": "全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。",
+        "B": "提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，需及时制止并上报。",
+        "C": "被引领人逾期滞留控制区的。",
+        "D": "被引领人按时离开控制区的；"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-012",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入授权区域",
+        "C": "带领被引领人前往吸烟区吸烟的",
+        "D": "带领未穿反光衣的被引领人前往未授权的机坪区域走动。"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-013",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如果（　　），引领人将被扣分。(2025)",
+      "options": {
+        "A": "引领人在控制区内从事与申办事由无关的活动",
+        "B": "引领人未对被引领人全程引领的",
+        "C": "被引领人逾期滞留控制区的",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-014",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为，会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入授权区域",
+        "C": "带领被引领人前往吸烟区吸烟的",
+        "D": "带领带了草帽的被引领人前往未授权的机坪区域走动，导致航空器发动机吸入草帽的。"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-015",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未履行监督责任导致( )，引领人将会被扣分。(2025)",
+      "options": {
+        "A": "旅客延误",
+        "B": "员工查验通道排队",
+        "C": "影响其他工作人员正常工作",
+        "D": "发生控制区不安全事件的"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-016",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人职责的是：( )(2025)",
+      "options": {
+        "A": "引领人所在单位负责人对被引领人员的行为负责",
+        "B": "引领人视情况对被引领人的行为负责",
+        "C": "引领人不对被引领人的任何行为负责",
+        "D": "引领人应对被引领人违反控制区内相关规定的行为负责"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-017",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持有区域1、2、3、4的引领人可以引领持有区域1、2、3、4的被引领人，前往（ ）。(2025)",
+      "options": {
+        "A": "T1航站楼的1、2、3、4区域",
+        "B": "T2航站楼的1、2、3、4区域",
+        "C": "T3航站楼的1、2、3、4区域",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-j-001",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域1、2、3、4的引领人可以引领持有区域1、2、3、4的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-002",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人可以为被引领人涂改控制区通行证有效期。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-003",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人将被引领人带入授权区域开展工作后，可以暂时离开，直到被引领人需要离开控制区时再陪同离开。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-004",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人需要提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，不必及时制止及上报。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-005",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人可以不需要持有白云机场控制区长期通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-006",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人的职责是告知被引领人其授权的通行区域，并留下联系方式，保持通信顺畅，然后让其自行前往授权区域开展工作。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-007",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域6、7、0的引领人可以带领持有区域6、7的被引领人进入飞机客舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-008",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域0授权的被引领人上客货舱区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-009",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“2”授权的被引领人进入国际出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-010",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人的职责是全程引领，保证被引领人在申请区域内活动，确保被引领人不从事与申办事由无关的其他活动。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-011",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "被引领人发生的违规行为会同时被视为引领人的违规行为，一并纳入考核记分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-012",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“4”授权的被引领人上国际到达开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-013",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证，申办单位需指定持有控制区长、短期通行证的人员进行引领，引领人应对被引领人的行为负责。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-014",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“4”授权的被引领人上国内行李提取区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-015",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人需要全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-016",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "被引领人在控制区内非吸烟区吸烟的，引领人会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-017",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“3”授权的被引领人上国际到达厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-018",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域8授权的被引领人上维修库区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-019",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域7授权的被引领人上跑道开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-020",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域6、7、0的引领人不可以申请引领持有区域8、9的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-021",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“1”授权的被引领人上国内出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-022",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“5”授权的被引领人上行李分拣区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-023",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“2”授权的被引领人上国际出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-024",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "不得让被引领人逾期滞留控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-025",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域9授权的被引领人上货运库区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-026",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人将被引领人领入控制区后，被引领人可自行在控制区内活动，无需引领人陪同。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-027",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在进出控制区时需有一次性（临时）通行证上注明的引领人引领。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-028",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在控制区内活动时，必须由一次性（临时）通行证上注明的引领人全程陪同。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-029",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证进入机场控制区，必须有引领人引领方能进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-030",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在控制区内的行为由引领人负责。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-031",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域1、4、0的引领人不可以申请引领持有区域2、3的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "categoryId": "cat2",
+  "category": "2025长期证2通行证的培训考核",
+  "shortName": "通行证的培训考核",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 8,
+    "judge": 15,
+    "total": 23
+  },
+  "questions": [
+    {
+      "id": "cat2-s-001",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下哪种情况需要参加通行证的考试的。（ ）（2025）",
+      "options": {
+        "A": "新增机坪区域",
+        "B": "新增跑滑区域",
+        "C": "遗失证件需要补办的",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-002",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申请控制区长期通行证的人员通识培训工作由（ ）负责。（2025）",
+      "options": {
+        "A": "申办人所在单位",
+        "B": "申办人本人",
+        "C": "办证中心",
+        "D": "局方"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-003",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证的考试可通过（ ）微信公众号申请预约。（2025）",
+      "options": {
+        "A": "白云机场员工服务中心",
+        "B": "白云机场安全之家",
+        "C": "白云机场控制区通行证管理平台",
+        "D": "白云机场微学堂"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-004",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "累计（ ）次缺考需要重新按照流程预约考试。（2025）",
+      "options": {
+        "A": "一",
+        "B": "两",
+        "C": "三",
+        "D": "四"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-005",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申请控制区通行证的人员必须 ( )。（2025）",
+      "options": {
+        "A": "接受必要安全培训",
+        "B": "接受体检",
+        "C": "具备机动车驾驶证",
+        "D": "具有中华人民共和国国籍"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-006",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申办控制区通行证的人员需要通过（ ）的统一考试。（2025）",
+      "options": {
+        "A": "白云机场办证中心",
+        "B": "培训单位",
+        "C": "用人单位",
+        "D": "指定部门"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-007",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如未按时参加考试，则被记一次（ ）。（2025）",
+      "options": {
+        "A": "病假",
+        "B": "缺考",
+        "C": "事假",
+        "D": "公差"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-008",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "每次申请考试后，需要在（ ） 内完成。（2025）",
+      "options": {
+        "A": "一周",
+        "B": "两周",
+        "C": "三周",
+        "D": "一个月"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat2-j-001",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办人员不得在考开始后，进行网上取消。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-002",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证申请人必须接受相关安全培训，并通过考核后，方可获得证件。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-003",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试需要携带本人驾驶证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-004",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试作弊者，将取消考试资格，半年内不得再次申办。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-005",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员需要增加机坪区域、跑滑区域必须参加通行证的考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-006",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证申请任何区域都是根据同一个题库进行考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-007",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通行证考试可通过微信公众号“白云机场控制区通行证管理平台”申请预约。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-008",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试预约后如不能按时参加考试的，可有两次取消预约的机会。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-009",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申请办理短期控制区通行证人员不需要通过白云机场办证中心的统一考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-010",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办单位要对通行证持有人员定期进行复训。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-011",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办通行证逾期不参加考试的需要重新提交办证申请。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-012",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "冒用他人证件进行考试的，将取消考试资格及证件办理资格。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-013",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "每次申办通行证需在申请通过后两个月内完成考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-014",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "参加考试时不得夹带任何与考试有关的资料。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-015",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "累计两次缺考或者两次考试不通过，需重新按照流程预约考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}

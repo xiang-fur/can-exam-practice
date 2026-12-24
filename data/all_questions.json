@@ -1,0 +1,5333 @@
+{
+  "title": "2025白云机场长期证考试题库",
+  "subject": "长期证新办考试",
+  "totalCounts": {
+    "single": 113,
+    "judge": 179,
+    "total": 292
+  },
+  "questions": [
+    {
+      "id": "cat1-s-001",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "人员通行证的版面不包含（ ）内容。(2025)",
+      "options": {
+        "A": "持证人近期免冠照片",
+        "B": "持证人姓名",
+        "C": "持证人身份证号码",
+        "D": "持证人单位"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-002",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【1】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国际到达厅",
+        "D": "航站楼国内出发/达到厅"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-003",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【2】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内出发（到达）厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国内到达厅",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-004",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【3】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国际到达厅",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-005",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【4】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内出发（到达）厅",
+        "B": "航站楼国内行李提取区",
+        "C": "航站楼航站楼",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-006",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【5】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼行李分拣（装卸）区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-007",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【6】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼行李分拣（装卸）区",
+        "B": "航站楼国内行李提取区",
+        "C": "航站楼国内出发厅",
+        "D": "机坪"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-008",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【7】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "机坪",
+        "B": "跑滑区",
+        "C": "维修库区",
+        "D": "货运库区"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-009",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【8】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼行李分拣（装卸）区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-010",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【9】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航站楼国内出发厅",
+        "C": "货运库区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-011",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【0】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航空器客（货）舱",
+        "C": "货运库区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-012",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "人员通行证的版面包含（ ）内容。(2025)",
+      "options": {
+        "A": "允许进入的控制区",
+        "B": "有效起止日期",
+        "C": "证件编号",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-013",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证按照使用对象分为（ ）和车辆通行证。(2025)",
+      "options": {
+        "A": "人员通行证",
+        "B": "特种通行证",
+        "C": "通用通行证",
+        "D": "贵宾通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-014",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要进入机场控制区的，应当（ ）。(2025)",
+      "options": {
+        "A": "申办通行证",
+        "B": "借用他人通行证",
+        "C": "涂改他人通行证",
+        "D": "仿造他人通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-015",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证必须以（ ）名义申办。(2025)",
+      "options": {
+        "A": "个人",
+        "B": "家庭",
+        "C": "单位",
+        "D": "单位领导"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-016",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证是指通过相关培训考核后发放给在控制区内的（ ）人员的有效凭证。(2025)",
+      "options": {
+        "A": "旅游",
+        "B": "工作",
+        "C": "坐飞机",
+        "D": "购物"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-j-001",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中包含持证人单位。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-002",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中包含允许进入的控制区域。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-003",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中不包含近期免冠照片。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-004",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证，需要有引领人引领。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-005",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期通行证最长可办理3年期有效证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-006",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上有“6”区，可以进入行李分拣区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-007",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上没有“5”区，不得进入行李分拣区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-008",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "提供虚假身份资料、背景审查资料等，不予办理通行证，并依法追究相关人员及单位的法律责任。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-009",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "背景调查不符合民用航空要求规定的，不予办理通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-010",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上的区域代码“0”，代表持证人可以进入航空器客（货）舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-011",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【2】”的机场工作人员，仅能进入T1的国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-012",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【1】”的机场工作人员，可以正常进入T1、T2、T3的国内出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-013",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【1】”的机场工作人员，仅能进入T1的国际出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-014",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【0】”，代表的是跑滑区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-015",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【0】”，代表的是航空器客（货）舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-016",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【9】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-017",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【9】”，代表的是货运库区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-018",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【8】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-019",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【8】”，代表的是维修库区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-020",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【7】”，代表的是航站楼国内出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-021",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【7】”，代表的是跑滑区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-022",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【6】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-023",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【6】”，代表的是机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-024",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【5】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-025",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【5】”，代表的是航站楼行李分拣（装卸）区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-026",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【4】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-027",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【4】”，代表的是航站楼国内行李提取区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-028",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【3】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-029",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【3】”，代表的是航站楼国际出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-030",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【2】”，代表的是航站楼国际出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-031",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【2】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-032",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【1】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-033",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【1】”，代表的是航站楼国内出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-034",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域6、7、8、9，可以入飞机客舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-035",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域1、2、3、4，可以进入机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-036",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域6、7、8、9、0，可以进入机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-037",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "需要在白云机场控制区工作的人员可以直接进入机场控制区，无需办理控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-s-001",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下哪种情况需要参加通行证的考试的。（ ）（2025）",
+      "options": {
+        "A": "新增机坪区域",
+        "B": "新增跑滑区域",
+        "C": "遗失证件需要补办的",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-002",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申请控制区长期通行证的人员通识培训工作由（ ）负责。（2025）",
+      "options": {
+        "A": "申办人所在单位",
+        "B": "申办人本人",
+        "C": "办证中心",
+        "D": "局方"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-003",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证的考试可通过（ ）微信公众号申请预约。（2025）",
+      "options": {
+        "A": "白云机场员工服务中心",
+        "B": "白云机场安全之家",
+        "C": "白云机场控制区通行证管理平台",
+        "D": "白云机场微学堂"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-004",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "累计（ ）次缺考需要重新按照流程预约考试。（2025）",
+      "options": {
+        "A": "一",
+        "B": "两",
+        "C": "三",
+        "D": "四"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-005",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申请控制区通行证的人员必须 ( )。（2025）",
+      "options": {
+        "A": "接受必要安全培训",
+        "B": "接受体检",
+        "C": "具备机动车驾驶证",
+        "D": "具有中华人民共和国国籍"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-006",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申办控制区通行证的人员需要通过（ ）的统一考试。（2025）",
+      "options": {
+        "A": "白云机场办证中心",
+        "B": "培训单位",
+        "C": "用人单位",
+        "D": "指定部门"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-007",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如未按时参加考试，则被记一次（ ）。（2025）",
+      "options": {
+        "A": "病假",
+        "B": "缺考",
+        "C": "事假",
+        "D": "公差"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat2-s-008",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "每次申请考试后，需要在（ ） 内完成。（2025）",
+      "options": {
+        "A": "一周",
+        "B": "两周",
+        "C": "三周",
+        "D": "一个月"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat2-j-001",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办人员不得在考开始后，进行网上取消。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-002",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证申请人必须接受相关安全培训，并通过考核后，方可获得证件。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-003",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试需要携带本人驾驶证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-004",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试作弊者，将取消考试资格，半年内不得再次申办。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-005",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员需要增加机坪区域、跑滑区域必须参加通行证的考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-006",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证申请任何区域都是根据同一个题库进行考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-007",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通行证考试可通过微信公众号“白云机场控制区通行证管理平台”申请预约。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-008",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "考试预约后如不能按时参加考试的，可有两次取消预约的机会。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-009",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申请办理短期控制区通行证人员不需要通过白云机场办证中心的统一考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-010",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办单位要对通行证持有人员定期进行复训。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-011",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "申办通行证逾期不参加考试的需要重新提交办证申请。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-012",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "冒用他人证件进行考试的，将取消考试资格及证件办理资格。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-013",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "每次申办通行证需在申请通过后两个月内完成考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-014",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "参加考试时不得夹带任何与考试有关的资料。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat2-j-015",
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "累计两次缺考或者两次考试不通过，需重新按照流程预约考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-s-001",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证持有人应配合安全检查，( )随身携带的物品接受X光机扫描检查。（2025）",
+      "options": {
+        "A": "不取出",
+        "B": "主动取出",
+        "C": "等检查出来了才取出",
+        "D": "看心情决定是否取出"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-002",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证持证人进入机场控制区需遵守以下哪条规定( )（2025）",
+      "options": {
+        "A": "必须按通行证授权区域通行",
+        "B": "必须随身携带笔记本",
+        "C": "必须由上司陪同进入控制区",
+        "D": "必须定期接受身体检查"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-003",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入行李分拣区需经（ ）人员检查通行证，确认无误后方可进入。（2025）",
+      "options": {
+        "A": "值班",
+        "B": "安检",
+        "C": "航管",
+        "D": "运行"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-004",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员进出控制区时必须由（ ）全程陪同。（2025）",
+      "options": {
+        "A": "单位负责人",
+        "B": "引领人",
+        "C": "空防联络人",
+        "D": "亲属"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-005",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下证件办理和使用的违规行为，不包括（ ）。（2025）",
+      "options": {
+        "A": "伪造或涂改申办材料",
+        "B": "通行证未及时注销和上交",
+        "C": "为无关人员申办通行证",
+        "D": "通行证及时注销和上交"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-006",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入行李分拣区时，可以（ ）（2025）",
+      "options": {
+        "A": "行走在行车道上",
+        "B": "不佩戴控制区通行证",
+        "C": "吸烟",
+        "D": "配合安检人员检查"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-007",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "接受安全检查时，如佩戴有色眼镜、围巾、厚重的外套和鞋子，应( )。（2025）",
+      "options": {
+        "A": "无需检查",
+        "B": "过机检查",
+        "C": "传递给隔离区内人员",
+        "D": "要求安检人员放行"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-008",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "利用信息化手段入侵控制区通行通道",
+        "B": "违规使用应急通道进出控制区",
+        "C": "未经授权使用密码打开控制区通行通道",
+        "D": "经授权使用密码打开控制区通行通道"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-009",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下违反控制区通行证管理规定的行为是（ ）。（2025）",
+      "options": {
+        "A": "通过门禁通道后必须及时关闭",
+        "B": "进入机场控制区必须接受查验",
+        "C": "多人同时通过门禁的，只需一人刷卡验证",
+        "D": "进入控制区必须佩戴控制区通行证"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-010",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "严禁帮助旅客携带的物品包括（ ）。（2025）",
+      "options": {
+        "A": "外币现钞",
+        "B": "保温杯",
+        "C": "电脑",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-011",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入机场控制区前必须接受安全检查，需正确佩戴控制区通行证件，禁止( )。（2025）",
+      "options": {
+        "A": "冒用他人证件",
+        "B": "强行进入",
+        "C": "不带证件进入",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-012",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为错误的是（ ）。（2025）",
+      "options": {
+        "A": "送旅客到达机场",
+        "B": "送旅客进入客舱",
+        "C": "回答旅客问题",
+        "D": "送旅客到达安检"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-013",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入行李分拣区的工作人员必须遵守以下规定，（ ）。（2025）",
+      "options": {
+        "A": "具备相应的安全知识、熟悉行李分拣区环境",
+        "B": "不得与机动车抢道",
+        "C": "不得乱扔垃圾杂物",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-014",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "行李分拣区应急逃生时应注意（ ）（2025）",
+      "options": {
+        "A": "必要时戴好防烟面罩",
+        "B": "不得乘坐电梯",
+        "C": "按应急疏散路线撤离",
+        "D": "以上都正确。"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-015",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证有（ ）区的人员，在保障作业期间可以进入航空器。（2025）",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "0"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-016",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入行李分拣区，非作业人员 （ ）（2025）",
+      "options": {
+        "A": "不得触碰行李",
+        "B": "可操控行李系统",
+        "C": "可随意搬移行李",
+        "D": "可随意打开行李"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-017",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证上区域5可以进入（ ）（2025）",
+      "options": {
+        "A": "行李分拣区",
+        "B": "出发厅",
+        "C": "到达厅",
+        "D": "跑道"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-018",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经相关规定的申请，禁止携带的物品包括（ ）。（2025）",
+      "options": {
+        "A": "枪支弹药",
+        "B": "管制刀具",
+        "C": "警械",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-019",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下说法正确的是（ ）。（2025）",
+      "options": {
+        "A": "通行证有“1”区的人员，在保障作业期间可以进入航空器。",
+        "B": "通行证有“2”区的人员，在保障作业期间可以进入航空器。",
+        "C": "通行证有“0”区的人员，在保障作业期间可以进入航空器。",
+        "D": "通行证有“8”区的人员，在保障作业期间可以进入航空器。"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-020",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "故意损坏通行证",
+        "B": "将通行证借予他（她）人使用",
+        "C": "在通行证有效期内使用",
+        "D": "进入与本单位生产保障无关的航空器"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-021",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "故意涂改通行证",
+        "B": "遗失通行证未及时报告",
+        "C": "引领人未全程陪同持临时通行证人员",
+        "D": "进入控制区接受查验"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-022",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入航空器客舱的工作人员在完成工作后（ ）。（2025）",
+      "options": {
+        "A": "可以留在客舱内休息",
+        "B": "可以参观驾驶舱",
+        "C": "应当离开",
+        "D": "可以扳动机上设备"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-023",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "对于需要临时接待人员进入机场控制区的,接待单位可以( ) 。（2025）",
+      "options": {
+        "A": "凭身份证进入",
+        "B": "为其申请一次性（临时）通行证,并由具备引领人资格的控制区通行证持证人员全程陪同",
+        "C": "书面向安全检查通道口值班人员提出申请, 并由具备引领人资格的控制区通行证持证人员全程陪同",
+        "D": "无需申请,直接进入"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-024",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "下列哪些物品未经批准禁止带入控制区( )（2025）",
+      "options": {
+        "A": "管制刀具",
+        "B": "火种",
+        "C": "易燃易爆物品",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-025",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证持证人禁止以下哪些行为( )（2025）",
+      "options": {
+        "A": "涂改通行证",
+        "B": "冒用他人通行证",
+        "C": "将通行证转借他人使用",
+        "D": "以上行为都禁止"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-026",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人员，在通行证遗失后，需在（ ）内向本单位和办证中心上报。（2025）",
+      "options": {
+        "A": "一周",
+        "B": "立即",
+        "C": "一个月",
+        "D": "三个月"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-027",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "临时进入机场控制区的，可以 ( )。（2025）",
+      "options": {
+        "A": "借用他人证件",
+        "B": "涂改他人证件",
+        "C": "从无人值守的位置进入控制区",
+        "D": "由接待单位申请一次性（临时）通行证"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-028",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "继续使用超过期限的通行证",
+        "B": "在通行证授权通行区域内使用",
+        "C": "不接受安检人员检查",
+        "D": "不按规定佩戴通行证"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-029",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证持有人在什么情况下可以凭通行证进入航空器客舱。（ ）（2025）",
+      "options": {
+        "A": "有航班保障任务时",
+        "B": "送亲戚朋友坐飞机时",
+        "C": "非航班保障期间",
+        "D": "好奇参观"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-030",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人员通行证上没有（ ）区，不得进入行李分拣区。（2025）",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-031",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "严禁利用工作之便采取的行为包括（ ）。（2025）",
+      "options": {
+        "A": "直接将未办理入境手续的旅客及行李带出控制区",
+        "B": "参与走私活动",
+        "C": "拿取机上用品",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-032",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "在接受安全检查时应当( )。（2025）",
+      "options": {
+        "A": "遵守现场秩序",
+        "B": "大吵大闹",
+        "C": "堵塞安检通道",
+        "D": "起哄"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-033",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "强制注销证件后，（ ）内不得再次申请办理通行证。（2025）",
+      "options": {
+        "A": "一个月",
+        "B": "三个月",
+        "C": "六个月",
+        "D": "十二个月"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-034",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人员在控制区范围内必须在胸前显著位置佩戴（ ），自觉接受通行证违规纠察人员的查验和管理。（2025）",
+      "options": {
+        "A": "护照",
+        "B": "驾驶证",
+        "C": "身份证",
+        "D": "控制区通行证"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-035",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进入控制区时，必须持有效通行证件，哪些情况安检人员有权拒绝进入隔离区？（ ）（2025）",
+      "options": {
+        "A": "涂改证件",
+        "B": "故意遮挡证件信息",
+        "C": "证件信息模糊不清无法辨认",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-036",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人员以旅客身份乘坐航班时，应当按照（ ）流程通行。（2025）",
+      "options": {
+        "A": "旅客",
+        "B": "工作人员",
+        "C": "空勤人员",
+        "D": "贵宾"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-037",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "（ ）不得超出划定的作业区作业。（2025）",
+      "options": {
+        "A": "人员",
+        "B": "设备",
+        "C": "车辆",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-038",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人存在调离、退休、停职、辞职、辞退、开除、违法犯罪等情况，应当（ ）通行证。（2025）",
+      "options": {
+        "A": "收回",
+        "B": "继续使用",
+        "C": "保留",
+        "D": "转借"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-039",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持证人员进入机场控制区必须接受（ ）的检查。（2025）",
+      "options": {
+        "A": "安全检查人员",
+        "B": "办证人员",
+        "C": "专办员",
+        "D": "引领人"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-040",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "在安全检查过程中，安检人员未示意检查完毕前,( )拿取随身物品。（2025）",
+      "options": {
+        "A": "不得",
+        "B": "可以",
+        "C": "允许",
+        "D": "随意"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-041",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "多人同时使用门禁通道时，每人逐一在读卡器上验证通过",
+        "B": "通过门禁通道后未及时锁闭门",
+        "C": "本人不刷卡验证尾随他人进入控制区通行通道",
+        "D": "破坏控制区通行通道门进入未授权区域"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-042",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持控制区通行证人员进入机场控制区，无需批准可携带（ ）（2025）",
+      "options": {
+        "A": "水杯",
+        "B": "裁纸刀",
+        "C": "烟花",
+        "D": "打火机"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat3-s-043",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经允许，以下行为正确的是（ ）。（2025）",
+      "options": {
+        "A": "触碰航空器",
+        "B": "进入航空器",
+        "C": "移动航空器",
+        "D": "远离航空器"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat3-j-001",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证持证人应自觉服从管理，主动接受现场执勤人员的查验，严禁转借、冒用他人证件，严禁制作、使用伪造证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-002",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁利用控制区通行证的便利，逃避安全检查或携带违禁物品进入控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-003",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入行李分拣区的工作人员必须具备相应的安全知识、熟悉行李分拣区环境。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-004",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "多人同时通过有门禁验证的通道时，可一人刷卡验证后，一起通过。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-005",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区可随身携带打火机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-006",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "只要没有人发现，控制区通行证持证人员可以在控制区内未授权的区域随意通行。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-007",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持控制区通行证的人员进入机场控制区，不须接受安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-008",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入航空器客舱后不得随意扳动机舱设备。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-009",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通行证持证人员不得在没有保障任务的情况下进入机舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-010",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证持证人员开启门禁时如果发现门体损坏或无法正常关闭，应当立即将情况通报门禁管理部门。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-011",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人无需全程陪同持一次性（临时）通行证人员在机场控制区范围内工作。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-012",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领他人在机场控制区活动期间，应严格履行监督职责，使被引领人的行为和安全处于受控状态。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-013",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "乘坐航班可凭控制区通行证登机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-014",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性(临时)证件违规行为记分记入引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-015",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证持有人因工作调动的，如果新单位所需通行区域不变，可以继续使用原证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-016",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "不得涂污、更改、损坏控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-017",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证持证人员可以利用证件的便利，陪同亲戚或朋友进入控制区并送上飞机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-018",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上有“0”区，必须获得航空器营运人代表同意后方可进入航空器客舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-019",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区必须按规定佩戴控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-020",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有6区的非行李分拣区工作人员可进入行李分拣区，但不得影响行李分拣区正常工作。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-021",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员，在遗失通行证后，无需向办证中心报失。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-022",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区的工作人员，无需接受人身安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-023",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "为避免个人信息泄露，进入控制区后无需继续在胸前佩戴控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-024",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在行李分拣区作业的工作人员应当注意避让车辆。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-025",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "离职时，可以不交回控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-026",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "登机桥活动端在靠接或撤离航空器期间，除登机桥操作员外，其他人员禁止进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-027",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上有“0”区，可进入航空器客舱送人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-028",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入行李分拣区的所有车辆及设备均要通过安检人员的严格检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-029",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员以旅客身份乘坐航班时，应当按照旅客流程通行。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-030",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区后可以不佩戴通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-031",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "可不经申请携带管制刀具进入机场控制区域。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-032",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员接受安全检查时，如对安检员有干扰、阻挠、辱骂推搡等行为的，安检员有权请求移送机场派出所处理。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-033",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员进入控制区范围内必须将通行证佩戴在胸前显著位置。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-034",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在接受安全检查时，可以拒绝随身物品过机器检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-035",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区的持证人及随身携带的物品必须接受安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-036",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员因调离、退休、停职、辞职、辞退、开除、违法犯罪等原因，需交回通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-037",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁藏匿违禁物品进入机场控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-038",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通过控制区通行通道时，应确保门禁正常关闭后方可离开，防止他人未通过验证尾随进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-039",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如遗失控制区通行证，应当在立即向本单位和办证中心报失。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-040",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证可借予他人使用。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-041",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁利用控制区通行证的便利，做出违反边检、海关等联检单位有关规定的行为。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-042",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入航空器客舱后可随意拿取机上用品。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-043",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通过有门禁验证的通道时，可以尾随他人进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-044",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "可以利用工作之便帮助旅客捎、买、带物品进入机场控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-045",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "因工作需要，根据相关规定进行申请，经相关管理部门批准后，方可携带刀具及火种进入机场控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-046",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇多人同时通过控制区通行通道时，门禁处于打开状态时，可由一人刷卡，其余人连续通过。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-047",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "不得将控制区通行证借予他人使用。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-048",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "可以利用工作之便，帮助旅客携带外币现钞。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-049",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上没有“0”区，不得进入航空器。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-050",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入控制区人员应主动出示机场控制区通行证，并接受安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-051",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入控制区都必须接受安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-052",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证超过有效期仍可继续使用。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-053",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "通过工作人员通道时，应该逐一刷卡通过，并配合安全检查。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-054",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上有“0”区，无需批准，可随意进入航空器驾驶舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-055",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在行李分拣区内，有行人专用通道的区域，按规定的通道行走。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat3-j-056",
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入机场控制区的通行证必须在有效期限内。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-s-001",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人违规的处置不包括（ ）。（2025）",
+      "options": {
+        "A": "暂停通行权限",
+        "B": "注销通行证",
+        "C": "列入严重违规失信人员名单",
+        "D": "行政罚款"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-002",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "记分周期内，通行证个人记分累计达到12分的，收回当事人证件，（ ）个月内不得再次申办。（2025）",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "6",
+        "D": "12"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-003",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人通行证有效期为半年的，则记分总分为（ ）（2025）",
+      "options": {
+        "A": "12分",
+        "B": "10分",
+        "C": "9分",
+        "D": "6分"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-004",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证个人记分累计达到9分的，暂停证件通行权限（ ）个工作日，并接受培训和考核。（2025）",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "30"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-005",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人记分凡触犯单项12分的违规条款，直接注销证件，并（ ）。（2025）",
+      "options": {
+        "A": "立即提交办证申请",
+        "B": "需要重新预约考试",
+        "C": "列入严重违规失信人员名单",
+        "D": "永久不能再次申请"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-006",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人长期通行证记分总分为（ ）。（2025）",
+      "options": {
+        "A": "12分",
+        "B": "16分",
+        "C": "20分",
+        "D": "24分"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-007",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "一次性(临时)通行证违规行为记分记入（ ）。（2025）",
+      "options": {
+        "A": "引领人",
+        "B": "办证人",
+        "C": "专办员",
+        "D": "申请人本人"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-008",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人记分周期内累计记分未到达处置分数的，进入下一个记分周期，上一个周期的记分（ ）。（2025）",
+      "options": {
+        "A": "累积",
+        "B": "清零",
+        "C": "叠加",
+        "D": "汇总"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-009",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "违规记分处置分为对（ ）的处置和对单位的处置。（2025）",
+      "options": {
+        "A": "原单位",
+        "B": "个人",
+        "C": "原公司",
+        "D": "法人"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-010",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证个人记分累计达到6分的，暂停证件通行权限（ ）个工作日，并接受培训和考核。（2025）",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "30"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-011",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "对控制区通行证使用过程中违规个人的处罚种类包括( )。（2025）",
+      "options": {
+        "A": "暂停通行权限",
+        "B": "注销通行证",
+        "C": "取消办证资格",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-j-001",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "对违规提出申诉的，经核实变更或撤销记分的，分值予以变更或消除。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-002",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计到达6分的，暂停通行证通行权限。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-003",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，个人违规记分累计达到12分的，3个月内不得再次申办控制区通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-004",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计到达3分的，需进行培训和考核。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-005",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计达到9分的，将收回当事人通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-006",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分处置分为对个人的处置和对单位的处置。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-007",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "尾随他人进入控制区的未取得控制区有关通行证的个人直接列入严重违规失信人员名单。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-008",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "对违规记分结果持有异议的，可在记分后3个工作日内提出申诉。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-009",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期证与短期证记分周期内，记分都为12分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-010",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计达到3分的，通行证使用权限暂停。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-011",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，累计记分达短期通行证期限最高分值的，收回并注销个人控制区通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-012",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在未取得控制区有关通行证的情况下，可以冒用他人通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-013",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "时限为3个月以上12个月以下的通行证，总分与人员通行证有效期对应。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-014",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "再次申办通行证的，只需完成培训，无需通过考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-015",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人的处置包括注销通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-016",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "时限为3个月的短期证，总分为12分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-017",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，通行证记分周期内累计达到12分的，收回当事人证件，3个月内不得再次申办。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-018",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期通行证一个记分周期总分为20分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-019",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人的处置包括暂停通行权限。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-020",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证违规行为记分记入引领人。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-021",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "尾随他人进入控制区的，将直接列入严重违规失信人员名单。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-s-001",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "灭火器气压表的指针指在( )范围是可使用的。（2025）",
+      "options": {
+        "A": "红",
+        "B": "绿",
+        "C": "黄",
+        "D": "以上都不对"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-002",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下防火常识正确的是（ ）？（2025）",
+      "options": {
+        "A": "不要卧床吸烟，不乱扔烟头",
+        "B": "确保疏散通道的畅通",
+        "C": "室内无人时，应关掉电器的电源开关",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-003",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经公安消防机构同意，任何单位和个人不得( )火灾现场。（2025）",
+      "options": {
+        "A": "清理",
+        "B": "变动",
+        "C": "进入",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-004",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "当遇到火灾时，要迅速向 ( )逃生。（2025）",
+      "options": {
+        "A": "着火相反的方向",
+        "B": "人员多的方向",
+        "C": "安全出口的方向",
+        "D": "着火方向"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-005",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场消防报警电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-006",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "运行控制中心电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-007",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场急救电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36066120",
+        "B": "020-36063175",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-008",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "飞行区管理部电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-009",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场办证中心电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-86123616",
+        "D": "020-36062564"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-010",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进出境运输工具、货物、物品，（ ）通过设立海关的地点进境或者出境。（2025）",
+      "options": {
+        "A": "随机",
+        "B": "必须",
+        "C": "可以",
+        "D": "不必"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-011",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "发现可疑物的处置方法错误的是（ ） 。（2025）",
+      "options": {
+        "A": "马上移动",
+        "B": "及时报警",
+        "C": "迅速撤离",
+        "D": "协助调查"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-012",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经允许不得携带进入控制区的物品是（ ）。（2025）",
+      "options": {
+        "A": "菜刀",
+        "B": "剪刀",
+        "C": "打火机",
+        "D": "以上全正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-013",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "无需申请，下列物品允许携带进入控制区的是（ ）。（2025）",
+      "options": {
+        "A": "书籍",
+        "B": "易燃气体",
+        "C": "易燃固体",
+        "D": "易燃液体"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-014",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "发现涉恐嫌疑人的处置方法（ ）。（2025）",
+      "options": {
+        "A": "保持镇静",
+        "B": "确保安全，立即报警",
+        "C": "牢记特征",
+        "D": "以上全正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-015",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "（ ）是国家的进出关境监督管理机关。（2025）",
+      "options": {
+        "A": "安检部门",
+        "B": "卫健委",
+        "C": "海关",
+        "D": "动植物检疫局"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-016",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "下列哪些人员不属于免税商店的销售对象。（ ）（2025）",
+      "options": {
+        "A": "已办结出境手续的出境人员",
+        "B": "尚未办理入境手续的入境人员",
+        "C": "出境航班的旅客",
+        "D": "机场的工作人员"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-017",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场工作人员从停机坪将海关监管的进出境货物、物品，直接运出道口交给外面的朋友，未经海关同意的，（ ）。（2025）",
+      "options": {
+        "A": "是走私行为",
+        "B": "工作差错",
+        "C": "是合法行为",
+        "D": "是可原谅的行为"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-018",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场工作人员在经过海关旅客检查场所时应该（ ）（2025）",
+      "options": {
+        "A": "走和旅客一样的通道",
+        "B": "走工作人员通道",
+        "C": "是不可以进入并通过的",
+        "D": "走工作人员通道和旅客检查通道都可以"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-j-001",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "发生火灾后，为尽快恢复生产，减少损失，受灾单位或个人不必经任何部门同意，可以清理或变动火灾现场。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-002",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "走廊、楼道等公用区域可以放置、堆放其他杂物。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-003",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "维护消防安全、保护消防设施、预防火灾是任何单位和个人的义务。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-004",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁在加油站区域吸烟或者使用手机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-005",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁在控制区内非吸烟区吸烟（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-006",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁堵塞消防通道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-007",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "禁止在具有火灾、爆炸危险的场所使用明火。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-008",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "为了方便，可以临时堵塞消防通道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-009",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "未经许可，严禁在控制区内使用超负荷的用电设备。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-010",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "为方便工作，可擅自在控制区内动火、释放烟雾和粉尘。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-011",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "“免税商店”是指经批准专门经营免税品和免税外汇商品的商店。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-012",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "机场工作人员经过海关监管场所时无需佩戴任何证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-013",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在进出境口岸设立的免税店购买免税商品无需任何凭证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-014",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "停留在设立海关的地点的进出境运输工具，未经海关同意，不得擅自驶离。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-015",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "协助运输、携带或邮寄禁止或限制进出境的货物物品，或未缴纳税款的货物物品，属走私行为。若构成犯罪，公安缉私部门将追究刑事责任。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-016",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "机场工作人员下班过程中，海关工作人员无权要求其随身背包过X光机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-017",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "公安缉私部门履行侦查、拘留、执行逮捕、预审职责，按照《中华人民共和国刑事诉讼法》的规定办理。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-018",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "发生火灾时，务必保持冷静，并用湿布或衣物捂住口鼻，迅速朝安全出口方向撤离火灾现场。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-019",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "朋友从国外回来，机场工作人员接机时可以在控制区外的旅客到达出口等候。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-s-001",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "办证中心对申办单位提供引领人资料的完整性进行审核后，申办人员需要向（　　）(2025)",
+      "options": {
+        "A": "办证中心预约培训及考核",
+        "B": "运控中心预约培训及考核",
+        "C": "安检护卫部预约培训及考核",
+        "D": "飞行区管理部预约培训及考核"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-002",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人需持有白云机场(　　），并通过相关考核。(2025)",
+      "options": {
+        "A": "控制区长期通行证",
+        "B": "控制区驾驶证",
+        "C": "员工证",
+        "D": "控制区一次性（临时）通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-003",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人职责的是：( )(2025)",
+      "options": {
+        "A": "全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。",
+        "B": "为被引领人介绍应急逃生通道及员工通道位置，随后任由其自行在控制区内活动。",
+        "C": "引领被引领人通过员工通道后，返回岗位继续工作。",
+        "D": "带领被引领人进入控制区后,让其他不具备引领资格的同事陪同"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-004",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人需要满足的要求是( )(2025)",
+      "options": {
+        "A": "思想觉悟高、责任意识强，熟悉白云机场生产运营环境",
+        "B": "未办理控制区通行证",
+        "C": "不熟悉白云机场生产运营环境，但业务能力强",
+        "D": "具有控制区驾驶证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-005",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如果引领人（　　），引领人将会被扣分。(2025)",
+      "options": {
+        "A": "未对被引领人全程引领的",
+        "B": "未对被引领人提供饮用水的",
+        "C": "未对被引领人播放企业宣传片",
+        "D": "未对被引领人进行驾驶资格审查"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-006",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人员职责的是：( )(2025)",
+      "options": {
+        "A": "无条件的配合被引领人工作,如被引领人需要超过其授权区域进入其他控制区域,应当为其开启门禁给予通行。",
+        "B": "提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，须及时制止并上报。",
+        "C": "协助被引领人携带未经申报的限制物品进入控制区",
+        "D": "陪同被引领人开展与工作无关的活动。"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-007",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入未授权区域",
+        "C": "带领被引领人进入授权区域",
+        "D": "带领被引领人前往吸烟区吸烟的"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-008",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证，申办单位需（ ）。(2025)",
+      "options": {
+        "A": "控制区通行证持有人可以不按照白云机场规定在控制区内开展相关作业",
+        "B": "指定持有控制区长、短期通行证的人进行引领",
+        "C": "要求机场股份公司安检护卫部派人全程引领",
+        "D": "要求专办员提前与机场股份公司安检护卫部报备"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-009",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "申办单位应当向（　　） 提出引领人资质申请(2025)",
+      "options": {
+        "A": "飞行区管理部",
+        "B": "地勤公司",
+        "C": "办证中心",
+        "D": "运控中心"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-010",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证的，( )(2025)",
+      "options": {
+        "A": "被引领人可随意在控制区内走动",
+        "B": "引领人无需对被引领人的行为负责",
+        "C": "引领人应对被引领人的行为负责",
+        "D": "引领人带领被引领人进入员工通道后任务就完成了"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-011",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人有以下情况之一的，将被扣分（　　）(2025)",
+      "options": {
+        "A": "全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。",
+        "B": "提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，需及时制止并上报。",
+        "C": "被引领人逾期滞留控制区的。",
+        "D": "被引领人按时离开控制区的；"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-012",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入授权区域",
+        "C": "带领被引领人前往吸烟区吸烟的",
+        "D": "带领未穿反光衣的被引领人前往未授权的机坪区域走动。"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-013",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如果（　　），引领人将被扣分。(2025)",
+      "options": {
+        "A": "引领人在控制区内从事与申办事由无关的活动",
+        "B": "引领人未对被引领人全程引领的",
+        "C": "被引领人逾期滞留控制区的",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-014",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "引领人以下行为，会被扣分的是( )(2025)",
+      "options": {
+        "A": "为被引领人全程提供引导。",
+        "B": "带领被引领人进入授权区域",
+        "C": "带领被引领人前往吸烟区吸烟的",
+        "D": "带领带了草帽的被引领人前往未授权的机坪区域走动，导致航空器发动机吸入草帽的。"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-015",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未履行监督责任导致( )，引领人将会被扣分。(2025)",
+      "options": {
+        "A": "旅客延误",
+        "B": "员工查验通道排队",
+        "C": "影响其他工作人员正常工作",
+        "D": "发生控制区不安全事件的"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-016",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下属于引领人职责的是：( )(2025)",
+      "options": {
+        "A": "引领人所在单位负责人对被引领人员的行为负责",
+        "B": "引领人视情况对被引领人的行为负责",
+        "C": "引领人不对被引领人的任何行为负责",
+        "D": "引领人应对被引领人违反控制区内相关规定的行为负责"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-s-017",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "持有区域1、2、3、4的引领人可以引领持有区域1、2、3、4的被引领人，前往（ ）。(2025)",
+      "options": {
+        "A": "T1航站楼的1、2、3、4区域",
+        "B": "T2航站楼的1、2、3、4区域",
+        "C": "T3航站楼的1、2、3、4区域",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat6-j-001",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域1、2、3、4的引领人可以引领持有区域1、2、3、4的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-002",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人可以为被引领人涂改控制区通行证有效期。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-003",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人将被引领人带入授权区域开展工作后，可以暂时离开，直到被引领人需要离开控制区时再陪同离开。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-004",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人需要提醒并监督被引领人的行为，发现被引领人有危害运行或空防安全的行为时，不必及时制止及上报。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-005",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人可以不需要持有白云机场控制区长期通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-006",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人的职责是告知被引领人其授权的通行区域，并留下联系方式，保持通信顺畅，然后让其自行前往授权区域开展工作。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-007",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域6、7、0的引领人可以带领持有区域6、7的被引领人进入飞机客舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-008",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域0授权的被引领人上客货舱区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-009",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“2”授权的被引领人进入国际出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-010",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人的职责是全程引领，保证被引领人在申请区域内活动，确保被引领人不从事与申办事由无关的其他活动。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-011",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "被引领人发生的违规行为会同时被视为引领人的违规行为，一并纳入考核记分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-012",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“4”授权的被引领人上国际到达开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-013",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "因工作需要申办一次性（临时）通行证，申办单位需指定持有控制区长、短期通行证的人员进行引领，引领人应对被引领人的行为负责。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-014",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“4”授权的被引领人上国内行李提取区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-015",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人需要全程引领，保证被引领人在申请区域内活动，且不得从事与申办事由无关的其他活动。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-016",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "被引领人在控制区内非吸烟区吸烟的，引领人会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-017",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“3”授权的被引领人上国际到达厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-018",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域8授权的被引领人上维修库区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-019",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域7授权的被引领人上跑道开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-020",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域6、7、0的引领人不可以申请引领持有区域8、9的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-021",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“1”授权的被引领人上国内出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-022",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“5”授权的被引领人上行李分拣区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-023",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域“2”授权的被引领人上国际出发厅开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-024",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "不得让被引领人逾期滞留控制区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-025",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人带领未持有区域9授权的被引领人上货运库区开展作业，将会被扣分。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-026",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "引领人将被引领人领入控制区后，被引领人可自行在控制区内活动，无需引领人陪同。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-027",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在进出控制区时需有一次性（临时）通行证上注明的引领人引领。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-028",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在控制区内活动时，必须由一次性（临时）通行证上注明的引领人全程陪同。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-029",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证进入机场控制区，必须有引领人引领方能进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-030",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持一次性（临时）通行证人员在控制区内的行为由引领人负责。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat6-j-031",
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域1、4、0的引领人不可以申请引领持有区域2、3的被引领人。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}

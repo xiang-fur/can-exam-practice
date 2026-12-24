@@ -1,0 +1,988 @@
+{
+  "categoryId": "cat1",
+  "category": "2025长期证1通行证简介",
+  "shortName": "通行证简介",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 16,
+    "judge": 37,
+    "total": 53
+  },
+  "questions": [
+    {
+      "id": "cat1-s-001",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "人员通行证的版面不包含（ ）内容。(2025)",
+      "options": {
+        "A": "持证人近期免冠照片",
+        "B": "持证人姓名",
+        "C": "持证人身份证号码",
+        "D": "持证人单位"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-002",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【1】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国际到达厅",
+        "D": "航站楼国内出发/达到厅"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-003",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【2】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内出发（到达）厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国内到达厅",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-004",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【3】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼国际到达厅",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-005",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【4】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内出发（到达）厅",
+        "B": "航站楼国内行李提取区",
+        "C": "航站楼航站楼",
+        "D": "航站楼国际出发厅"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-006",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【5】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼国内到达厅",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼行李分拣（装卸）区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-007",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【6】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "航站楼行李分拣（装卸）区",
+        "B": "航站楼国内行李提取区",
+        "C": "航站楼国内出发厅",
+        "D": "机坪"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-008",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【7】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "机坪",
+        "B": "跑滑区",
+        "C": "维修库区",
+        "D": "货运库区"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-009",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【8】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航站楼国内出发厅",
+        "C": "航站楼行李分拣（装卸）区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-010",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【9】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航站楼国内出发厅",
+        "C": "货运库区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-011",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的“【0】” 区域代码是指（ ）。(2025)",
+      "options": {
+        "A": "维修库区",
+        "B": "航空器客（货）舱",
+        "C": "货运库区",
+        "D": "航站楼国内行李提取区"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-012",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "人员通行证的版面包含（ ）内容。(2025)",
+      "options": {
+        "A": "允许进入的控制区",
+        "B": "有效起止日期",
+        "C": "证件编号",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-013",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证按照使用对象分为（ ）和车辆通行证。(2025)",
+      "options": {
+        "A": "人员通行证",
+        "B": "特种通行证",
+        "C": "通用通行证",
+        "D": "贵宾通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-014",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "因工作需要进入机场控制区的，应当（ ）。(2025)",
+      "options": {
+        "A": "申办通行证",
+        "B": "借用他人通行证",
+        "C": "涂改他人通行证",
+        "D": "仿造他人通行证"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-015",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证必须以（ ）名义申办。(2025)",
+      "options": {
+        "A": "个人",
+        "B": "家庭",
+        "C": "单位",
+        "D": "单位领导"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat1-s-016",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "控制区通行证是指通过相关培训考核后发放给在控制区内的（ ）人员的有效凭证。(2025)",
+      "options": {
+        "A": "旅游",
+        "B": "工作",
+        "C": "坐飞机",
+        "D": "购物"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat1-j-001",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中包含持证人单位。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-002",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中包含允许进入的控制区域。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-003",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "人员通行证版面内容中不包含近期免冠照片。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-004",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证，需要有引领人引领。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-005",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期通行证最长可办理3年期有效证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-006",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上有“6”区，可以进入行李分拣区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-007",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持证人员通行证上没有“5”区，不得进入行李分拣区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-008",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "提供虚假身份资料、背景审查资料等，不予办理通行证，并依法追究相关人员及单位的法律责任。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-009",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "背景调查不符合民用航空要求规定的，不予办理通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-010",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上的区域代码“0”，代表持证人可以进入航空器客（货）舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-011",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【2】”的机场工作人员，仅能进入T1的国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-012",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【1】”的机场工作人员，可以正常进入T1、T2、T3的国内出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-013",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "持有区域代码“【1】”的机场工作人员，仅能进入T1的国际出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-014",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【0】”，代表的是跑滑区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-015",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【0】”，代表的是航空器客（货）舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-016",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【9】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-017",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【9】”，代表的是货运库区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-018",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【8】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-019",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【8】”，代表的是维修库区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-020",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【7】”，代表的是航站楼国内出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-021",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【7】”，代表的是跑滑区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-022",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【6】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-023",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【6】”，代表的是机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-024",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【5】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-025",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【5】”，代表的是航站楼行李分拣（装卸）区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-026",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【4】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-027",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【4】”，代表的是航站楼国内行李提取区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-028",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【3】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-029",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【3】”，代表的是航站楼国际出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-030",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【2】”，代表的是航站楼国际出发厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-031",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【2】”，代表的是航站楼国际到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-032",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【1】”，代表的是航站楼国内到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-033",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区域通行证上的区域代码“【1】”，代表的是航站楼国内出发/到达厅。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-034",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域6、7、8、9，可以入飞机客舱。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-035",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域1、2、3、4，可以进入机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-036",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "控制区通行证上有区域6、7、8、9、0，可以进入机坪。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat1-j-037",
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "需要在白云机场控制区工作的人员可以直接进入机场控制区，无需办理控制区通行证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "categoryId": "cat5",
+  "category": "2025长期证5基本知识",
+  "shortName": "基本知识",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 18,
+    "judge": 19,
+    "total": 37
+  },
+  "questions": [
+    {
+      "id": "cat5-s-001",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "灭火器气压表的指针指在( )范围是可使用的。（2025）",
+      "options": {
+        "A": "红",
+        "B": "绿",
+        "C": "黄",
+        "D": "以上都不对"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-002",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下防火常识正确的是（ ）？（2025）",
+      "options": {
+        "A": "不要卧床吸烟，不乱扔烟头",
+        "B": "确保疏散通道的畅通",
+        "C": "室内无人时，应关掉电器的电源开关",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-003",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经公安消防机构同意，任何单位和个人不得( )火灾现场。（2025）",
+      "options": {
+        "A": "清理",
+        "B": "变动",
+        "C": "进入",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-004",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "当遇到火灾时，要迅速向 ( )逃生。（2025）",
+      "options": {
+        "A": "着火相反的方向",
+        "B": "人员多的方向",
+        "C": "安全出口的方向",
+        "D": "着火方向"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-005",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场消防报警电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-006",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "运行控制中心电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-007",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场急救电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36066120",
+        "B": "020-36063175",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-008",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "飞行区管理部电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-36062563",
+        "D": "020-36066744"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-009",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场办证中心电话是（ ）。（2025）",
+      "options": {
+        "A": "020-36063119",
+        "B": "020-36062664",
+        "C": "020-86123616",
+        "D": "020-36062564"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-010",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "进出境运输工具、货物、物品，（ ）通过设立海关的地点进境或者出境。（2025）",
+      "options": {
+        "A": "随机",
+        "B": "必须",
+        "C": "可以",
+        "D": "不必"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-011",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "发现可疑物的处置方法错误的是（ ） 。（2025）",
+      "options": {
+        "A": "马上移动",
+        "B": "及时报警",
+        "C": "迅速撤离",
+        "D": "协助调查"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-012",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "未经允许不得携带进入控制区的物品是（ ）。（2025）",
+      "options": {
+        "A": "菜刀",
+        "B": "剪刀",
+        "C": "打火机",
+        "D": "以上全正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-013",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "无需申请，下列物品允许携带进入控制区的是（ ）。（2025）",
+      "options": {
+        "A": "书籍",
+        "B": "易燃气体",
+        "C": "易燃固体",
+        "D": "易燃液体"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-014",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "发现涉恐嫌疑人的处置方法（ ）。（2025）",
+      "options": {
+        "A": "保持镇静",
+        "B": "确保安全，立即报警",
+        "C": "牢记特征",
+        "D": "以上全正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-015",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "（ ）是国家的进出关境监督管理机关。（2025）",
+      "options": {
+        "A": "安检部门",
+        "B": "卫健委",
+        "C": "海关",
+        "D": "动植物检疫局"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-016",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "下列哪些人员不属于免税商店的销售对象。（ ）（2025）",
+      "options": {
+        "A": "已办结出境手续的出境人员",
+        "B": "尚未办理入境手续的入境人员",
+        "C": "出境航班的旅客",
+        "D": "机场的工作人员"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-017",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场工作人员从停机坪将海关监管的进出境货物、物品，直接运出道口交给外面的朋友，未经海关同意的，（ ）。（2025）",
+      "options": {
+        "A": "是走私行为",
+        "B": "工作差错",
+        "C": "是合法行为",
+        "D": "是可原谅的行为"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat5-s-018",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "机场工作人员在经过海关旅客检查场所时应该（ ）（2025）",
+      "options": {
+        "A": "走和旅客一样的通道",
+        "B": "走工作人员通道",
+        "C": "是不可以进入并通过的",
+        "D": "走工作人员通道和旅客检查通道都可以"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat5-j-001",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "发生火灾后，为尽快恢复生产，减少损失，受灾单位或个人不必经任何部门同意，可以清理或变动火灾现场。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-002",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "走廊、楼道等公用区域可以放置、堆放其他杂物。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-003",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "维护消防安全、保护消防设施、预防火灾是任何单位和个人的义务。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-004",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁在加油站区域吸烟或者使用手机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-005",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁在控制区内非吸烟区吸烟（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-006",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "严禁堵塞消防通道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-007",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "禁止在具有火灾、爆炸危险的场所使用明火。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-008",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "为了方便，可以临时堵塞消防通道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-009",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "未经许可，严禁在控制区内使用超负荷的用电设备。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-010",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "为方便工作，可擅自在控制区内动火、释放烟雾和粉尘。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-011",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "“免税商店”是指经批准专门经营免税品和免税外汇商品的商店。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-012",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "机场工作人员经过海关监管场所时无需佩戴任何证件。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-013",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在进出境口岸设立的免税店购买免税商品无需任何凭证。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-014",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "停留在设立海关的地点的进出境运输工具，未经海关同意，不得擅自驶离。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-015",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "协助运输、携带或邮寄禁止或限制进出境的货物物品，或未缴纳税款的货物物品，属走私行为。若构成犯罪，公安缉私部门将追究刑事责任。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-016",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "机场工作人员下班过程中，海关工作人员无权要求其随身背包过X光机。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-017",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "公安缉私部门履行侦查、拘留、执行逮捕、预审职责，按照《中华人民共和国刑事诉讼法》的规定办理。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-018",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "发生火灾时，务必保持冷静，并用湿布或衣物捂住口鼻，迅速朝安全出口方向撤离火灾现场。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat5-j-019",
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "朋友从国外回来，机场工作人员接机时可以在控制区外的旅客到达出口等候。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "2025白云机场长期证考试题库",
+  "subject": "长期证新办考试",
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-25",
+  "totalCounts": {
+    "single": 113,
+    "judge": 179,
+    "total": 292
+  },
+  "categories": [
+    {
+      "categoryId": "cat1",
+      "category": "2025长期证1通行证简介",
+      "shortName": "通行证简介",
+      "file": "1_通行证简介.json",
+      "counts": {
+        "single": 16,
+        "judge": 37,
+        "total": 53
+      }
+    },
+    {
+      "categoryId": "cat2",
+      "category": "2025长期证2通行证的培训考核",
+      "shortName": "通行证的培训考核",
+      "file": "2_通行证的培训考核.json",
+      "counts": {
+        "single": 8,
+        "judge": 15,
+        "total": 23
+      }
+    },
+    {
+      "categoryId": "cat3",
+      "category": "2025长期证3通行证的使用",
+      "shortName": "通行证的使用",
+      "file": "3_通行证的使用.json",
+      "counts": {
+        "single": 43,
+        "judge": 56,
+        "total": 99
+      }
+    },
+    {
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "shortName": "记分管理",
+      "file": "4_记分管理.json",
+      "counts": {
+        "single": 11,
+        "judge": 21,
+        "total": 32
+      }
+    },
+    {
+      "categoryId": "cat5",
+      "category": "2025长期证5基本知识",
+      "shortName": "基本知识",
+      "file": "5_基本知识.json",
+      "counts": {
+        "single": 18,
+        "judge": 19,
+        "total": 37
+      }
+    },
+    {
+      "categoryId": "cat6",
+      "category": "2025长期证引领人",
+      "shortName": "引领人",
+      "file": "6_引领人.json",
+      "counts": {
+        "single": 17,
+        "judge": 31,
+        "total": 48
+      }
+    }
+  ],
+  "allQuestionsFile": "all_questions.json"
+}

@@ -1,2 +1,44 @@
-# can-exam-practice
-A lightweight HTML5 quiz web app for Guangzhou Baiyun Airport long-term pass exam practice.
+# 广州白云机场长期证考试刷题工具
+
+面向「2025白云机场长期证考试题库（长期证新办考试）」的轻量级纯前端 HTML5 刷题工具，无需后端与打包构建，直接部署至 GitHub Pages 即可在手机与桌面浏览器使用。
+
+- **在线访问（启用 GitHub Pages 后）**：https://xiang-fur.github.io/can-exam-practice/
+- **题库规模**：共 292 题（单选题 113 题、判断题 179 题），分 6 大分类
+
+## 主要功能
+
+- **分类练习**：自动读取 `./data/manifest.json`，展示 6 个分类的刷题进度条与正确率，支持按序练习与随机刷题。
+- **多种刷题模式**：顺序练习、随机刷题、模拟考试（自定义题数与时长、倒计时交卷、自动评分与错题复盘）、错题本重练、收藏夹。
+- **搜题与背题模式**：支持按题干或选项关键词检索、分类/题型筛选，以及一键显示全部答案。
+- **答题辅助**：答对自动跳下一题开关、答题卡快速跳题、本地进度/错题本清空（二次确认）、桌面端键盘快捷键（`A-D`/`1-4` 选答案，`←`/`→` 切题，`S` 收藏，`G` 答题卡）。
+- **移动优先与深浅色主题**：针对 375px 小屏手机单手操作优化，支持跟随系统深色模式与手动切换。
+- **纯本地存储**：使用浏览器 `localStorage` 保存答题进度、错题本、收藏与偏好设置，无需登录。
+
+## 项目结构
+
+```text
+.
+├── index.html
+├── style.css
+├── app.js
+├── .nojekyll
+└── data/
+    ├── manifest.json
+    ├── all_questions.json
+    ├── 1_通行证简介.json
+    ├── 2_通行证的培训考核.json
+    ├── 3_通行证的使用.json
+    ├── 4_记分管理.json
+    ├── 5_基本知识.json
+    └── 6_引领人.json
+```
+
+## 本地预览
+
+由于浏览器安全策略禁止在 `file://` 协议下使用 `fetch()` 读取本地 JSON，请通过本地静态服务器打开：
+
+```bash
+python3 -m http.server 8000
+```
+
+然后在浏览器访问 `http://localhost:8000`。

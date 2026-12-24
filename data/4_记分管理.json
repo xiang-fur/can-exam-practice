@@ -1,0 +1,599 @@
+{
+  "categoryId": "cat4",
+  "category": "2025长期证4记分管理",
+  "shortName": "记分管理",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 11,
+    "judge": 21,
+    "total": 32
+  },
+  "questions": [
+    {
+      "id": "cat4-s-001",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人违规的处置不包括（ ）。（2025）",
+      "options": {
+        "A": "暂停通行权限",
+        "B": "注销通行证",
+        "C": "列入严重违规失信人员名单",
+        "D": "行政罚款"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-002",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "记分周期内，通行证个人记分累计达到12分的，收回当事人证件，（ ）个月内不得再次申办。（2025）",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "6",
+        "D": "12"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-003",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人通行证有效期为半年的，则记分总分为（ ）（2025）",
+      "options": {
+        "A": "12分",
+        "B": "10分",
+        "C": "9分",
+        "D": "6分"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-004",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证个人记分累计达到9分的，暂停证件通行权限（ ）个工作日，并接受培训和考核。（2025）",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "30"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-005",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人记分凡触犯单项12分的违规条款，直接注销证件，并（ ）。（2025）",
+      "options": {
+        "A": "立即提交办证申请",
+        "B": "需要重新预约考试",
+        "C": "列入严重违规失信人员名单",
+        "D": "永久不能再次申请"
+      },
+      "answer": "C",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-006",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人长期通行证记分总分为（ ）。（2025）",
+      "options": {
+        "A": "12分",
+        "B": "16分",
+        "C": "20分",
+        "D": "24分"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-007",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "一次性(临时)通行证违规行为记分记入（ ）。（2025）",
+      "options": {
+        "A": "引领人",
+        "B": "办证人",
+        "C": "专办员",
+        "D": "申请人本人"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-008",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "个人记分周期内累计记分未到达处置分数的，进入下一个记分周期，上一个周期的记分（ ）。（2025）",
+      "options": {
+        "A": "累积",
+        "B": "清零",
+        "C": "叠加",
+        "D": "汇总"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-009",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "违规记分处置分为对（ ）的处置和对单位的处置。（2025）",
+      "options": {
+        "A": "原单位",
+        "B": "个人",
+        "C": "原公司",
+        "D": "法人"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-010",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "通行证个人记分累计达到6分的，暂停证件通行权限（ ）个工作日，并接受培训和考核。（2025）",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "30"
+      },
+      "answer": "B",
+      "tags": []
+    },
+    {
+      "id": "cat4-s-011",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "对控制区通行证使用过程中违规个人的处罚种类包括( )。（2025）",
+      "options": {
+        "A": "暂停通行权限",
+        "B": "注销通行证",
+        "C": "取消办证资格",
+        "D": "以上都正确"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat4-j-001",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "对违规提出申诉的，经核实变更或撤销记分的，分值予以变更或消除。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-002",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计到达6分的，暂停通行证通行权限。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-003",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，个人违规记分累计达到12分的，3个月内不得再次申办控制区通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-004",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计到达3分的，需进行培训和考核。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-005",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计达到9分的，将收回当事人通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-006",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分处置分为对个人的处置和对单位的处置。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-007",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "尾随他人进入控制区的未取得控制区有关通行证的个人直接列入严重违规失信人员名单。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-008",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "对违规记分结果持有异议的，可在记分后3个工作日内提出申诉。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-009",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期证与短期证记分周期内，记分都为12分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-010",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "个人记分累计达到3分的，通行证使用权限暂停。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-011",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，累计记分达短期通行证期限最高分值的，收回并注销个人控制区通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-012",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在未取得控制区有关通行证的情况下，可以冒用他人通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-013",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "时限为3个月以上12个月以下的通行证，总分与人员通行证有效期对应。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-014",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "再次申办通行证的，只需完成培训，无需通过考试。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-015",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人的处置包括注销通行证。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-016",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "时限为3个月的短期证，总分为12分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-017",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "记分周期内，通行证记分周期内累计达到12分的，收回当事人证件，3个月内不得再次申办。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-018",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "长期通行证一个记分周期总分为20分。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-019",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "违规记分管理制度，对个人的处置包括暂停通行权限。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-020",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "一次性（临时）通行证违规行为记分记入引领人。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat4-j-021",
+      "categoryId": "cat4",
+      "category": "2025长期证4记分管理",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "尾随他人进入控制区的，将直接列入严重违规失信人员名单。",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    }
+  ]
+}
