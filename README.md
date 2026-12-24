@@ -13,28 +13,37 @@
 - **完整刷题模式**：分类顺序/随机练习、全库顺序/随机刷题、模拟考试（自定义题数与时长、倒计时交卷、自动评分与错题解析）、错题本重练、收藏夹。
 - **搜题与背题模式**：支持按题干或选项关键词高亮检索、分类/题型筛选、一键显示全部答案，以及直接刷当前筛选结果。
 - **答题辅助与快捷键**：答对自动跳下一题开关、底部抽屉答题卡、二次确认清理本地数据、桌面端键盘快捷键（`A-D`/`1-4` 选答案，`←`/`→` 切题，`S` 收藏，`G` 答题卡）。
+- **WebApp / PWA 离线适配**：提供 `manifest.webmanifest`、iOS 主屏幕图标与离线 Service Worker 缓存，支持添加到手机主屏幕全屏离线刷题；首页内置非强制安装引导卡片，关闭后自动记录永久不再显示。
+- **判断错题自动纠正**：所有答案为「错误」的判断题均附带基于题库交叉核对的「正确应为」说明，帮助准确记忆规范。
 - **纯本地存储**：通过浏览器 `localStorage` 保存各分类进度、错题本、收藏与偏好设置，无需登录。
 
 ## 项目结构
 
 ```text
 .
-├── index.html             # 页面骨架（ES Module 入口）
+├── index.html             # 页面骨架（ES Module 入口与 WebApp 元信息）
 ├── style.css              # iOS 液态玻璃样式与深浅色主题变量
 ├── app.js                 # UI 视图与交互控制器
+├── manifest.webmanifest   # WebApp 清单文件
+├── sw.js                  # 离线缓存 Service Worker
+├── icons/
+│   ├── apple-touch-icon.png
+│   ├── icon-192.png
+│   └── icon-512.png
 ├── js/
 │   ├── question-bank.js   # 独立题库调用与判题模块（零 UI 依赖）
 │   ├── storage.js         # localStorage 进度、错题与收藏存储模块
-│   └── theme.js           # 浏览器 prefers-color-scheme 自适应主题模块
+│   ├── theme.js           # 浏览器 prefers-color-scheme 自适应主题模块
+│   └── webapp.js          # WebApp 适配与非强制安装引导管理模块
 ├── data/
-│   ├── manifest.json                # 题库索引与 6 个分类统计
-│   ├── all_questions.json           # 全量题目合并文件
-│   ├── cat1_pass_overview.json      # 1. 通行证简介
+│   ├── manifest.json                 # 题库索引与 6 个分类统计
+│   ├── all_questions.json            # 全量题目合并文件
+│   ├── cat1_pass_overview.json       # 1. 通行证简介
 │   ├── cat2_training_assessment.json # 2. 通行证的培训考核
-│   ├── cat3_pass_usage.json         # 3. 通行证的使用
-│   ├── cat4_points_management.json  # 4. 记分管理
-│   ├── cat5_basic_knowledge.json    # 5. 基本知识
-│   └── cat6_escort_personnel.json   # 6. 引领人
+│   ├── cat3_pass_usage.json          # 3. 通行证的使用
+│   ├── cat4_points_management.json   # 4. 记分管理
+│   ├── cat5_basic_knowledge.json     # 5. 基本知识
+│   └── cat6_escort_personnel.json    # 6. 引领人
 ├── .nojekyll              # 禁用 GitHub Pages Jekyll 处理
 ├── LICENSE                # MIT + NO CLAUDE License (MITNC-1.0)
 └── README.md

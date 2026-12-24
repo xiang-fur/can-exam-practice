@@ -22,6 +22,7 @@ import {
 } from './js/question-bank.js';
 import { ExamStorage } from './js/storage.js';
 import { ThemeManager } from './js/theme.js';
+import { WebAppManager } from './js/webapp.js';
 
 const ICONS = {
   sun: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
@@ -73,6 +74,29 @@ const themeManager = new ThemeManager({
           ? `当前已跟随浏览器系统外观（${sysLabel}模式）`
           : `当前已手动固定为${preference === 'dark' ? '深色' : '浅色'}模式（系统为${sysLabel}）`;
     }
+  }
+});
+
+const webAppManager = new WebAppManager({
+  isDismissed: () => Boolean(storage.getSetting('webappGuideDismissed')),
+  setDismissed: (val) => storage.setSetting('webappGuideDismissed', Boolean(val)),
+  onChange: ({ visible, info }) => {
+    const card = $('webapp-guide');
+    if (!card) return;
+    card.classList.toggle('hidden', !visible);
+    if (!visible) return;
+
+    $('webapp-guide-title').textContent = info.title;
+    $('webapp-guide-desc').textContent = info.desc;
+
+    const installBtn = $('btn-install-webapp');
+    installBtn.classList.toggle('hidden', !info.canOneTapInstall);
+    if (info.canOneTapInstall && info.actionLabel) {
+      installBtn.textContent = info.actionLabel;
+    }
+  },
+  onInstalled: () => {
+    showToast('已添加到主屏幕，支持离线全屏刷题');
   }
 });
 
@@ -1092,6 +1116,16 @@ function handleResetCurrentProgress() {
 function bindEvents() {
   $('btn-retry-load').addEventListener('click', initData);
 
+  const dismissWebAppGuide = () => {
+    webAppManager.dismiss();
+    showToast('已关闭引导，后续不再显示');
+  };
+  $('btn-dismiss-webapp').addEventListener('click', dismissWebAppGuide);
+  $('btn-dismiss-webapp-text').addEventListener('click', dismissWebAppGuide);
+  $('btn-install-webapp').addEventListener('click', () => {
+    webAppManager.promptInstall();
+  });
+
   ['btn-theme-home', 'btn-theme-quiz', 'btn-theme-result', 'btn-theme-search'].forEach((id) => {
     $(id).addEventListener('click', () => {
       const { effective } = themeManager.toggleQuick();
@@ -1400,6 +1434,7 @@ function handleKeyDown(e) {
 // =========================================================================
 function bootstrap() {
   themeManager.init();
+  webAppManager.init();
   bindEvents();
   initData();
 }

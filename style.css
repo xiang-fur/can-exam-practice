@@ -2068,6 +2068,86 @@ mark {
   }
 }
 
+/* 非强制 WebApp 安装引导卡片 */
+.webapp-guide {
+  margin-bottom: 18px;
+  padding: 14px 15px;
+  border-color: var(--primary-border);
+  background-image: linear-gradient(155deg, var(--primary-soft), rgba(255, 255, 255, 0) 76%);
+}
+
+.webapp-guide-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.webapp-guide-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(0, 122, 255, 0.25);
+}
+
+.webapp-guide-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.webapp-guide-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.webapp-guide-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.webapp-guide-close {
+  width: 30px;
+  height: 30px;
+  margin-top: -2px;
+}
+
+.webapp-guide-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.webapp-dismiss-link {
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 6px;
+}
+
+/* 独立 WebApp（添加到主屏幕）模式适配 */
+@media (display-mode: standalone) {
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+
+  .btn,
+  .glass-icon-btn,
+  .mode-card,
+  .option-btn,
+  .sheet-cell {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
 /* 桌面端适配 */
 @media (min-width: 640px) {
   .container {

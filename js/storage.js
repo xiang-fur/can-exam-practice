@@ -21,7 +21,8 @@ export class ExamStorage {
       settings: {
         autoNext: false,
         removeWrongOnCorrect: true,
-        theme: 'system'
+        theme: 'system',
+        webappGuideDismissed: false
       }
     };
   }
@@ -46,7 +47,8 @@ export class ExamStorage {
           theme:
             parsed && parsed.settings && ['system', 'light', 'dark'].includes(parsed.settings.theme)
               ? parsed.settings.theme
-              : 'system'
+              : 'system',
+          webappGuideDismissed: Boolean(parsed && parsed.settings && parsed.settings.webappGuideDismissed)
         }
       };
     } catch (err) {
