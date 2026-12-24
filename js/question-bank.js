@@ -78,7 +78,14 @@ export function getCorrectAnswerText(q) {
 
 export function getExplanationText(q) {
   if (!q) return '';
-  return q.explanation || q.analysis || q.explain || q.remark || '';
+  return q.explanation || q.correction || q.analysis || q.explain || q.remark || '';
+}
+
+export function getExplanationLabel(q) {
+  if (q && q.type === 'judge' && String(q.answer) === 'F') {
+    return '正确应为';
+  }
+  return '解析';
 }
 
 export class QuestionBank {

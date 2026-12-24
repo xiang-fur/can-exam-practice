@@ -312,7 +312,7 @@
     <section id="exam-result-view" class="view hidden">
       <header class="floating-header-wrap">
         <div class="container">
-          <div class="glass-bar quiz-header-inner">
+          <div class="glass-bar quiz-header-inner header-centered">
             <button id="btn-result-home" type="button" class="glass-icon-btn" aria-label="返回首页">
               <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="15 18 9 12 15 6"></polyline>
@@ -377,7 +377,7 @@
     <section id="search-view" class="view hidden">
       <header class="floating-header-wrap">
         <div class="container">
-          <div class="glass-bar quiz-header-inner">
+          <div class="glass-bar quiz-header-inner header-centered">
             <button id="btn-search-back" type="button" class="glass-icon-btn" aria-label="返回首页">
               <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="15 18 9 12 15 6"></polyline>
@@ -405,7 +405,9 @@
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
               <input id="search-input" type="search" class="search-input" placeholder="搜索题干或选项关键词…" autocomplete="off">
-              <button id="btn-clear-search" type="button" class="search-clear hidden" aria-label="清空搜索">×</button>
+              <button id="btn-clear-search" type="button" class="search-clear hidden" aria-label="清空搜索">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              </button>
             </div>
             <div class="search-filter-row">
               <select id="search-cat-filter" class="select-input" aria-label="按分类筛选">
@@ -439,9 +441,12 @@
     <div id="modal-sheet" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sheet-modal-title">
       <div class="glass-modal modal-sheet">
         <div class="sheet-grabber" aria-hidden="true"></div>
-        <div class="modal-header">
+        <div class="modal-header modal-header-centered">
+          <span class="modal-header-spacer" aria-hidden="true"></span>
           <h3 id="sheet-modal-title" class="modal-title">答题卡</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-sheet" aria-label="关闭答题卡">×</button>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-sheet" aria-label="关闭答题卡">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
         </div>
         <div id="sheet-legend" class="sheet-legend"></div>
         <div class="modal-body">
@@ -456,9 +461,12 @@
     <!-- 模拟考试配置弹窗 -->
     <div id="modal-exam-config" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="exam-config-title">
       <div class="glass-modal modal-dialog">
-        <div class="modal-header">
+        <div class="modal-header modal-header-centered">
+          <span class="modal-header-spacer" aria-hidden="true"></span>
           <h3 id="exam-config-title" class="modal-title">模拟考试设置</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-exam-config" aria-label="关闭">×</button>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-exam-config" aria-label="关闭">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
         </div>
         <div class="modal-body form-stack">
           <div class="form-group">
@@ -503,9 +511,12 @@
     <!-- 设置与数据管理弹窗 -->
     <div id="modal-settings" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
       <div class="glass-modal modal-dialog">
-        <div class="modal-header">
+        <div class="modal-header modal-header-centered">
+          <span class="modal-header-spacer" aria-hidden="true"></span>
           <h3 id="settings-title" class="modal-title">设置与数据管理</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-settings" aria-label="关闭">×</button>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-settings" aria-label="关闭">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
         </div>
         <div class="modal-body form-stack">
           <div class="form-group">
@@ -554,16 +565,16 @@
       </div>
     </div>
 
-    <!-- 二次确认弹窗 -->
+    <!-- 二次确认弹窗（iOS 居中提醒样式） -->
     <div id="modal-confirm" class="modal-backdrop hidden" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc">
-      <div class="glass-modal modal-dialog modal-dialog-sm">
-        <div class="modal-header">
+      <div class="glass-modal modal-dialog modal-dialog-sm modal-alert">
+        <div class="modal-header modal-alert-header">
           <h3 id="confirm-title" class="modal-title">确认操作</h3>
         </div>
-        <div class="modal-body">
+        <div class="modal-body modal-alert-body">
           <p id="confirm-desc" class="confirm-desc"></p>
         </div>
-        <div class="modal-footer modal-footer-row">
+        <div class="modal-footer modal-footer-row modal-alert-footer">
           <button id="btn-confirm-cancel" type="button" class="btn btn-glass">取消</button>
           <button id="btn-confirm-ok" type="button" class="btn btn-danger">确认</button>
         </div>

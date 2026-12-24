@@ -17,6 +17,7 @@ import {
   isAnswerCorrect,
   getCorrectAnswerText,
   getExplanationText,
+  getExplanationLabel,
   shuffleArray
 } from './js/question-bank.js';
 import { ExamStorage } from './js/storage.js';
@@ -200,8 +201,10 @@ function renderHome() {
   const stats = storage.computeStats(allQuestions.map((q) => q.id));
   const pct = stats.total > 0 ? Math.round((stats.answered / stats.total) * 100) : 0;
 
-  $('app-title').textContent = '广州白云机场长期证考试刷题';
-  $('app-subtitle').textContent = `${manifest.title || ''} · ${manifest.subject || ''}`.replace(/^ · | · $/g, '');
+  $('app-title').textContent = '白云机场长期证刷题';
+  $('app-subtitle').textContent = manifest.subject
+    ? `${manifest.subject} · 2025 题库`
+    : manifest.title || '2025 题库';
 
   $('stat-answered').textContent = String(stats.answered);
   $('stat-total').textContent = String(stats.total);
@@ -715,7 +718,8 @@ function renderQuizView() {
     const expText = getExplanationText(q);
     const expEl = $('q-feedback-explanation');
     if (expText) {
-      expEl.textContent = `解析：${expText}`;
+      const label = getExplanationLabel(q);
+      expEl.innerHTML = `<span class="exp-label">${escapeHtml(label)}：</span>${escapeHtml(expText)}`;
       expEl.classList.remove('hidden');
     } else {
       expEl.classList.add('hidden');
@@ -961,10 +965,11 @@ function renderSearchResults() {
       })
       .join('');
 
+    const expLabel = getExplanationLabel(q);
     const answerBlockHtml = revealed
       ? `<div class="search-answer-bar">
-           正确答案：${escapeHtml(getCorrectAnswerText(q))}
-           ${expText ? `<div class="search-exp">解析：${escapeHtml(expText)}</div>` : ''}
+           <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
+           ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
          </div>`
       : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">查看答案</button>`;
 
