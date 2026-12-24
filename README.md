@@ -27,14 +27,14 @@
 │   ├── storage.js         # localStorage 进度、错题与收藏存储模块
 │   └── theme.js           # 浏览器 prefers-color-scheme 自适应主题模块
 ├── data/
-│   ├── manifest.json      # 题库索引与 6 个分类统计
-│   ├── all_questions.json # 全量题目合并文件
-│   ├── 1_通行证简介.json
-│   ├── 2_通行证的培训考核.json
-│   ├── 3_通行证的使用.json
-│   ├── 4_记分管理.json
-│   ├── 5_基本知识.json
-│   └── 6_引领人.json
+│   ├── manifest.json                # 题库索引与 6 个分类统计
+│   ├── all_questions.json           # 全量题目合并文件
+│   ├── cat1_pass_overview.json      # 1. 通行证简介
+│   ├── cat2_training_assessment.json # 2. 通行证的培训考核
+│   ├── cat3_pass_usage.json         # 3. 通行证的使用
+│   ├── cat4_points_management.json  # 4. 记分管理
+│   ├── cat5_basic_knowledge.json    # 5. 基本知识
+│   └── cat6_escort_personnel.json   # 6. 引领人
 ├── .nojekyll              # 禁用 GitHub Pages Jekyll 处理
 ├── LICENSE                # MIT + NO CLAUDE License (MITNC-1.0)
 └── README.md

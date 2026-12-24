@@ -13,7 +13,7 @@
       "categoryId": "cat1",
       "category": "2025长期证1通行证简介",
       "shortName": "通行证简介",
-      "file": "1_通行证简介.json",
+      "file": "cat1_pass_overview.json",
       "counts": {
         "single": 16,
         "judge": 37,
@@ -24,7 +24,7 @@
       "categoryId": "cat2",
       "category": "2025长期证2通行证的培训考核",
       "shortName": "通行证的培训考核",
-      "file": "2_通行证的培训考核.json",
+      "file": "cat2_training_assessment.json",
       "counts": {
         "single": 8,
         "judge": 15,
@@ -35,7 +35,7 @@
       "categoryId": "cat3",
       "category": "2025长期证3通行证的使用",
       "shortName": "通行证的使用",
-      "file": "3_通行证的使用.json",
+      "file": "cat3_pass_usage.json",
       "counts": {
         "single": 43,
         "judge": 56,
@@ -46,7 +46,7 @@
       "categoryId": "cat4",
       "category": "2025长期证4记分管理",
       "shortName": "记分管理",
-      "file": "4_记分管理.json",
+      "file": "cat4_points_management.json",
       "counts": {
         "single": 11,
         "judge": 21,
@@ -57,7 +57,7 @@
       "categoryId": "cat5",
       "category": "2025长期证5基本知识",
       "shortName": "基本知识",
-      "file": "5_基本知识.json",
+      "file": "cat5_basic_knowledge.json",
       "counts": {
         "single": 18,
         "judge": 19,
@@ -68,7 +68,7 @@
       "categoryId": "cat6",
       "category": "2025长期证引领人",
       "shortName": "引领人",
-      "file": "6_引领人.json",
+      "file": "cat6_escort_personnel.json",
       "counts": {
         "single": 17,
         "judge": 31,
