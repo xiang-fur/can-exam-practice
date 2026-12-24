@@ -89,9 +89,12 @@ const webAppManager = new WebAppManager({
     $('webapp-guide-title').textContent = info.title;
     $('webapp-guide-desc').textContent = info.desc;
 
+    const actionsRow = $('webapp-guide-actions');
     const installBtn = $('btn-install-webapp');
-    installBtn.classList.toggle('hidden', !info.canOneTapInstall);
-    if (info.canOneTapInstall && info.actionLabel) {
+    if (actionsRow) {
+      actionsRow.classList.toggle('hidden', !info.canOneTapInstall);
+    }
+    if (installBtn && info.canOneTapInstall && info.actionLabel) {
       installBtn.textContent = info.actionLabel;
     }
   },
@@ -1116,12 +1119,9 @@ function handleResetCurrentProgress() {
 function bindEvents() {
   $('btn-retry-load').addEventListener('click', initData);
 
-  const dismissWebAppGuide = () => {
+  $('btn-dismiss-webapp').addEventListener('click', () => {
     webAppManager.dismiss();
-    showToast('已关闭引导，后续不再显示');
-  };
-  $('btn-dismiss-webapp').addEventListener('click', dismissWebAppGuide);
-  $('btn-dismiss-webapp-text').addEventListener('click', dismissWebAppGuide);
+  });
   $('btn-install-webapp').addEventListener('click', () => {
     webAppManager.promptInstall();
   });

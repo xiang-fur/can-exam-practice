@@ -2124,13 +2124,6 @@ mark {
   margin-top: 10px;
 }
 
-.webapp-dismiss-link {
-  color: var(--text-muted);
-  font-size: 12.5px;
-  font-weight: 500;
-  padding: 4px 6px;
-}
-
 /* 独立 WebApp（添加到主屏幕）模式适配 */
 @media (display-mode: standalone) {
   html,
