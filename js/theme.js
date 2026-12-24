@@ -2,13 +2,14 @@
  * 浏览器自适应夜间模式管理模块
  *
  * 通过 window.matchMedia('(prefers-color-scheme: dark)') 监听系统外观变化，
- * 同步 <html data-theme>、CSS color-scheme 与移动端 <meta name="theme-color">。
+ * 同步 <html data-theme>、CSS color-scheme、根背景色以及移动端浏览器的
+ * <meta name="theme-color"> / <meta name="color-scheme"> 状态栏与底栏外观。
  *
  * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
 
 const THEME_COLORS = {
-  light: '#eef3fb',
+  light: '#edf3fb',
   dark: '#090e1a'
 };
 
@@ -48,6 +49,7 @@ export class ThemeManager {
   apply() {
     const preference = this.getPreference();
     const effective = this.getEffectiveTheme();
+    const color = THEME_COLORS[effective] || THEME_COLORS.light;
     const root = document.documentElement;
 
     if (preference === 'light' || preference === 'dark') {
@@ -58,20 +60,36 @@ export class ThemeManager {
 
     root.setAttribute('data-resolved-theme', effective);
     root.style.colorScheme = effective;
+    root.style.backgroundColor = color;
+    if (document.body) {
+      document.body.style.backgroundColor = color;
+    }
 
-    this.syncMetaThemeColor(effective);
+    this.syncBrowserChrome(effective, color);
     this.onChange({ preference, effective });
   }
 
-  syncMetaThemeColor(effective) {
-    let meta = document.querySelector('meta[name="theme-color"][data-dynamic-theme]');
-    if (!meta) {
-      meta = document.createElement('meta');
-      meta.name = 'theme-color';
-      meta.setAttribute('data-dynamic-theme', 'true');
-      document.head.appendChild(meta);
-    }
-    meta.content = THEME_COLORS[effective] || THEME_COLORS.light;
+  replaceMeta(name, id, content) {
+    const existing = document.querySelectorAll(`meta[name="${name}"]`);
+    existing.forEach((node) => node.remove());
+
+    const meta = document.createElement('meta');
+    meta.name = name;
+    if (id) meta.id = id;
+    meta.content = content;
+    document.head.appendChild(meta);
+  }
+
+  syncBrowserChrome(effective, color) {
+    // 移除所有旧的 theme-color / color-scheme 标签并重新插入单标签，
+    // 强制 iOS Safari / Arc / WKWebView 立即重绘顶部状态栏与底部工具栏
+    this.replaceMeta('theme-color', 'meta-theme-color', color);
+    this.replaceMeta('color-scheme', 'meta-color-scheme', effective);
+    this.replaceMeta(
+      'apple-mobile-web-app-status-bar-style',
+      'meta-apple-status-bar',
+      effective === 'dark' ? 'black-translucent' : 'default'
+    );
   }
 
   setMode(mode) {

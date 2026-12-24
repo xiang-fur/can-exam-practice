@@ -182,6 +182,16 @@
   --backdrop-scrim: rgba(2, 6, 18, 0.62);
 }
 
+:root[data-theme="dark"],
+:root[data-resolved-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"],
+:root[data-resolved-theme="light"] {
+  color-scheme: light;
+}
+
 /* 基础重置 */
 *,
 *::before,
@@ -192,6 +202,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   touch-action: manipulation;
+  min-height: 100%;
+  background-color: var(--bg-base);
 }
 
 body {
