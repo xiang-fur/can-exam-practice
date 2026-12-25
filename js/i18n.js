@@ -22,7 +22,8 @@ const MESSAGES = {
     'app.title': '白云机场长期证刷题',
     'app.subtitle': '长期证新办考试 · 2025 题库',
     'app.loading': '正在加载题库…',
-    'app.footer': '本地离线进度存储 · 独立题库模块加载 · MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footer': '本地离线进度存储 · 独立题库模块加载',
+    'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
@@ -300,7 +301,8 @@ const MESSAGES = {
     'app.title': '白雲機場長期證刷題',
     'app.subtitle': '長期證新辦考試 · 2025 題庫',
     'app.loading': '正在載入題庫…',
-    'app.footer': '本地離線進度儲存 · 獨立題庫模組載入 · MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footer': '本地離線進度儲存 · 獨立題庫模組載入',
+    'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
@@ -578,7 +580,8 @@ const MESSAGES = {
     'app.title': 'CAN Pass Exam Practice',
     'app.subtitle': 'Long-Term Pass Exam · 2025 Bank',
     'app.loading': 'Loading question bank…',
-    'app.footer': 'Local offline storage · Modular bank loader · MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footer': 'Local offline storage · Modular bank loader',
+    'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
