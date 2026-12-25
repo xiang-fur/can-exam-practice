@@ -1032,13 +1032,9 @@ code {
 }
 
 .home-footer-author a {
-  color: var(--accent);
+  color: inherit;
+  border-bottom: 1px dashed currentColor;
   text-decoration: none;
-}
-
-.home-footer-author a:hover,
-.home-footer-author a:focus-visible {
-  text-decoration: underline;
 }
 
 /* ==========================================================================
