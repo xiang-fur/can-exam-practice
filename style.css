@@ -1026,6 +1026,21 @@ code {
   margin-top: 2px;
 }
 
+.home-footer-author {
+  display: block;
+  margin-top: 2px;
+}
+
+.home-footer-author a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.home-footer-author a:hover,
+.home-footer-author a:focus-visible {
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    答题视图与极简底栏（全部左对齐）
    ========================================================================== */

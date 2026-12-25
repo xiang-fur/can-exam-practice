@@ -24,6 +24,8 @@ const MESSAGES = {
     'app.loading': '正在加载题库…',
     'app.footer': '本地离线进度存储 · 独立题库模块加载',
     'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footerAuthor': '作者：XiangS',
+    'app.footerSource': '项目代码',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
@@ -303,6 +305,8 @@ const MESSAGES = {
     'app.loading': '正在載入題庫…',
     'app.footer': '本地離線進度儲存 · 獨立題庫模組載入',
     'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footerAuthor': '作者：XiangS',
+    'app.footerSource': '專案程式碼',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
@@ -582,6 +586,8 @@ const MESSAGES = {
     'app.loading': 'Loading question bank…',
     'app.footer': 'Local offline storage · Modular bank loader',
     'app.footerLicense': 'MIT + NO CLAUDE (MITNC-1.0)',
+    'app.footerAuthor': 'Author: XiangS',
+    'app.footerSource': 'Source code',
 
     'locale.name.zh-CN': '简体中文',
     'locale.name.zh-TW': '繁體中文',
