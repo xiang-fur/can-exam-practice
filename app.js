@@ -30,6 +30,7 @@ import { WebAppManager } from './js/webapp.js';
 const REQUIRED_CATEGORY_IDS = new Set(['cat1', 'cat2', 'cat3', 'cat4', 'cat5']);
 const AUTO_NEXT_DELAY_MS = 1200;
 const MODAL_CLOSE_MS = 250;
+const SEARCH_PAGE_SIZE = 30;
 
 const ICONS = {
   sun: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
@@ -53,6 +54,11 @@ const uiState = {
   draftOptionalScope: null,
   searchRevealed: new Set(),
   lastFilteredQuestions: [],
+  searchRenderedCount: 0,
+  searchRenderParams: { keyword: '', showAllAnswers: true },
+  searchObserver: null,
+  searchDebounceTimerId: null,
+  searchComposing: false,
   modalCloseTimers: new Map(),
   pendingQuestionTransition: null,
   pendingGradeFeedback: null,
@@ -213,9 +219,22 @@ function clearExamTimer() {
   }
 }
 
+function disconnectSearchObserver() {
+  if (uiState.searchObserver) {
+    uiState.searchObserver.disconnect();
+    uiState.searchObserver = null;
+  }
+}
+
 function showView(name) {
   clearAutoNextTimer();
   const prevView = uiState.currentView;
+  if (prevView === 'search' && name !== 'search') {
+    disconnectSearchObserver();
+    const container = $('search-results');
+    if (container) container.innerHTML = '';
+    uiState.searchRenderedCount = 0;
+  }
   Object.keys(views).forEach((key) => {
     const viewEl = views[key];
     const isTarget = key === name;
@@ -1387,8 +1406,171 @@ function populateSearchCategoryFilter() {
 
 function openSearchView() {
   uiState.searchRevealed.clear();
-  renderSearchResults();
   showView('search');
+  renderSearchResults();
+}
+
+function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
+  const revealed = showAllAnswers || uiState.searchRevealed.has(q.id);
+  const correctKeys = getCorrectKeys(q);
+  const isFav = storage.isFavorite(q.id);
+  const expText = getExplanationText(q);
+
+  const item = document.createElement('article');
+  item.className = 'search-item';
+
+  const stemImgSrc = getQuestionImage(q);
+  const stemImgHtml = stemImgSrc
+    ? `<div class="search-image-wrap">
+         <button type="button" class="search-image-btn" data-zoom-src="${escapeHtml(stemImgSrc)}" data-zoom-caption="#${idx + 1} 题目配图" aria-label="点击放大查看题目配图">
+           <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" decoding="async" class="search-image">
+           <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
+         </button>
+       </div>`
+    : '';
+
+  const isImgOptions = hasOptionImages(q);
+  const optionsHtml = getOptionKeys(q)
+    .map((k) => {
+      const isAns = revealed && correctKeys.includes(k);
+      const keyLabel = q.type === 'judge' ? (k === 'T' ? '✓' : '✗') : `${k}.`;
+      const optImgSrc = getOptionImage(q, k);
+      const optText = q.options && q.options[k] ? String(q.options[k]) : '';
+
+      if (optImgSrc) {
+        return `
+          <div class="search-opt search-opt-img-card ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
+            <div class="search-opt-img-head">
+              <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
+              ${optText ? `<span>${highlightText(optText, keyword)}</span>` : ''}
+            </div>
+            <button type="button" class="search-opt-img-btn" data-zoom-src="${escapeHtml(optImgSrc)}" data-zoom-caption="选项 ${escapeHtml(k)}" aria-label="点击放大查看选项 ${escapeHtml(k)} 图片">
+              <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(k)} 配图" loading="lazy" decoding="async" class="option-img">
+            </button>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="search-opt ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
+          <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
+          <span>${highlightText(optText, keyword)}</span>
+        </div>
+      `;
+    })
+    .join('');
+
+  const expLabel = getExplanationLabel(q);
+  const answerBarHtml = `
+    <div class="search-answer-bar">
+      <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
+      ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
+    </div>
+  `;
+  const answerBlockHtml = revealed
+    ? answerBarHtml
+    : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">查看答案</button>`;
+
+  item.innerHTML = `
+    <div class="search-item-head">
+      <div class="search-item-badges">
+        <span class="search-q-num">#${idx + 1}</span>
+        <span class="badge badge-type">${escapeHtml(getQuestionTypeLabel(q))}</span>
+        <span class="badge badge-cat">${escapeHtml(bank.getCategoryShortName(q))}</span>
+      </div>
+      <button type="button" class="glass-icon-btn ${isFav ? 'is-active-fav' : ''}" data-search-fav="${escapeHtml(q.id)}" aria-label="${isFav ? '取消收藏' : '收藏题目'}">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+      </button>
+    </div>
+    <h3 class="search-stem">${highlightText(q.question, keyword)}</h3>
+    ${stemImgHtml}
+    <div class="search-options${isImgOptions ? ' is-image-grid' : ''}">${optionsHtml}</div>
+    ${answerBlockHtml}
+  `;
+
+  item.querySelectorAll('[data-zoom-src]').forEach((zoomBtn) => {
+    zoomBtn.addEventListener('click', () => {
+      openLightbox(zoomBtn.dataset.zoomSrc, zoomBtn.dataset.zoomCaption || '图片预览');
+    });
+  });
+
+  const favBtn = item.querySelector('[data-search-fav]');
+  favBtn.addEventListener('click', () => {
+    const added = storage.toggleFavorite(q.id);
+    favBtn.classList.toggle('is-active-fav', added);
+    replayAnimation(favBtn, 'anim-fav-pop');
+    showToast(added ? '已加入收藏夹' : '已取消收藏');
+  });
+
+  const revealBtn = item.querySelector('[data-reveal-id]');
+  if (revealBtn) {
+    revealBtn.addEventListener('click', () => {
+      uiState.searchRevealed.add(q.id);
+      item.querySelectorAll('[data-search-opt]').forEach((optEl) => {
+        if (correctKeys.includes(optEl.dataset.searchOpt)) {
+          optEl.classList.add('is-answer');
+        }
+      });
+      const tpl = document.createElement('div');
+      tpl.innerHTML = answerBarHtml.trim();
+      const barEl = tpl.firstElementChild;
+      revealBtn.replaceWith(barEl);
+      replayAnimation(barEl, 'anim-reveal');
+    });
+  }
+
+  return item;
+}
+
+function appendNextSearchPage() {
+  const container = $('search-results');
+  if (!container) return;
+
+  const list = uiState.lastFilteredQuestions;
+  const start = uiState.searchRenderedCount;
+  if (start >= list.length) return;
+
+  disconnectSearchObserver();
+  const oldMore = container.querySelector('.search-load-more-wrap');
+  if (oldMore) oldMore.remove();
+
+  const end = Math.min(start + SEARCH_PAGE_SIZE, list.length);
+  const { keyword, showAllAnswers } = uiState.searchRenderParams;
+  const fragment = document.createDocumentFragment();
+
+  for (let i = start; i < end; i += 1) {
+    fragment.appendChild(buildSearchItemElement(list[i], i, keyword, showAllAnswers));
+  }
+  uiState.searchRenderedCount = end;
+
+  if (end < list.length) {
+    const remaining = list.length - end;
+    const moreWrap = document.createElement('div');
+    moreWrap.className = 'search-load-more-wrap';
+    moreWrap.innerHTML = `
+      <button type="button" class="btn btn-glass search-load-more-btn">加载更多（剩余 ${remaining} 题）</button>
+      <span class="search-load-more-hint">已显示 ${end} / ${list.length} 题 · 下滑自动加载</span>
+    `;
+    moreWrap.querySelector('.search-load-more-btn').addEventListener('click', appendNextSearchPage);
+    fragment.appendChild(moreWrap);
+    container.appendChild(fragment);
+
+    if ('IntersectionObserver' in window) {
+      uiState.searchObserver = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            appendNextSearchPage();
+          }
+        },
+        { rootMargin: '320px 0px' }
+      );
+      uiState.searchObserver.observe(moreWrap);
+    }
+  } else {
+    container.appendChild(fragment);
+  }
 }
 
 function renderSearchResults() {
@@ -1401,134 +1583,32 @@ function renderSearchResults() {
 
   const filtered = bank.search({ keyword, categoryId, type });
   uiState.lastFilteredQuestions = filtered;
+  uiState.searchRenderedCount = 0;
+  uiState.searchRenderParams = { keyword, showAllAnswers };
 
   $('search-count-sub').textContent = `匹配 ${filtered.length} / ${bank.getAllQuestions().length} 题`;
   $('btn-practice-filtered').disabled = filtered.length === 0;
 
+  disconnectSearchObserver();
   const container = $('search-results');
   container.innerHTML = '';
 
   if (filtered.length === 0) {
-    container.innerHTML = '<div class="glass-card search-empty">未找到匹配的题目，请尝试更换关键词或筛选条件。</div>';
+    container.innerHTML = '<div class="search-item search-empty">未找到匹配的题目，请尝试更换关键词或筛选条件。</div>';
     return;
   }
 
-  const fragment = document.createDocumentFragment();
-  filtered.forEach((q, idx) => {
-    const revealed = showAllAnswers || uiState.searchRevealed.has(q.id);
-    const correctKeys = getCorrectKeys(q);
-    const isFav = storage.isFavorite(q.id);
-    const expText = getExplanationText(q);
+  appendNextSearchPage();
+}
 
-    const item = document.createElement('article');
-    item.className = 'glass-card glass-reading search-item';
-
-    const stemImgSrc = getQuestionImage(q);
-    const stemImgHtml = stemImgSrc
-      ? `<div class="search-image-wrap">
-           <button type="button" class="search-image-btn" data-zoom-src="${escapeHtml(stemImgSrc)}" data-zoom-caption="#${idx + 1} 题目配图" aria-label="点击放大查看题目配图">
-             <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" class="search-image">
-             <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
-           </button>
-         </div>`
-      : '';
-
-    const isImgOptions = hasOptionImages(q);
-    const optionsHtml = getOptionKeys(q)
-      .map((k) => {
-        const isAns = revealed && correctKeys.includes(k);
-        const keyLabel = q.type === 'judge' ? (k === 'T' ? '✓' : '✗') : `${k}.`;
-        const optImgSrc = getOptionImage(q, k);
-        const optText = q.options && q.options[k] ? String(q.options[k]) : '';
-
-        if (optImgSrc) {
-          return `
-            <div class="search-opt search-opt-img-card ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
-              <div class="search-opt-img-head">
-                <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
-                ${optText ? `<span>${highlightText(optText, keyword)}</span>` : ''}
-              </div>
-              <button type="button" class="search-opt-img-btn" data-zoom-src="${escapeHtml(optImgSrc)}" data-zoom-caption="选项 ${escapeHtml(k)}" aria-label="点击放大查看选项 ${escapeHtml(k)} 图片">
-                <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(k)} 配图" loading="lazy" class="option-img">
-              </button>
-            </div>
-          `;
-        }
-
-        return `
-          <div class="search-opt ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
-            <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
-            <span>${highlightText(optText, keyword)}</span>
-          </div>
-        `;
-      })
-      .join('');
-
-    const expLabel = getExplanationLabel(q);
-    const answerBarHtml = `
-      <div class="search-answer-bar">
-        <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
-        ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
-      </div>
-    `;
-    const answerBlockHtml = revealed
-      ? answerBarHtml
-      : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">查看答案</button>`;
-
-    item.innerHTML = `
-      <div class="search-item-head">
-        <div class="search-item-badges">
-          <span class="search-q-num">#${idx + 1}</span>
-          <span class="badge badge-type">${escapeHtml(getQuestionTypeLabel(q))}</span>
-          <span class="badge badge-cat">${escapeHtml(bank.getCategoryShortName(q))}</span>
-        </div>
-        <button type="button" class="glass-icon-btn ${isFav ? 'is-active-fav' : ''}" data-search-fav="${escapeHtml(q.id)}" aria-label="${isFav ? '取消收藏' : '收藏题目'}">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-          </svg>
-        </button>
-      </div>
-      <h3 class="search-stem">${highlightText(q.question, keyword)}</h3>
-      ${stemImgHtml}
-      <div class="search-options${isImgOptions ? ' is-image-grid' : ''}">${optionsHtml}</div>
-      ${answerBlockHtml}
-    `;
-
-    item.querySelectorAll('[data-zoom-src]').forEach((zoomBtn) => {
-      zoomBtn.addEventListener('click', () => {
-        openLightbox(zoomBtn.dataset.zoomSrc, zoomBtn.dataset.zoomCaption || '图片预览');
-      });
-    });
-
-    const favBtn = item.querySelector('[data-search-fav]');
-    favBtn.addEventListener('click', () => {
-      const added = storage.toggleFavorite(q.id);
-      favBtn.classList.toggle('is-active-fav', added);
-      replayAnimation(favBtn, 'anim-fav-pop');
-      showToast(added ? '已加入收藏夹' : '已取消收藏');
-    });
-
-    const revealBtn = item.querySelector('[data-reveal-id]');
-    if (revealBtn) {
-      revealBtn.addEventListener('click', () => {
-        uiState.searchRevealed.add(q.id);
-        item.querySelectorAll('[data-search-opt]').forEach((optEl) => {
-          if (correctKeys.includes(optEl.dataset.searchOpt)) {
-            optEl.classList.add('is-answer');
-          }
-        });
-        const tpl = document.createElement('div');
-        tpl.innerHTML = answerBarHtml.trim();
-        const barEl = tpl.firstElementChild;
-        revealBtn.replaceWith(barEl);
-        replayAnimation(barEl, 'anim-reveal');
-      });
-    }
-
-    fragment.appendChild(item);
-  });
-
-  container.appendChild(fragment);
+function scheduleSearchRender() {
+  if (uiState.searchDebounceTimerId) {
+    clearTimeout(uiState.searchDebounceTimerId);
+  }
+  uiState.searchDebounceTimerId = setTimeout(() => {
+    uiState.searchDebounceTimerId = null;
+    renderSearchResults();
+  }, 120);
 }
 
 // =========================================================================
@@ -1736,7 +1816,20 @@ function bindEvents() {
     renderHome();
     showView('home');
   });
-  $('search-input').addEventListener('input', renderSearchResults);
+  $('search-input').addEventListener('compositionstart', () => {
+    uiState.searchComposing = true;
+  });
+  $('search-input').addEventListener('compositionend', () => {
+    uiState.searchComposing = false;
+    scheduleSearchRender();
+  });
+  $('search-input').addEventListener('input', () => {
+    const hasText = $('search-input').value.trim().length > 0;
+    $('btn-clear-search').classList.toggle('hidden', !hasText);
+    if (!uiState.searchComposing) {
+      scheduleSearchRender();
+    }
+  });
   $('btn-clear-search').addEventListener('click', () => {
     $('search-input').value = '';
     renderSearchResults();
