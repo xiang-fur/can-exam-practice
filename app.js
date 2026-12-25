@@ -831,7 +831,7 @@ function startMockExam() {
   count = Math.min(count, totalAvailable);
 
   const durationMin = parseInt($('exam-duration-select').value, 10) || 60;
-  const passScore = parseInt($('exam-pass-select').value, 10) || 80;
+  const passScore = parseInt($('exam-pass-select').value, 10) || 90;
   const examQuestions = bank.sample(count, pool);
 
   closeModal('modal-exam-config');
@@ -844,7 +844,8 @@ function startMockExam() {
     exam: {
       totalSeconds: durationMin * 60,
       remainingSeconds: durationMin * 60,
-      passScore
+      passScore,
+      seededProgressIds: new Set()
     }
   });
 }
@@ -903,6 +904,32 @@ function promptSubmitExam() {
   );
 }
 
+function syncExamAnswerToProgress(sess, q, selected) {
+  if (!sess || sess.mode !== 'exam' || !sess.exam) return;
+  if (!sess.exam.seededProgressIds) {
+    sess.exam.seededProgressIds = new Set();
+  }
+  const selArr = normalizeSelected(selected);
+  const alreadySeeded = sess.exam.seededProgressIds.has(q.id);
+  const hasExisting = Boolean(storage.getProgress(q.id));
+
+  // 仅同步刷题时未刷过的题目，保留已有的刷题进度记录
+  if (hasExisting && !alreadySeeded) return;
+
+  if (selArr.length === 0) {
+    if (alreadySeeded) {
+      storage.clearProgress([q.id]);
+      sess.exam.seededProgressIds.delete(q.id);
+    }
+    return;
+  }
+
+  const ok = isAnswerCorrect(q, selArr);
+  const savedSel = q.type === 'multiple' ? selArr : selArr[0];
+  sess.exam.seededProgressIds.add(q.id);
+  storage.recordAnswer(q.id, savedSel, ok);
+}
+
 function finalizeExam() {
   if (!uiState.session || uiState.session.mode !== 'exam') return;
   clearExamTimer();
@@ -940,7 +967,7 @@ function finalizeExam() {
         wrongCount += 1;
         storage.addWrong(q.id);
       }
-      storage.recordAnswer(q.id, savedSel, ok);
+      syncExamAnswerToProgress(sess, q, savedSel);
     }
   });
 
@@ -1303,13 +1330,15 @@ function handleOptionSelect(key) {
   clearAutoNextTimer();
 
   if (sess.mode === 'exam') {
+    let chosen;
     if (q.type === 'multiple') {
       const cur = normalizeSelected(sess.answers[q.id] && sess.answers[q.id].selected);
-      const next = cur.includes(key) ? cur.filter((k) => k !== key) : cur.concat(key).sort();
-      sess.answers[q.id] = { selected: next, submitted: false };
+      chosen = cur.includes(key) ? cur.filter((k) => k !== key) : cur.concat(key).sort();
     } else {
-      sess.answers[q.id] = { selected: key, submitted: false };
+      chosen = key;
     }
+    sess.answers[q.id] = { selected: chosen, submitted: false };
+    syncExamAnswerToProgress(sess, q, chosen);
     renderQuizView();
     return;
   }
