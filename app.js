@@ -3,7 +3,8 @@
  *
  * 题库加载与判题由 ./js/question-bank.js 独立提供；
  * 本地存储由 ./js/storage.js 独立提供；
- * 浏览器自适应夜间模式由 ./js/theme.js 独立提供。
+ * 浏览器自适应夜间模式由 ./js/theme.js 独立提供；
+ * 通用工具、自适应视口、考试规则与覆盖层分别由 ./js/utils.js、./js/responsive.js、./js/exam-rules.js、./js/overlays.js 独立提供。
  *
  * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
@@ -25,10 +26,24 @@ import { ExamStorage } from './js/storage.js';
 import { ThemeManager } from './js/theme.js';
 import { WebAppManager } from './js/webapp.js';
 import { I18nManager } from './js/i18n.js';
+import {
+  escapeHtml,
+  highlightText,
+  formatDuration,
+  replayAnimation
+} from './js/utils.js';
+import { ResponsiveLayoutManager } from './js/responsive.js';
+import {
+  AUTO_NEXT_DELAY_MS,
+  DEFAULT_EXAM_COUNT,
+  DEFAULT_EXAM_DURATION_MIN,
+  DEFAULT_EXAM_PASS_SCORE,
+  isCategoryRequired,
+  syncExamAnswerToStorage,
+  gradeAndRecordExamSession
+} from './js/exam-rules.js';
+import { OverlayManager } from './js/overlays.js';
 
-const REQUIRED_CATEGORY_IDS = new Set(['cat1', 'cat2', 'cat3', 'cat4', 'cat5']);
-const AUTO_NEXT_DELAY_MS = 1200;
-const MODAL_CLOSE_MS = 250;
 const SEARCH_PAGE_SIZE = 30;
 
 const ICONS = {
@@ -39,6 +54,7 @@ const ICONS = {
 
 const bank = createQuestionBank({ basePath: './data' });
 const storage = new ExamStorage();
+const responsiveLayout = new ResponsiveLayoutManager();
 
 const uiState = {
   currentView: 'loading',
@@ -47,9 +63,6 @@ const uiState = {
   examTimerId: null,
   autoNextTimerId: null,
   autoNextPending: false,
-  toastTimerId: null,
-  confirmCallback: null,
-  lightboxSelectCallback: null,
   draftOptionalScope: null,
   searchRevealed: new Set(),
   lastFilteredQuestions: [],
@@ -58,7 +71,6 @@ const uiState = {
   searchObserver: null,
   searchDebounceTimerId: null,
   searchComposing: false,
-  modalCloseTimers: new Map(),
   pendingQuestionTransition: null,
   pendingGradeFeedback: null,
   themeInitialized: false,
@@ -66,21 +78,6 @@ const uiState = {
 };
 
 const $ = (id) => document.getElementById(id);
-
-function prefersReducedMotion() {
-  return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-}
-
-function replayAnimation(el, className, groupClasses = [className]) {
-  if (!el || prefersReducedMotion()) return;
-  el.classList.remove(...groupClasses);
-  void el.offsetWidth;
-  el.classList.add(className);
-  const cleanup = () => {
-    el.classList.remove(className);
-  };
-  el.addEventListener('animationend', cleanup, { once: true });
-}
 
 const views = {
   loading: $('loading-view'),
@@ -212,43 +209,20 @@ const webAppManager = new WebAppManager({
 });
 
 // =========================================================================
-// 通用 UI 辅助
+// 通用 UI 辅助（覆盖层交由 OverlayManager 独立管理）
 // =========================================================================
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
+const overlays = new OverlayManager({ t });
 
-function highlightText(text, keyword) {
-  const safe = escapeHtml(text);
-  const trimmed = keyword.trim();
-  if (!trimmed) return safe;
-  const escapedKw = trimmed.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return safe.replace(new RegExp(`(${escapedKw})`, 'gi'), '<mark>$1</mark>');
-}
-
-function formatDuration(totalSeconds) {
-  const sec = Math.max(0, Math.floor(totalSeconds));
-  const m = Math.floor(sec / 60);
-  const s = sec % 60;
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-
-function showToast(msg) {
-  const el = $('toast');
-  if (!el) return;
-  el.textContent = msg;
-  el.classList.add('is-visible');
-  if (uiState.toastTimerId) clearTimeout(uiState.toastTimerId);
-  uiState.toastTimerId = setTimeout(() => {
-    el.classList.remove('is-visible');
-    uiState.toastTimerId = null;
-  }, 2200);
-}
+const showToast = (msg) => overlays.showToast(msg);
+const openModal = (id) => overlays.openModal(id);
+const closeModal = (id, onAfterClose = null) => overlays.closeModal(id, onAfterClose);
+const isAnyModalOpen = () => overlays.isAnyModalOpen();
+const closeAllModals = () => overlays.closeAllModals();
+const openLightbox = (src, caption = '', selectAction = null) => overlays.openLightbox(src, caption, selectAction);
+const closeLightbox = () => overlays.closeLightbox();
+const toggleLightboxZoom = () => overlays.toggleLightboxZoom();
+const showConfirm = (title, desc, okText, onConfirm, isDanger = true) =>
+  overlays.showConfirm(title, desc, okText, onConfirm, isDanger);
 
 function hideAutoNextIndicator() {
   const hintEl = $('q-auto-next-hint');
@@ -307,115 +281,6 @@ function showView(name) {
   }
 }
 
-function openModal(id) {
-  const el = $(id);
-  if (!el) return;
-  const pendingTimer = uiState.modalCloseTimers.get(id);
-  if (pendingTimer) {
-    clearTimeout(pendingTimer);
-    uiState.modalCloseTimers.delete(id);
-  }
-  el.classList.remove('hidden');
-  void el.offsetWidth;
-  el.classList.add('is-open');
-}
-
-function closeModal(id, onAfterClose = null) {
-  const el = $(id);
-  if (!el) {
-    if (typeof onAfterClose === 'function') onAfterClose();
-    return;
-  }
-  const pendingTimer = uiState.modalCloseTimers.get(id);
-  if (pendingTimer) {
-    clearTimeout(pendingTimer);
-    uiState.modalCloseTimers.delete(id);
-  }
-  el.classList.remove('is-open');
-
-  if (el.classList.contains('hidden')) {
-    if (typeof onAfterClose === 'function') onAfterClose();
-    return;
-  }
-
-  const delay = prefersReducedMotion() ? 0 : MODAL_CLOSE_MS;
-  const timer = setTimeout(() => {
-    el.classList.add('hidden');
-    uiState.modalCloseTimers.delete(id);
-    if (typeof onAfterClose === 'function') onAfterClose();
-  }, delay);
-  uiState.modalCloseTimers.set(id, timer);
-}
-
-function isAnyModalOpen() {
-  return Boolean(document.querySelector('.modal-backdrop.is-open'));
-}
-
-function closeAllModals() {
-  document.querySelectorAll('.modal-backdrop.is-open').forEach((el) => {
-    if (el.id === 'modal-lightbox') {
-      closeLightbox();
-    } else {
-      closeModal(el.id);
-    }
-  });
-  uiState.confirmCallback = null;
-}
-
-function resetLightboxState() {
-  uiState.lightboxSelectCallback = null;
-  const img = $('lightbox-img');
-  if (img) img.classList.remove('is-zoomed');
-  const zoomBtn = $('btn-lightbox-zoom');
-  if (zoomBtn) zoomBtn.textContent = t('lightbox.zoomIn');
-  const selectBtn = $('btn-lightbox-select');
-  if (selectBtn) selectBtn.classList.add('hidden');
-}
-
-function openLightbox(src, caption = '', selectAction = null) {
-  if (!src) return;
-  resetLightboxState();
-  const titleText = caption || t('lightbox.defaultCaption');
-  const img = $('lightbox-img');
-  img.src = src;
-  img.alt = titleText;
-  $('lightbox-caption').textContent = titleText;
-
-  const selectBtn = $('btn-lightbox-select');
-  if (selectAction && typeof selectAction.onSelect === 'function') {
-    uiState.lightboxSelectCallback = selectAction.onSelect;
-    selectBtn.textContent = selectAction.label || t('lightbox.selectItem');
-    selectBtn.classList.remove('hidden');
-  } else {
-    selectBtn.classList.add('hidden');
-  }
-
-  openModal('modal-lightbox');
-}
-
-function closeLightbox() {
-  uiState.lightboxSelectCallback = null;
-  closeModal('modal-lightbox', resetLightboxState);
-}
-
-function toggleLightboxZoom() {
-  const img = $('lightbox-img');
-  if (!img) return;
-  const zoomed = img.classList.toggle('is-zoomed');
-  const zoomBtn = $('btn-lightbox-zoom');
-  if (zoomBtn) zoomBtn.textContent = zoomed ? t('lightbox.zoomOut') : t('lightbox.zoomIn');
-}
-
-function showConfirm(title, desc, okText, onConfirm, isDanger = true) {
-  $('confirm-title').textContent = title;
-  $('confirm-desc').textContent = desc;
-  const okBtn = $('btn-confirm-ok');
-  okBtn.textContent = okText || t('confirm.ok');
-  okBtn.className = isDanger ? 'btn btn-danger' : 'btn btn-primary';
-  uiState.confirmCallback = onConfirm;
-  openModal('modal-confirm');
-}
-
 // =========================================================================
 // 初始化加载独立题库
 // =========================================================================
@@ -447,9 +312,6 @@ async function initData() {
 // =========================================================================
 // 题库范围选择（1～5 必选，6～7 可选，独立弹窗保存并持久化）
 // =========================================================================
-function isCategoryRequired(categoryId) {
-  return REQUIRED_CATEGORY_IDS.has(categoryId);
-}
 
 function isCategoryIncluded(categoryId, optMapOverride = null) {
   if (isCategoryRequired(categoryId)) return true;
@@ -827,11 +689,11 @@ function startMockExam() {
     return;
   }
   let count = parseInt($('exam-custom-count').value, 10);
-  if (Number.isNaN(count) || count < 1) count = Math.min(100, totalAvailable);
+  if (Number.isNaN(count) || count < 1) count = Math.min(DEFAULT_EXAM_COUNT, totalAvailable);
   count = Math.min(count, totalAvailable);
 
-  const durationMin = parseInt($('exam-duration-select').value, 10) || 60;
-  const passScore = parseInt($('exam-pass-select').value, 10) || 90;
+  const durationMin = parseInt($('exam-duration-select').value, 10) || DEFAULT_EXAM_DURATION_MIN;
+  const passScore = parseInt($('exam-pass-select').value, 10) || DEFAULT_EXAM_PASS_SCORE;
   const examQuestions = bank.sample(count, pool);
 
   closeModal('modal-exam-config');
@@ -906,28 +768,7 @@ function promptSubmitExam() {
 
 function syncExamAnswerToProgress(sess, q, selected) {
   if (!sess || sess.mode !== 'exam' || !sess.exam) return;
-  if (!sess.exam.seededProgressIds) {
-    sess.exam.seededProgressIds = new Set();
-  }
-  const selArr = normalizeSelected(selected);
-  const alreadySeeded = sess.exam.seededProgressIds.has(q.id);
-  const hasExisting = Boolean(storage.getProgress(q.id));
-
-  // 仅同步刷题时未刷过的题目，保留已有的刷题进度记录
-  if (hasExisting && !alreadySeeded) return;
-
-  if (selArr.length === 0) {
-    if (alreadySeeded) {
-      storage.clearProgress([q.id]);
-      sess.exam.seededProgressIds.delete(q.id);
-    }
-    return;
-  }
-
-  const ok = isAnswerCorrect(q, selArr);
-  const savedSel = q.type === 'multiple' ? selArr : selArr[0];
-  sess.exam.seededProgressIds.add(q.id);
-  storage.recordAnswer(q.id, savedSel, ok);
+  syncExamAnswerToStorage(storage, sess.exam, q, selected);
 }
 
 function finalizeExam() {
@@ -935,58 +776,12 @@ function finalizeExam() {
   clearExamTimer();
 
   const sess = uiState.session;
-  const total = sess.questions.length;
-  const usedSeconds = Math.min(
-    sess.exam.totalSeconds,
-    Math.max(1, sess.exam.totalSeconds - sess.exam.remainingSeconds)
-  );
-
-  let correctCount = 0;
-  let wrongCount = 0;
-  let unansweredCount = 0;
-  const gradedAnswers = {};
-
-  sess.questions.forEach((q) => {
-    const rec = sess.answers[q.id];
-    const sel = rec ? normalizeSelected(rec.selected) : [];
-    if (sel.length === 0) {
-      unansweredCount += 1;
-      gradedAnswers[q.id] = { selected: [], isCorrect: false, unanswered: true, submitted: true };
-    } else {
-      const ok = isAnswerCorrect(q, sel);
-      const savedSel = q.type === 'multiple' ? sel : sel[0];
-      gradedAnswers[q.id] = {
-        selected: savedSel,
-        isCorrect: ok,
-        unanswered: false,
-        submitted: true
-      };
-      if (ok) {
-        correctCount += 1;
-        syncExamAnswerToProgress(sess, q, savedSel);
-      } else {
-        wrongCount += 1;
-        storage.addWrong(q.id);
-        // 考试答错时，即使刷题时曾答对，也算作错误并覆盖进度记录
-        storage.recordAnswer(q.id, savedSel, false);
-      }
-    }
-  });
-
-  const score = total > 0 ? Math.round((correctCount / total) * 100) : 0;
-  const passed = score >= sess.exam.passScore;
-
-  uiState.examResult = {
+  uiState.examResult = gradeAndRecordExamSession({
+    storage,
     questions: sess.questions,
-    answers: gradedAnswers,
-    score,
-    passScore: sess.exam.passScore,
-    passed,
-    correctCount,
-    wrongCount,
-    unansweredCount,
-    usedSeconds
-  };
+    answers: sess.answers,
+    examState: sess.exam
+  });
 
   renderExamResult();
   showView('result');
@@ -1923,8 +1718,7 @@ function bindEvents() {
     toggleLightboxZoom();
   });
   $('btn-lightbox-select').addEventListener('click', () => {
-    const cb = uiState.lightboxSelectCallback;
-    if (typeof cb === 'function') cb();
+    overlays.runLightboxSelect();
   });
   $('lightbox-stage').addEventListener('click', (e) => {
     if (e.target === $('lightbox-stage')) {
@@ -2055,15 +1849,11 @@ function bindEvents() {
   });
 
   $('btn-confirm-cancel').addEventListener('click', () => {
-    closeModal('modal-confirm');
-    uiState.confirmCallback = null;
+    overlays.cancelConfirm();
   });
 
   $('btn-confirm-ok').addEventListener('click', () => {
-    const cb = uiState.confirmCallback;
-    closeModal('modal-confirm');
-    uiState.confirmCallback = null;
-    if (typeof cb === 'function') cb();
+    overlays.runConfirm();
   });
 
   document.querySelectorAll('[data-close]').forEach((btn) => {
@@ -2181,6 +1971,7 @@ function handleKeyDown(e) {
 // 启动入口
 // =========================================================================
 function bootstrap() {
+  responsiveLayout.init();
   i18n.init();
   uiState.i18nReady = true;
   themeManager.init();

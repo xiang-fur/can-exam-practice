@@ -8,7 +8,7 @@
  * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
 
-const CACHE_NAME = 'can-exam-practice-v9';
+const CACHE_NAME = 'can-exam-practice-v10';
 
 const PRECACHE_ASSETS = [
   './',
@@ -16,10 +16,14 @@ const PRECACHE_ASSETS = [
   './style.css',
   './app.js',
   './manifest.webmanifest',
+  './js/exam-rules.js',
   './js/i18n.js',
+  './js/overlays.js',
   './js/question-bank.js',
+  './js/responsive.js',
   './js/storage.js',
   './js/theme.js',
+  './js/utils.js',
   './js/webapp.js',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',

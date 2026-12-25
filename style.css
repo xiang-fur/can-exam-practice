@@ -3266,11 +3266,55 @@ mark {
   }
 }
 
-/* 桌面端宽屏留白适配 */
+/* ==========================================================================
+   自适应多比例响应式布局（拖动窗口/旋转屏幕即时动态更新，不中断刷题）
+   ========================================================================== */
+
+/* 超窄屏幕 / 小窗分屏（< 360px） */
+@media (max-width: 359px) {
+  .container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .summary-num {
+    font-size: 36px;
+  }
+
+  .accuracy-val {
+    font-size: 25px;
+  }
+
+  .mode-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sheet-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* 宽手机 / 小平板 / 窄桌面窗口（>= 640px） */
 @media (min-width: 640px) {
+  :root {
+    --max-width: 740px;
+  }
+
   .container {
     padding-left: 28px;
     padding-right: 28px;
+  }
+
+  .summary-num {
+    font-size: clamp(44px, 5vw, 56px);
+  }
+
+  .accuracy-val {
+    font-size: clamp(30px, 3.4vw, 38px);
   }
 
   .mode-grid {
@@ -3280,6 +3324,15 @@ mark {
 
   .sheet-grid {
     grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+
+  .result-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .result-actions .btn {
+    flex: 1 1 180px;
   }
 
   .modal-backdrop {
@@ -3303,25 +3356,198 @@ mark {
   }
 }
 
+/* 平板竖屏 / 紧凑笔记本（>= 768px） */
 @media (min-width: 768px) {
+  :root {
+    --max-width: 820px;
+  }
+
   .main-content {
     padding-top: 32px;
   }
 
-  .summary-num {
-    font-size: 52px;
-  }
-
   .question-card {
-    padding: 34px 30px;
+    padding: 34px 32px;
   }
 
   .question-stem {
-    font-size: 19px;
+    font-size: clamp(18.5px, 1.5vw, 20.5px);
+  }
+
+  .option-btn {
+    padding: 15px 18px;
+  }
+
+  .result-hero {
+    padding: 34px 32px;
+  }
+
+  .result-score {
+    font-size: clamp(56px, 5.2vw, 68px);
   }
 
   .shortcut-hint {
     display: block;
+  }
+}
+
+/* 平板横屏 / 标准桌面（>= 960px） */
+@media (min-width: 960px) {
+  :root {
+    --max-width: 1020px;
+  }
+
+  .container {
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+
+  .mode-grid {
+    gap: 16px;
+  }
+
+  .mode-card {
+    min-height: 122px;
+    padding: 20px;
+  }
+
+  /* 分类目录升级为杂志感双栏排布 */
+  .category-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 44px;
+    row-gap: 0;
+    align-items: start;
+  }
+
+  .cat-card:nth-child(2) {
+    padding-top: 6px;
+  }
+
+  /* 刷题页保持舒适阅读行宽，避免超宽行影响阅读节奏 */
+  .quiz-helper-bar,
+  .question-card,
+  .shortcut-hint,
+  .quiz-footer-inner {
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* 搜题/背题卡片在宽屏下自动变为双栏杂志网格 */
+  .search-results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+  }
+
+  .search-load-more-wrap {
+    grid-column: 1 / -1;
+  }
+
+  #exam-result-view .sheet-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+
+/* 宽屏桌面（>= 1280px） */
+@media (min-width: 1280px) {
+  :root {
+    --max-width: 1160px;
+  }
+
+  .container {
+    padding-left: 44px;
+    padding-right: 44px;
+  }
+
+  .category-list {
+    column-gap: 56px;
+  }
+
+  .quiz-helper-bar,
+  .question-card,
+  .shortcut-hint,
+  .quiz-footer-inner {
+    max-width: 880px;
+  }
+
+  .question-card {
+    padding: 38px 36px;
+  }
+
+  .search-results {
+    gap: 20px;
+  }
+
+  #exam-result-view .sheet-grid {
+    grid-template-columns: repeat(15, minmax(0, 1fr));
+  }
+}
+
+/* 超宽带鱼屏（>= 1600px）：克制最大宽度，维持印刷级留白比例 */
+@media (min-width: 1600px) {
+  :root {
+    --max-width: 1240px;
+  }
+}
+
+/* 矮横屏手机 / 扁平分屏窗口：压缩纵向间距，确保题干与选项同屏可读 */
+@media (orientation: landscape) and (max-height: 540px) {
+  .header-inner {
+    padding: 8px 0;
+  }
+
+  .quiz-main {
+    padding-top: 12px;
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+
+  .quiz-helper-bar {
+    margin-bottom: 10px;
+  }
+
+  .question-card {
+    padding: 18px 20px;
+  }
+
+  .question-meta {
+    margin-bottom: 10px;
+  }
+
+  .question-stem {
+    margin-bottom: 14px;
+    font-size: 16.5px;
+    line-height: 1.55;
+  }
+
+  .options-list {
+    gap: 8px;
+  }
+
+  .option-btn {
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 14.5px;
+  }
+
+  .quiz-footer-inner {
+    padding: 8px 0;
+  }
+
+  .footer-nav-btn,
+  .footer-sheet-btn {
+    min-height: 38px;
+  }
+
+  .shortcut-hint {
+    display: none;
+  }
+
+  .modal-sheet,
+  .modal-dialog {
+    max-height: 92vh;
   }
 }
 
