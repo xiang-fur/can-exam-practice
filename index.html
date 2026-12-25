@@ -149,6 +149,17 @@
           </div>
         </aside>
 
+        <!-- 题库范围选择 -->
+        <section class="glass-card scope-card" aria-label="题库范围选择">
+          <div class="scope-header">
+            <h2 class="section-title">题库范围选择</h2>
+            <span id="scope-summary-pill" class="scope-summary-pill">已选 7 / 7 个题库</span>
+          </div>
+          <div id="scope-required-list" class="scope-required-list" aria-label="必选题库"></div>
+          <div id="scope-optional-list" class="scope-optional-list" aria-label="可选题库"></div>
+          <p class="scope-note">练习题库一、二、三、四、五为每个考生都要学习的内容，有6，7区的要学习《控制区通行证机坪飞行区专项安全知识》，申请引领人资质需要学习引领人的题。</p>
+        </section>
+
         <!-- 快捷刷题模式 -->
         <section class="section-block" aria-label="刷题模式">
           <div class="section-header-row">
@@ -290,6 +301,9 @@
           </div>
 
           <h2 id="q-stem" class="question-stem"></h2>
+
+          <!-- 题干配图（有 q.image 时显示，点击可全屏放大） -->
+          <div id="q-image-wrap" class="question-image-wrap hidden"></div>
 
           <div id="q-options" class="options-list" role="group" aria-label="题目选项"></div>
 
@@ -602,6 +616,27 @@
           <button id="btn-confirm-cancel" type="button" class="btn btn-glass">取消</button>
           <button id="btn-confirm-ok" type="button" class="btn btn-danger">确认</button>
         </div>
+      </div>
+    </div>
+
+    <!-- 全屏图片灯箱（Lightbox） -->
+    <div id="modal-lightbox" class="modal-backdrop lightbox-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <div class="lightbox-bar">
+        <span class="lightbox-spacer" aria-hidden="true"></span>
+        <div id="lightbox-caption" class="lightbox-caption">图片预览</div>
+        <button id="btn-close-lightbox" type="button" class="glass-icon-btn lightbox-close" aria-label="关闭大图预览">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div id="lightbox-stage" class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="放大预览图片" class="lightbox-img">
+      </div>
+      <div class="lightbox-footer">
+        <div class="lightbox-footer-actions">
+          <button id="btn-lightbox-zoom" type="button" class="btn btn-glass btn-sm lightbox-zoom-btn">放大细节</button>
+          <button id="btn-lightbox-select" type="button" class="btn btn-primary btn-sm hidden">选择此项</button>
+        </div>
+        <span class="lightbox-tip">点击背景或关闭按钮返回作答</span>
       </div>
     </div>
 

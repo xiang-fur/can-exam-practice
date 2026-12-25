@@ -1,0 +1,4906 @@
+{
+  "categoryId": "cat7",
+  "category": "2025长期证飞行区安全知识",
+  "shortName": "飞行区安全知识",
+  "subject": "长期证新办考试",
+  "counts": {
+    "single": 58,
+    "judge": 185,
+    "total": 243
+  },
+  "hasImages": true,
+  "questions": [
+    {
+      "id": "cat7-s-001",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字，以下不属于白云机场跑道编号的是（）（2025）",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "tags": [],
+      "optionImages": {
+        "A": "./data/images/cat7/9a69b1853f57.webp",
+        "B": "./data/images/cat7/0e5931c87f07.webp",
+        "C": "./data/images/cat7/130d290e4e05.webp",
+        "D": "./data/images/cat7/8d5022e74bb1.webp"
+      }
+    },
+    {
+      "id": "cat7-s-002",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候你应当（）（2025）",
+      "options": {
+        "A": "继续直行",
+        "B": "可以左转",
+        "C": "可以右转",
+        "D": "禁止通行，等待管制员指令再做移动"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/60ba10da0b9f.webp"
+    },
+    {
+      "id": "cat7-s-003",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西二跑道北端",
+        "C": "东二跑道南端",
+        "D": "东一跑道北端"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/a1d80e277c5d.webp"
+    },
+    {
+      "id": "cat7-s-004",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西二跑道北端",
+        "C": "东一跑道南端",
+        "D": "东二跑道北端"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/8ee617cdac0a.webp"
+    },
+    {
+      "id": "cat7-s-005",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西二跑道北端",
+        "C": "东一跑道南端",
+        "D": "东二跑道北端"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/05f7d95a4a7a.webp"
+    },
+    {
+      "id": "cat7-s-006",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西二跑道北端",
+        "C": "东一跑道北端",
+        "D": "东二跑道南端"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/dd9a8cf68c29.webp"
+    },
+    {
+      "id": "cat7-s-007",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您现在的位置为Q9滑",
+        "B": "您现在的位置为M滑",
+        "C": "您现在的位置为Q滑",
+        "D": "您现在的位置为ILS敏感区"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/3d53e73b5da3.webp"
+    },
+    {
+      "id": "cat7-s-008",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您现在的位置为M滑",
+        "B": "黄底黑字为强制性指令标记牌，未经管制部门允许不可进入",
+        "C": "黑底黄字为强制性指令标记牌，未经管制部门允许不可进入",
+        "D": "红底白字为强制性指令标记牌，未经管制部门允许不可进入"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/3d53e73b5da3.webp"
+    },
+    {
+      "id": "cat7-s-009",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "表示前方为仪表着陆系统保护区，未经批准，禁止进入",
+        "B": "表示前方为仪表着陆系统保护区，无需批准，可以进入",
+        "C": "表示前方为施工区域，可以直接进入，进入前应注意避让航空器",
+        "D": "表示前方为施工区域，需向管制员申请，批准后方可进入，进入前应注意避让航空器"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/3d53e73b5da3.webp"
+    },
+    {
+      "id": "cat7-s-010",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您现在的位置为A滑",
+        "B": "您现在的位置为L21滑",
+        "C": "您现在的位置为Y滑",
+        "D": "您现在的位置为A2滑"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/c61c27bf1367.webp"
+    },
+    {
+      "id": "cat7-s-011",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向右可前往A2滑",
+        "B": "您向右可前往A滑",
+        "C": "您向右可前往L22滑",
+        "D": "您向右可前往L20滑"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/c61c27bf1367.webp"
+    },
+    {
+      "id": "cat7-s-012",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向左可前往A2滑",
+        "B": "您向右可前往A2滑",
+        "C": "您向前可前往A滑",
+        "D": "您向左可前往A滑"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/c61c27bf1367.webp"
+    },
+    {
+      "id": "cat7-s-013",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向前可前往A2滑",
+        "B": "您向右可前往A2滑",
+        "C": "您向左可前往A2滑",
+        "D": "您向前可前往A滑"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/c61c27bf1367.webp"
+    },
+    {
+      "id": "cat7-s-014",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您现在的位置为M滑",
+        "B": "您现在的位置为Q11滑",
+        "C": "您现在的位置为P10滑",
+        "D": "您现在的位置为Q滑"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/a8a624517a3d.webp"
+    },
+    {
+      "id": "cat7-s-015",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向左可前往P10滑",
+        "B": "您向右可前往P10滑",
+        "C": "您向前可前往P10滑",
+        "D": "您向左可前往Q11滑"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/a8a624517a3d.webp"
+    },
+    {
+      "id": "cat7-s-016",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向左可前往P10滑",
+        "B": "您向右可前往P10滑",
+        "C": "您向前可前往M滑",
+        "D": "您向左可前往M滑"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/a8a624517a3d.webp"
+    },
+    {
+      "id": "cat7-s-017",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中组合标记牌的说法，正确的是（）（2025）",
+      "options": {
+        "A": "您向左可前往Q11滑",
+        "B": "您向右可前往M滑",
+        "C": "您向前可前往M滑",
+        "D": "您向左可前往P10滑"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/a8a624517a3d.webp"
+    },
+    {
+      "id": "cat7-s-018",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，当前所处于的滑行道为（）（2025）",
+      "options": {
+        "A": "Y滑行道",
+        "B": "Y18滑行道",
+        "C": "Y19滑行道",
+        "D": "Y20滑行道"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/e2ce2da80169.webp"
+    },
+    {
+      "id": "cat7-s-019",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，如需前往Y18滑行道，应当（）（2025）",
+      "options": {
+        "A": "直行",
+        "B": "左转",
+        "C": "右转",
+        "D": "后退"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/e2ce2da80169.webp"
+    },
+    {
+      "id": "cat7-s-020",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，如需前往Y滑行道，应当（）（2025）",
+      "options": {
+        "A": "直行",
+        "B": "左转",
+        "C": "右转",
+        "D": "后退"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/e2ce2da80169.webp"
+    },
+    {
+      "id": "cat7-s-021",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为（）（2025）",
+      "options": {
+        "A": "跑道中线标志",
+        "B": "跑道边线标志",
+        "C": "滑行道中线标志",
+        "D": "滑行道边线标志"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/a0074d038705.webp"
+    },
+    {
+      "id": "cat7-s-022",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为（）（2025）",
+      "options": {
+        "A": "跑道中线标志",
+        "B": "跑道边线标志",
+        "C": "滑行道中线标志",
+        "D": "滑行道边线标志"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/6cf58c72e581.webp"
+    },
+    {
+      "id": "cat7-s-023",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中所处的位置为（）（2025）",
+      "options": {
+        "A": "FX5停机位",
+        "B": "FX4停机位",
+        "C": "FX24停机位",
+        "D": "FX25停机位"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/35ebde24c6b0.webp"
+    },
+    {
+      "id": "cat7-s-024",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中所处的位置为（）（2025）",
+      "options": {
+        "A": "255停机位",
+        "B": "256停机位",
+        "C": "250停机位",
+        "D": "254停机位"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/38e0af598f91.webp"
+    },
+    {
+      "id": "cat7-s-025",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指的地面装置是（）（2025）",
+      "options": {
+        "A": "跑道中线灯",
+        "B": "驱蚊灯",
+        "C": "滑行道中线灯",
+        "D": "滑行道边灯"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/73083f8af9dc.webp"
+    },
+    {
+      "id": "cat7-s-026",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "途径图中红色箭头所标示的路口时，下列描述正确的是（）（2025）",
+      "options": {
+        "A": "可以直行进入前方区域",
+        "B": "可以左转进入前方区域",
+        "C": "可以右转进入前方区域",
+        "D": "未经批准，禁止进入前方区域"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/c69cd642405f.webp"
+    },
+    {
+      "id": "cat7-s-027",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中灯具是（），设置于即将进入跑道前的滑行道区域一侧，用于警示前方为跑道区域，未获管制员许可，禁止进入。（2025）",
+      "options": {
+        "A": "跑道中线灯",
+        "B": "跑道入口灯",
+        "C": "跑道警戒灯",
+        "D": "跑道末端灯"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/6f2ce39de881.webp"
+    },
+    {
+      "id": "cat7-s-028",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，当前所处位置为M9滑行道，如果继续如果继续直行为（）（2025）",
+      "options": {
+        "A": "航站楼",
+        "B": "东一跑道",
+        "C": "东二跑道",
+        "D": "西跑道"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/bd992c8760d2.webp"
+    },
+    {
+      "id": "cat7-s-029",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中所处的位置为（）（2025）",
+      "options": {
+        "A": "410停机位",
+        "B": "411停机位",
+        "C": "412停机位",
+        "D": "413停机位"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/5c7888ca2455.webp"
+    },
+    {
+      "id": "cat7-s-030",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中所处的位置为（）（2025）",
+      "options": {
+        "A": "205停机位",
+        "B": "206停机位",
+        "C": "207停机位",
+        "D": "208停机位"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/de5839613df6.webp"
+    },
+    {
+      "id": "cat7-s-031",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是（）（2025）",
+      "options": {
+        "A": "服务车道边线",
+        "B": "滑行道边线",
+        "C": "翼尖净距线",
+        "D": "跑道中线"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/41c1667daca8.webp"
+    },
+    {
+      "id": "cat7-s-032",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是翼尖净距线，下列说法正确的是（2025）",
+      "options": {
+        "A": "翼尖净距线是为避免服务车辆、设备及人员对滑行道上运行飞机的干扰而设置的，未经过批准禁止跨越进入滑行道区域。",
+        "B": "图中红色方框区域，只要佩戴控制区通行证和穿着反光衣的人员，均可以进入",
+        "C": "图中红色圆圈区域的反光锥，可以随意拿走。",
+        "D": "以上都正确。"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/07b9c4b9c4e4.webp"
+    },
+    {
+      "id": "cat7-s-033",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "只要红色方框内无航空器运行，任何人员车辆可以随意进出。",
+        "B": "图中红色方框区域，只要佩戴控制区通行证和穿着反光衣的人员，均可以进入",
+        "C": "图中红色方框区域，未经批准，禁止进入",
+        "D": "以上说法均错误"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/2e047c40af8f.webp"
+    },
+    {
+      "id": "cat7-s-034",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域为（）（2025）",
+      "options": {
+        "A": "作业等待区",
+        "B": "机位安全区",
+        "C": "廊桥活动区",
+        "D": "设备停放区"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/46bc68a853e2.webp"
+    },
+    {
+      "id": "cat7-s-035",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中箭头所指区域的使用规则，以下说法正确的是（）（2025）",
+      "options": {
+        "A": "保障作业期间，所有的地面保障作业人员可以进入",
+        "B": "非保障作业期间，所有的地面保障作业人员也可以进入",
+        "C": "当夏季太阳比较晒的时候，所有人员均可以进入席地而坐休息",
+        "D": "除保障作业期间的廊桥操作人员、车辆因工作可以进入外，其它人员车辆不得进入"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/46bc68a853e2.webp"
+    },
+    {
+      "id": "cat7-s-036",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，图中箭头所指的地面标线为服务车道边线，以下说法正确的是（）（2025）",
+      "options": {
+        "A": "人员可以越过服务车道边线进入黄色阴影区域",
+        "B": "为减少穿行时间，行人可以直接横穿黄色阴影区域进到对面区域",
+        "C": "行人穿行上述区域时，应沿着右侧航站楼滴水檐下方区域通行",
+        "D": "黄色阴影区域为服务车道区域"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/3653090b591d.webp"
+    },
+    {
+      "id": "cat7-s-037",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，图中箭头所指的地面标线为服务车道边线，以下说法错误的是（）（2025）",
+      "options": {
+        "A": "人员禁止越过服务车道边线进入黄色阴影区域",
+        "B": "为减少穿行时间，行人可以直接横穿黄色阴影区域进到对面区域",
+        "C": "行人穿行上述区域时，应沿着右侧航站楼滴水檐下方区域通行",
+        "D": "黄色阴影区域为黄色阴影区域为航空器运行区，禁止进入"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/ddedd87762fc.webp"
+    },
+    {
+      "id": "cat7-s-038",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "遇到如图所示防撞灯开启、牵引车已到位的场景时，下列说法错误的是（）（2025）",
+      "options": {
+        "A": "可以直接穿行",
+        "B": "在箭头所指飞机的机位安全线外等待",
+        "C": "进入附近机位作业等待区等待",
+        "D": "进入附近停放有航空器且不处于推出状态的机位安全线内等待"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/3a5415c526d1.webp"
+    },
+    {
+      "id": "cat7-s-039",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "遇到如图所示防撞灯开启、牵引车已到位的场景时，下列说法错误的是（）（2025）",
+      "options": {
+        "A": "在箭头所指飞机的机位安全线外等待",
+        "B": "进入附近机位作业等待区等待",
+        "C": "进入附近停放有航空器且不处于推出状态的机位安全线内等待",
+        "D": "进入图中圆圈所示区域等待"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/c46584767d11.webp"
+    },
+    {
+      "id": "cat7-s-040",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "如图所示，遇航空器在滑行时，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "可以直接穿行",
+        "B": "可以右转",
+        "C": "待应当停止等待，待飞机滑出后再穿行",
+        "D": "以上说法均正确"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/2b06ade579df.webp"
+    },
+    {
+      "id": "cat7-s-041",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "当你在飞行区内遇到如图所示场景时，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "可以步行从引导人员和正在被引导入位的航空器间穿行",
+        "B": "可以驾车从引导人员和正在被引导入位的航空器间穿行",
+        "C": "需等到引导员引导动作结束后方可继续前行",
+        "D": "以上说法均正确"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/e4e29749f0df.webp"
+    },
+    {
+      "id": "cat7-s-042",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "当你在飞行区内遇到如图所示场景时，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "可以步行从泊位引导系统和正在被引导入位的航空器间穿行",
+        "B": "可以驾车从泊位引导系统和正在被引导入位的航空器间穿行",
+        "C": "需等到泊位引导系统显示”0K”字样后方可继续前行",
+        "D": "以上说法均错误"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/12f58746a608.webp"
+    },
+    {
+      "id": "cat7-s-043",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于机坪上设置的灭火箱，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "发现周围有火情时，可以打开使用配置的灭火器进行灭火",
+        "B": "飞机试车的时候，可以使用内部配置的灭火器摆放在机位上进行戒备",
+        "C": "机坪上发现垃圾时，应拾起丢入灭火箱内",
+        "D": "保障人员随身携带的书包、工具可以放入箱内临时存放"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/34edf91382b2.webp"
+    },
+    {
+      "id": "cat7-s-044",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于图中绿色标志，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "标志为紧急疏散路线指引标志，沿着标识所标记的方向可以找到最近的紧急疏散集结点",
+        "B": "紧急情况发生时，应按照标识所示相反方向前往紧急疏散集结点集合",
+        "C": "标志为机位指引标志，沿着标识所标记的方向可以找到离你最近的近机位",
+        "D": "标志为停车位指引标志，沿着标识所标记的方向可以找到离你最近的停车位"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/04af3d93290f.webp"
+    },
+    {
+      "id": "cat7-s-045",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中为正在保障的航空器，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "任何人员可以拔掉正在给航空器供电的电源线",
+        "B": "任何人员可以撤掉航空器机头前方的反光锥",
+        "C": "任何人员可以触摸航空器",
+        "D": "以上说法均错误"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/957c5b4c3b40.webp"
+    },
+    {
+      "id": "cat7-s-046",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中为正在保障的航空器，下列说法正确的是（）（2025）",
+      "options": {
+        "A": "可以拔掉正在给航空器供电的电源线",
+        "B": "可以撤离掉航空器机头前方的反光锥",
+        "C": "可以触摸航空器",
+        "D": "非航空器保障作业人员禁止进入进位安全线内，不得触摸航空器以及正在为航空器提供保障的车辆及设备。"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/957c5b4c3b40.webp"
+    },
+    {
+      "id": "cat7-s-047",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "图中航空器推出时，人员可以站在（）号位等待（2025）",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/0e8d4ee8f427.webp"
+    },
+    {
+      "id": "cat7-s-048",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字，以下属于是白云机场西一跑道编号的是（）（2025）",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "C",
+      "tags": [],
+      "optionImages": {
+        "A": "./data/images/cat7/9a69b1853f57.webp",
+        "B": "./data/images/cat7/0e5931c87f07.webp",
+        "C": "./data/images/cat7/130d290e4e05.webp",
+        "D": "./data/images/cat7/06f83165b734.webp"
+      }
+    },
+    {
+      "id": "cat7-s-049",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字，以下属于是白云机场西二跑道编号的是（）（2025）",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "D",
+      "tags": [],
+      "optionImages": {
+        "A": "./data/images/cat7/9a69b1853f57.webp",
+        "B": "./data/images/cat7/0e5931c87f07.webp",
+        "C": "./data/images/cat7/130d290e4e05.webp",
+        "D": "./data/images/cat7/06f83165b734.webp"
+      }
+    },
+    {
+      "id": "cat7-s-050",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字，以下属于是白云机场东二跑道编号的是（）（2025）",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "B",
+      "tags": [],
+      "optionImages": {
+        "A": "./data/images/cat7/9a69b1853f57.webp",
+        "B": "./data/images/cat7/0e5931c87f07.webp",
+        "C": "./data/images/cat7/130d290e4e05.webp",
+        "D": "./data/images/cat7/06f83165b734.webp"
+      }
+    },
+    {
+      "id": "cat7-s-051",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字，以下属于是白云机场东一跑道编号的是（）（2025）",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "answer": "A",
+      "tags": [],
+      "optionImages": {
+        "A": "./data/images/cat7/9a69b1853f57.webp",
+        "B": "./data/images/cat7/0e5931c87f07.webp",
+        "C": "./data/images/cat7/130d290e4e05.webp",
+        "D": "./data/images/cat7/06f83165b734.webp"
+      }
+    },
+    {
+      "id": "cat7-s-052",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西一跑道北端",
+        "C": "西二跑道南端",
+        "D": "西二跑道北端"
+      },
+      "answer": "B",
+      "tags": [],
+      "image": "./data/images/cat7/ade7560856dd.webp"
+    },
+    {
+      "id": "cat7-s-053",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西一跑道北端",
+        "C": "西二跑道南端",
+        "D": "西二跑道北端"
+      },
+      "answer": "D",
+      "tags": [],
+      "image": "./data/images/cat7/b23a83157e71.webp"
+    },
+    {
+      "id": "cat7-s-054",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西一跑道北端",
+        "C": "西二跑道南端",
+        "D": "西二跑道北端"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/1530dfdce368.webp"
+    },
+    {
+      "id": "cat7-s-055",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号标记牌时，说明你正位于（）（2025）",
+      "options": {
+        "A": "西一跑道南端",
+        "B": "西一跑道北端",
+        "C": "西二跑道南端",
+        "D": "西二跑道北端"
+      },
+      "answer": "C",
+      "tags": [],
+      "image": "./data/images/cat7/3b6edf3e612d.webp"
+    },
+    {
+      "id": "cat7-s-056",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "途经图中标识牌标所标示的路口时，下列描述正确的是（）（2025）",
+      "options": {
+        "A": "可以直行进入前方区域",
+        "B": "可以左转进入前方区域",
+        "C": "可以右转进入前方区域",
+        "D": "未经批准，禁止进入前方区域"
+      },
+      "answer": "A",
+      "tags": [],
+      "image": "./data/images/cat7/4add5237b015.webp"
+    },
+    {
+      "id": "cat7-s-057",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "关于停机位内佩戴帽子的描述正确的是（2025）",
+      "options": {
+        "A": "可以戴帽子，但必须做好系留固定",
+        "B": "可以戴帽子，不必须做好系留固定",
+        "C": "不可以戴帽子",
+        "D": "下雨时戴帽子，可以不做系留固定"
+      },
+      "answer": "A",
+      "tags": []
+    },
+    {
+      "id": "cat7-s-058",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "single",
+      "typeLabel": "单选题",
+      "difficulty": "A",
+      "question": "以下行为正确的是（2025）",
+      "options": {
+        "A": "可以佩戴无系留固定装置的帽子",
+        "B": "可以在飞机发动机旁边打伞",
+        "C": "可以将生活垃圾丢入FOD桶内",
+        "D": "可以在飞行区员工休息室内吃饭"
+      },
+      "answer": "D",
+      "tags": []
+    },
+    {
+      "id": "cat7-j-001",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（20R-02L)，图片中的编号为白云机场西一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9a69b1853f57.webp",
+      "explanation": "跑道号码标记牌为红底白字（20R-02L)，图片中的编号为白云机场东一跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-002",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（02R-20L)，图片中的编号为白云机场西一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/0e5931c87f07.webp",
+      "explanation": "跑道号码标记牌为红底白字（02R-20L)，图片中的编号为白云机场东二跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-003",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（20R-02L)，图片中的编号为白云机场东一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9a69b1853f57.webp"
+    },
+    {
+      "id": "cat7-j-004",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（02R-20L)，图片中的编号为白云机场东一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/0e5931c87f07.webp",
+      "explanation": "跑道号码标记牌为红底白字（02R-20L)，图片中的编号为白云机场东二跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-005",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（20R-02L)，图片中的编号为白云机场东二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9a69b1853f57.webp",
+      "explanation": "跑道号码标记牌为红底白字（20R-02L)，图片中的编号为白云机场东一跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-006",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字（02R-20L)，图片中的编号为白云机场东二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/0e5931c87f07.webp"
+    },
+    {
+      "id": "cat7-j-007",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你可以继续直行。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/e19b16868dd6.webp",
+      "explanation": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你必须在标志牌前停止通行，等待管制员指令再做移动。"
+    },
+    {
+      "id": "cat7-j-008",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你可以左转。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/e19b16868dd6.webp",
+      "explanation": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你必须在标志牌前停止通行，等待管制员指令再做移动。"
+    },
+    {
+      "id": "cat7-j-009",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你可以右转。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/e19b16868dd6.webp",
+      "explanation": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你必须在标志牌前停止通行，等待管制员指令再做移动。"
+    },
+    {
+      "id": "cat7-j-010",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如果您因作业需要进入跑滑道作业的，看到正前方为此标志时候代表你必须在标志牌前停止通行，等待管制员指令再做移动。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/e19b16868dd6.webp"
+    },
+    {
+      "id": "cat7-j-011",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4cf8df34258f.webp",
+      "explanation": "看到以下跑道编号（02L）标记牌时，说明你正位于东一跑道南端。"
+    },
+    {
+      "id": "cat7-j-012",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2e972f3fae9f.webp",
+      "explanation": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道南端。"
+    },
+    {
+      "id": "cat7-j-013",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2e972f3fae9f.webp"
+    },
+    {
+      "id": "cat7-j-014",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2e972f3fae9f.webp",
+      "explanation": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道南端。"
+    },
+    {
+      "id": "cat7-j-015",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2e972f3fae9f.webp",
+      "explanation": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道南端。"
+    },
+    {
+      "id": "cat7-j-016",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02L)标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2e972f3fae9f.webp",
+      "explanation": "看到以下跑道编号（02L)标记牌时，说明你正位于东一跑道南端。"
+    },
+    {
+      "id": "cat7-j-017",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp",
+      "explanation": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。"
+    },
+    {
+      "id": "cat7-j-018",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp",
+      "explanation": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。"
+    },
+    {
+      "id": "cat7-j-019",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp",
+      "explanation": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。"
+    },
+    {
+      "id": "cat7-j-020",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp",
+      "explanation": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。"
+    },
+    {
+      "id": "cat7-j-021",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp"
+    },
+    {
+      "id": "cat7-j-022",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/abdd2f882022.webp",
+      "explanation": "看到以下跑道编号（02R)标记牌时，说明你正位于东二跑道南端。"
+    },
+    {
+      "id": "cat7-j-023",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp",
+      "explanation": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。"
+    },
+    {
+      "id": "cat7-j-024",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp",
+      "explanation": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。"
+    },
+    {
+      "id": "cat7-j-025",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp",
+      "explanation": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。"
+    },
+    {
+      "id": "cat7-j-026",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp"
+    },
+    {
+      "id": "cat7-j-027",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp",
+      "explanation": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。"
+    },
+    {
+      "id": "cat7-j-028",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20R)标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/9c383be7adc5.webp",
+      "explanation": "看到以下跑道编号（20R)标记牌时，说明你正位于东一跑道北端。"
+    },
+    {
+      "id": "cat7-j-029",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp",
+      "explanation": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。"
+    },
+    {
+      "id": "cat7-j-030",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp",
+      "explanation": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。"
+    },
+    {
+      "id": "cat7-j-031",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp",
+      "explanation": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。"
+    },
+    {
+      "id": "cat7-j-032",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp",
+      "explanation": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。"
+    },
+    {
+      "id": "cat7-j-033",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp",
+      "explanation": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。"
+    },
+    {
+      "id": "cat7-j-034",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（20L)标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/05e576b9d1a0.webp"
+    },
+    {
+      "id": "cat7-j-035",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q9滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp"
+    },
+    {
+      "id": "cat7-j-036",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息（←M→），表示您向左或向右均可前往M滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp"
+    },
+    {
+      "id": "cat7-j-037",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中红底白字为强制性指令标记牌，未经管制部门允许不可进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp"
+    },
+    {
+      "id": "cat7-j-038",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中红底白字为强制性指令标记牌，表示该区域为仪表着陆系统敏感区。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中红底白字为强制性指令标记牌，未经管制部门允许不可进入。"
+    },
+    {
+      "id": "cat7-j-039",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置（←M→），您现在的位置为M滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q9滑。"
+    },
+    {
+      "id": "cat7-j-040",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为ILS区域。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q9滑。"
+    },
+    {
+      "id": "cat7-j-041",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往Q9滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息（←M→），表示您向左或向右均可前往M滑。"
+    },
+    {
+      "id": "cat7-j-042",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往ILS区域。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息（←M→），表示您向左或向右均可前往M滑。"
+    },
+    {
+      "id": "cat7-j-043",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中红底白字为强制性指令标记牌，表示该区域可以直接进入。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中红底白字为强制性指令标记牌，未经管制部门允许不可进入。"
+    },
+    {
+      "id": "cat7-j-044",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中红底白字为强制性指令标记牌，表示即将进入跑道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/f5b424720a73.webp",
+      "explanation": "图中标记牌中红底白字为强制性指令标记牌，未经管制部门允许不可进入。"
+    },
+    {
+      "id": "cat7-j-045",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为L21滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp"
+    },
+    {
+      "id": "cat7-j-046",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为A滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为L21滑。"
+    },
+    {
+      "id": "cat7-j-047",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为A2滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为L21滑。"
+    },
+    {
+      "id": "cat7-j-048",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往A滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp"
+    },
+    {
+      "id": "cat7-j-049",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往L21滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往A滑。"
+    },
+    {
+      "id": "cat7-j-050",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往A2滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往A滑。"
+    },
+    {
+      "id": "cat7-j-051",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往A2滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp"
+    },
+    {
+      "id": "cat7-j-052",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往A滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fdae419b563c.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往A2滑。"
+    },
+    {
+      "id": "cat7-j-053",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q11滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp"
+    },
+    {
+      "id": "cat7-j-054",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为M滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q11滑。"
+    },
+    {
+      "id": "cat7-j-055",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为P10滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q11滑。"
+    },
+    {
+      "id": "cat7-j-056",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Q11滑。"
+    },
+    {
+      "id": "cat7-j-057",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往M滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp"
+    },
+    {
+      "id": "cat7-j-058",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往P10滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往M滑。"
+    },
+    {
+      "id": "cat7-j-059",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往Q11滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左或向右均可前往M滑。"
+    },
+    {
+      "id": "cat7-j-060",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往P10滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp"
+    },
+    {
+      "id": "cat7-j-061",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往M滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往P10滑。"
+    },
+    {
+      "id": "cat7-j-062",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往Q10滑。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往P10滑。"
+    },
+    {
+      "id": "cat7-j-063",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往跑道。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/bde69d21b249.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往P10滑。"
+    },
+    {
+      "id": "cat7-j-064",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y9滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y19滑。"
+    },
+    {
+      "id": "cat7-j-065",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y19滑。"
+    },
+    {
+      "id": "cat7-j-066",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y18滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y19滑。"
+    },
+    {
+      "id": "cat7-j-067",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y20滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黑底黄字的信息表示您所处的位置，您现在的位置为Y19滑。"
+    },
+    {
+      "id": "cat7-j-068",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向右可前往Y18滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp"
+    },
+    {
+      "id": "cat7-j-069",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向左可前往Y18滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向右可前往Y18滑。"
+    },
+    {
+      "id": "cat7-j-070",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向右可前往Y滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向右可前往Y18滑。"
+    },
+    {
+      "id": "cat7-j-071",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往Y滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp"
+    },
+    {
+      "id": "cat7-j-072",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往Y18滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向右可前往Y18滑。"
+    },
+    {
+      "id": "cat7-j-073",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往Y20滑（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b22ca8ecec32.webp",
+      "explanation": "图中标记牌中黄底黑字的信息表示方向信息，表示您向前可前往Y滑。"
+    },
+    {
+      "id": "cat7-j-074",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为滑行道中线标志(单线）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4987ed2c2c7a.webp"
+    },
+    {
+      "id": "cat7-j-075",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为跑道边线标志（单线）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4987ed2c2c7a.webp",
+      "explanation": "图中箭头所指的标志为滑行道中线标志(单线）。"
+    },
+    {
+      "id": "cat7-j-076",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为跑道中线标志（单线）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4987ed2c2c7a.webp",
+      "explanation": "图中箭头所指的标志为滑行道中线标志(单线）。"
+    },
+    {
+      "id": "cat7-j-077",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为滑行道边线标志（单线）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4987ed2c2c7a.webp",
+      "explanation": "图中箭头所指的标志为滑行道中线标志(单线）。"
+    },
+    {
+      "id": "cat7-j-078",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为滑行道边线标志（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/85b3e37fb7c9.webp"
+    },
+    {
+      "id": "cat7-j-079",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为滑行道中线标志（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/85b3e37fb7c9.webp",
+      "explanation": "图中箭头所指的标志为滑行道边线标志。"
+    },
+    {
+      "id": "cat7-j-080",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为跑道中线标志（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/85b3e37fb7c9.webp",
+      "explanation": "图中箭头所指的标志为滑行道边线标志。"
+    },
+    {
+      "id": "cat7-j-081",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的标志为跑道边线标志（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/85b3e37fb7c9.webp",
+      "explanation": "图中箭头所指的标志为滑行道边线标志。"
+    },
+    {
+      "id": "cat7-j-082",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为FX24停机位（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/569cc3ae35ce.webp"
+    },
+    {
+      "id": "cat7-j-083",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为FX24滑行道（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/569cc3ae35ce.webp",
+      "explanation": "图中黄底黑字的为机位标记牌，表示你所处的位置为FX24停机位。"
+    },
+    {
+      "id": "cat7-j-084",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为255停机位（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fa52d5599645.webp"
+    },
+    {
+      "id": "cat7-j-085",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为255滑行道（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/fa52d5599645.webp",
+      "explanation": "图中黄底黑字的为机位标记牌，表示你所处的位置为255停机位。"
+    },
+    {
+      "id": "cat7-j-086",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的地面装置是滑行道边灯（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a639d99c11a2.webp"
+    },
+    {
+      "id": "cat7-j-087",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的地面装置是滑行道中线灯（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a639d99c11a2.webp",
+      "explanation": "图中箭头所指的地面装置是滑行道边灯。"
+    },
+    {
+      "id": "cat7-j-088",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的地面装置是跑道中线灯（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a639d99c11a2.webp",
+      "explanation": "图中箭头所指的地面装置是滑行道边灯。"
+    },
+    {
+      "id": "cat7-j-089",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中标记牌表示车辆及人员未获得管制员许可，禁止左转（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b629d713d93f.webp"
+    },
+    {
+      "id": "cat7-j-090",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "在图中红色箭头位置，车辆及人员可以直接左转（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b629d713d93f.webp",
+      "explanation": "图中标记牌表示车辆及人员未获得管制员许可，禁止左转。"
+    },
+    {
+      "id": "cat7-j-091",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "途径图中红色箭头所标示的路口时，未经批准，禁止进入前方区域（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/0a1b5bb4745e.webp"
+    },
+    {
+      "id": "cat7-j-092",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，当前所处位置为M9滑行道，如果继续直行为东二跑道（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1fb32509da03.webp"
+    },
+    {
+      "id": "cat7-j-093",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，当前所处位置为M9滑行道，如果继续直行为东二跑道（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1fb32509da03.webp",
+      "explanation": "如图所示，当前所处位置为M9滑行道，如果继续直行为东二跑道。"
+    },
+    {
+      "id": "cat7-j-094",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，当前所处位置为M9滑行道，如果继续直行为西一跑道（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1fb32509da03.webp",
+      "explanation": "如图所示，当前所处位置为M9滑行道，如果继续直行为东二跑道。"
+    },
+    {
+      "id": "cat7-j-095",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为411停机位（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/e68c5bd6d52a.webp"
+    },
+    {
+      "id": "cat7-j-096",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中黄底黑字的为机位标记牌，表示你所处的位置为207停机位（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/30e305380081.webp"
+    },
+    {
+      "id": "cat7-j-097",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是服务车道边线（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3950d035610e.webp",
+      "explanation": "图中箭头所指的白色双实线是翼尖净距线，人员及车辆未经允许不得跨越。"
+    },
+    {
+      "id": "cat7-j-098",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是滑行道边线（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3950d035610e.webp",
+      "explanation": "图中箭头所指的白色双实线是翼尖净距线，人员及车辆未经允许不得跨越。"
+    },
+    {
+      "id": "cat7-j-099",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是翼尖净距线，人员及车辆未经允许不得跨越（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3950d035610e.webp"
+    },
+    {
+      "id": "cat7-j-100",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是跑道中线（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3950d035610e.webp",
+      "explanation": "图中箭头所指的白色双实线是翼尖净距线，人员及车辆未经允许不得跨越。"
+    },
+    {
+      "id": "cat7-j-101",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指的白色双实线是翼尖净距线，是为避免服务车辆、设备及人员对滑行道上运行飞机的干扰而设置的，未经过批准禁止跨越进入滑行道区域（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3950d035610e.webp"
+    },
+    {
+      "id": "cat7-j-102",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中红色方框区域，只要佩戴控制区通行证和穿着反光衣的人员，均可以进入（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/45516ab5b814.webp",
+      "explanation": "图中红色方框区域，未经批准，禁止进入。"
+    },
+    {
+      "id": "cat7-j-103",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中红色圆圈区域的反光锥，可以随意拿起来进行拍照（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/45516ab5b814.webp",
+      "explanation": "图中红色圆圈区域的反光锥严禁随意拿取、移动或拿起来拍照，且图中红色方框区域未经批准禁止进入。"
+    },
+    {
+      "id": "cat7-j-104",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "只要红色方框内无航空器运行，任何人员车辆可以随意进出（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/45516ab5b814.webp",
+      "explanation": "图中红色方框区域，未经批准，禁止进入。"
+    },
+    {
+      "id": "cat7-j-105",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中红色方框区域，未经批准，禁止进入（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/45516ab5b814.webp"
+    },
+    {
+      "id": "cat7-j-106",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域为作业等待区（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp",
+      "explanation": "图中箭头所指区域为廊桥活动区。"
+    },
+    {
+      "id": "cat7-j-107",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域为机位安全区（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp",
+      "explanation": "图中箭头所指区域为廊桥活动区。"
+    },
+    {
+      "id": "cat7-j-108",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域为廊桥活动区（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp"
+    },
+    {
+      "id": "cat7-j-109",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域为设备停放区（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp",
+      "explanation": "图中箭头所指区域为廊桥活动区。"
+    },
+    {
+      "id": "cat7-j-110",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域,保障作业期间，所有的地面保障作业人员可以进入（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp",
+      "explanation": "图中箭头所指区域,除保障作业期间的廊桥操作人员、车辆因工作可以进入外，其它人员车辆不得进入。"
+    },
+    {
+      "id": "cat7-j-111",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中箭头所指区域,除保障作业期间的廊桥操作人员、车辆因工作可以进入外，其它人员车辆不得进入（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/a210b2d8fbf5.webp"
+    },
+    {
+      "id": "cat7-j-112",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，图中箭头所指的地面标线为服务车道边线,人员禁止越过服务车道边线进入黄色阴影区域（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/83b57690751a.webp"
+    },
+    {
+      "id": "cat7-j-113",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，图中箭头所指的地面标线为服务车道边线,为减少穿行时间，行人可以直接横穿黄色阴影区域进到对面区域（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/83b57690751a.webp",
+      "explanation": "如图所示，图中箭头所指的地面标线为服务车道边线,黄色阴影区域为航空器运行区，禁止进入。"
+    },
+    {
+      "id": "cat7-j-114",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，图中箭头所指的地面标线为服务车道边线,黄色阴影区域为航空器运行区，禁止进入（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/83b57690751a.webp"
+    },
+    {
+      "id": "cat7-j-115",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示防撞灯开启、牵引车已到位的场景时，可以直接穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/8049cbb89601.webp",
+      "explanation": "遇到如图所示防撞灯开启、牵引车已到位的场景时，应当主动避让，避免阻挡航空器运行。"
+    },
+    {
+      "id": "cat7-j-116",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示防撞灯开启、牵引车已到位的场景时，应当主动避让，避免阻挡航空器运行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/8049cbb89601.webp"
+    },
+    {
+      "id": "cat7-j-117",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示防撞灯开启、牵引车已到位的场景时，只要飞机没在滑动，可以加速穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/8049cbb89601.webp",
+      "explanation": "遇到如图所示防撞灯开启、牵引车已到位的场景时，应当主动避让，避免阻挡航空器运行。"
+    },
+    {
+      "id": "cat7-j-118",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，遇航空器在滑行时，可以直接穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/d1c71f00b930.webp",
+      "explanation": "如图所示，遇航空器在滑行时，应当停止等待，待飞机滑出后再穿行。"
+    },
+    {
+      "id": "cat7-j-119",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，遇航空器在滑行时，应当加速直行通过（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/d1c71f00b930.webp",
+      "explanation": "如图所示，遇航空器在滑行时，应当停止等待，待飞机滑出后再穿行。"
+    },
+    {
+      "id": "cat7-j-120",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，遇航空器在滑行时，应当停止等待，待飞机滑出后再穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/d1c71f00b930.webp"
+    },
+    {
+      "id": "cat7-j-121",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,可以步行从引导人员和正在被引导入位的航空器间穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/cd833cfdd4dd.webp",
+      "explanation": "遇到如图所示场景时,需等到引导员引导动作结束后方可继续前行。"
+    },
+    {
+      "id": "cat7-j-122",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,可以驾车从引导人员和正在被引导入位的航空器间穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/cd833cfdd4dd.webp",
+      "explanation": "遇到如图所示场景时,需等到引导员引导动作结束后方可继续前行。"
+    },
+    {
+      "id": "cat7-j-123",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,需等到引导员引导动作结束后方可继续前行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/cd833cfdd4dd.webp"
+    },
+    {
+      "id": "cat7-j-124",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,可以步行从泊位引导系统和正在被引导入位的航空器间穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2bd3e2797f4c.webp",
+      "explanation": "遇到如图所示场景时,需等到泊位引导系统显示”0K”字样后方可继续前行。"
+    },
+    {
+      "id": "cat7-j-125",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,可以驾车从泊位引导系统和正在被引导入位的航空器间穿行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2bd3e2797f4c.webp",
+      "explanation": "遇到如图所示场景时,需等到泊位引导系统显示”0K”字样后方可继续前行。"
+    },
+    {
+      "id": "cat7-j-126",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "遇到如图所示场景时,需等到泊位引导系统显示”0K”字样后方可继续前行（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2bd3e2797f4c.webp"
+    },
+    {
+      "id": "cat7-j-127",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，机坪上设置有的灭火箱，发现周围有火情时，可以使用配置的灭火器进行灭火（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/6f5b2ebc9174.webp"
+    },
+    {
+      "id": "cat7-j-128",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，机坪上设置有的灭火箱，禁止将垃圾丢入箱内（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/6f5b2ebc9174.webp"
+    },
+    {
+      "id": "cat7-j-129",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "如图所示，机坪上设置有的灭火箱，禁止所有人员将随身携带的书包、工具放入箱内（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/6f5b2ebc9174.webp"
+    },
+    {
+      "id": "cat7-j-130",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中绿色标志为紧急疏散路线指引标志，沿着标识所标记的方向可以找到最近的紧急疏散集结点（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/62378b013c54.webp"
+    },
+    {
+      "id": "cat7-j-131",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中为正在保障的航空器,任何人员可以撤掉航空器机头前方的反光锥（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3806ccbc3ca6.webp",
+      "explanation": "图中为正在保障的航空器,非航空器保障作业人员禁止进入进位安全线内，不得触摸航空器以及正在为航空器提供保障的车辆及设备。"
+    },
+    {
+      "id": "cat7-j-132",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中为正在保障的航空器,任何人员可以触摸航空器（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3806ccbc3ca6.webp",
+      "explanation": "图中为正在保障的航空器,非航空器保障作业人员禁止进入进位安全线内，不得触摸航空器以及正在为航空器提供保障的车辆及设备。"
+    },
+    {
+      "id": "cat7-j-133",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中为正在保障的航空器,非航空器保障作业人员禁止进入进位安全线内，不得触摸航空器以及正在为航空器提供保障的车辆及设备（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3806ccbc3ca6.webp"
+    },
+    {
+      "id": "cat7-j-134",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中航空器推出时，人员可以站在1号位等待（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2f4cbe79dc28.webp",
+      "explanation": "图中航空器推出时，人员可以站在3号位等待。"
+    },
+    {
+      "id": "cat7-j-135",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中航空器推出时，人员可以站在2号位等待（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2f4cbe79dc28.webp",
+      "explanation": "图中航空器推出时，人员可以站在3号位等待。"
+    },
+    {
+      "id": "cat7-j-136",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中航空器推出时，人员可以站在3号位等待（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2f4cbe79dc28.webp"
+    },
+    {
+      "id": "cat7-j-137",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图中航空器推出时，人员可以站在4号位等待（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/2f4cbe79dc28.webp",
+      "explanation": "图中航空器推出时，人员可以站在3号位等待。"
+    },
+    {
+      "id": "cat7-j-138",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场西一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/130d290e4e05.webp"
+    },
+    {
+      "id": "cat7-j-139",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场西二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/130d290e4e05.webp",
+      "explanation": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场西一跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-140",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场东一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/130d290e4e05.webp",
+      "explanation": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场西一跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-141",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场东二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/130d290e4e05.webp",
+      "explanation": "跑道号码标记牌为红底白字(01R-19L)，图片中的编号为白云机场西一跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-142",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场西二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/06f83165b734.webp"
+    },
+    {
+      "id": "cat7-j-143",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场西一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/06f83165b734.webp",
+      "explanation": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场西二跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-144",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场东一跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/06f83165b734.webp",
+      "explanation": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场西二跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-145",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场东二跑道的跑道编号（）（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/06f83165b734.webp",
+      "explanation": "跑道号码标记牌为红底白字(01L-19R)，图片中的编号为白云机场西二跑道的跑道编号。"
+    },
+    {
+      "id": "cat7-j-146",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp"
+    },
+    {
+      "id": "cat7-j-147",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-148",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-149",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-150",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-151",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-152",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-153",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19R）标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b23a83157e71.webp",
+      "explanation": "看到以下跑道编号（19R）标记牌时，说明你正位于西二跑道北端。"
+    },
+    {
+      "id": "cat7-j-154",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于西二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-155",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于西二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-156",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp"
+    },
+    {
+      "id": "cat7-j-157",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-158",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-159",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-160",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-161",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（19L）标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/ade7560856dd.webp",
+      "explanation": "看到以下跑道编号（19L）标记牌时，说明你正位于西一跑道北端。"
+    },
+    {
+      "id": "cat7-j-162",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于西二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-163",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于西二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-164",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-165",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp"
+    },
+    {
+      "id": "cat7-j-166",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-167",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-168",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-169",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01R）标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/1530dfdce368.webp",
+      "explanation": "看到以下跑道编号（01R）标记牌时，说明你正位于西一跑道南端。"
+    },
+    {
+      "id": "cat7-j-170",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-171",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp"
+    },
+    {
+      "id": "cat7-j-172",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于西一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-173",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于西一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-174",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于东二跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-175",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于东二跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-176",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于东一跑道北端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-177",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "看到以下跑道编号（01L）标记牌时，说明你正位于东一跑道南端。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/3b6edf3e612d.webp",
+      "explanation": "看到以下跑道编号（01L）标记牌时，说明你正位于西二跑道南端。"
+    },
+    {
+      "id": "cat7-j-178",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "途径图中红色箭头所标示的路口时，任何车辆在确认无航空器穿行后方可穿行。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/0a1b5bb4745e.webp"
+    },
+    {
+      "id": "cat7-j-179",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "途径图中指示牌所标示的路口时，车辆在确认无航空器穿行后方可穿行。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4add5237b015.webp"
+    },
+    {
+      "id": "cat7-j-180",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "途径图中指示牌所标示的路口时，未经批准，禁止进入前方区域（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/4add5237b015.webp",
+      "explanation": "途径图中指示牌所标示的路口时，车辆在确认无航空器穿行后方可穿行。"
+    },
+    {
+      "id": "cat7-j-181",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "飞行区内可以佩戴帽子，但是必须做好系留（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat7-j-182",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "进入停机位时内可以佩戴帽子，不需要系留（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "explanation": "进入停机位内如佩戴帽子必须做好系留（防止被航空器发动机吸入造成外来物损伤），严禁不系留佩戴帽子。"
+    },
+    {
+      "id": "cat7-j-183",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "下雨天时停机位内可以撑打雨伞（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "F",
+      "answerText": "错误",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "explanation": "下雨天停机位及机坪区域严禁撑打雨伞（防止被风吹跑造成外来物损伤或影响运行安全）。"
+    },
+    {
+      "id": "cat7-j-184",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "停机位内禁止撑打雨伞（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ]
+    },
+    {
+      "id": "cat7-j-185",
+      "categoryId": "cat7",
+      "category": "2025长期证飞行区安全知识",
+      "type": "judge",
+      "typeLabel": "判断题",
+      "difficulty": "A",
+      "question": "图片中的飞机正在推出，非机务保障送机人员禁止进入机位安全线红线内。（2025）",
+      "options": {
+        "T": "正确",
+        "F": "错误"
+      },
+      "answer": "T",
+      "answerText": "正确",
+      "tags": [
+        "t11",
+        "c1"
+      ],
+      "image": "./data/images/cat7/b7bbed972bfc.webp"
+    }
+  ]
+}

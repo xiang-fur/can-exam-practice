@@ -18,15 +18,21 @@ import {
   getCorrectAnswerText,
   getExplanationText,
   getExplanationLabel,
+  getQuestionImage,
+  getOptionImage,
+  hasOptionImages,
   shuffleArray
 } from './js/question-bank.js';
 import { ExamStorage } from './js/storage.js';
 import { ThemeManager } from './js/theme.js';
 import { WebAppManager } from './js/webapp.js';
 
+const REQUIRED_CATEGORY_IDS = new Set(['cat1', 'cat2', 'cat3', 'cat4', 'cat5']);
+
 const ICONS = {
   sun: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
-  moon: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>'
+  moon: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>',
+  zoom: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>'
 };
 
 const bank = createQuestionBank({ basePath: './data' });
@@ -40,6 +46,7 @@ const uiState = {
   autoNextTimerId: null,
   toastTimerId: null,
   confirmCallback: null,
+  lightboxSelectCallback: null,
   searchRevealed: new Set(),
   lastFilteredQuestions: []
 };
@@ -182,6 +189,50 @@ function closeAllModals() {
     el.classList.add('hidden');
   });
   uiState.confirmCallback = null;
+  resetLightboxState();
+}
+
+function resetLightboxState() {
+  uiState.lightboxSelectCallback = null;
+  const img = $('lightbox-img');
+  if (img) img.classList.remove('is-zoomed');
+  const zoomBtn = $('btn-lightbox-zoom');
+  if (zoomBtn) zoomBtn.textContent = '放大细节';
+  const selectBtn = $('btn-lightbox-select');
+  if (selectBtn) selectBtn.classList.add('hidden');
+}
+
+function openLightbox(src, caption = '图片预览', selectAction = null) {
+  if (!src) return;
+  resetLightboxState();
+  const img = $('lightbox-img');
+  img.src = src;
+  img.alt = caption || '放大预览图片';
+  $('lightbox-caption').textContent = caption || '图片预览';
+
+  const selectBtn = $('btn-lightbox-select');
+  if (selectAction && typeof selectAction.onSelect === 'function') {
+    uiState.lightboxSelectCallback = selectAction.onSelect;
+    selectBtn.textContent = selectAction.label || '选择此项';
+    selectBtn.classList.remove('hidden');
+  } else {
+    selectBtn.classList.add('hidden');
+  }
+
+  openModal('modal-lightbox');
+}
+
+function closeLightbox() {
+  closeModal('modal-lightbox');
+  resetLightboxState();
+}
+
+function toggleLightboxZoom() {
+  const img = $('lightbox-img');
+  if (!img) return;
+  const zoomed = img.classList.toggle('is-zoomed');
+  const zoomBtn = $('btn-lightbox-zoom');
+  if (zoomBtn) zoomBtn.textContent = zoomed ? '还原大小' : '放大细节';
 }
 
 function showConfirm(title, desc, okText, onConfirm, isDanger = true) {
@@ -218,14 +269,109 @@ async function initData() {
 }
 
 // =========================================================================
+// 题库范围选择（1～5 必选，6～7 可选并持久化到 localStorage）
+// =========================================================================
+function isCategoryRequired(categoryId) {
+  return REQUIRED_CATEGORY_IDS.has(categoryId);
+}
+
+function isCategoryIncluded(categoryId) {
+  if (isCategoryRequired(categoryId)) return true;
+  const optMap = storage.getSetting('optionalCategories') || {};
+  return optMap[categoryId] !== false;
+}
+
+function setOptionalCategoryIncluded(categoryId, included) {
+  if (isCategoryRequired(categoryId)) return;
+  const current = { ...(storage.getSetting('optionalCategories') || {}) };
+  current[categoryId] = Boolean(included);
+  storage.setSetting('optionalCategories', current);
+  updateExamCustomMax();
+  renderHome();
+}
+
+function getScopedQuestions() {
+  return bank.getAllQuestions().filter((q) => isCategoryIncluded(q.categoryId));
+}
+
+function computeBreakdown(questions) {
+  const counts = { single: 0, judge: 0, multiple: 0, total: questions.length };
+  questions.forEach((q) => {
+    if (q.type === 'single') counts.single += 1;
+    else if (q.type === 'judge') counts.judge += 1;
+    else if (q.type === 'multiple') counts.multiple += 1;
+  });
+  return counts;
+}
+
+function renderScopeSelector(categories, scopedTotal) {
+  const reqEl = $('scope-required-list');
+  const optEl = $('scope-optional-list');
+  if (!reqEl || !optEl) return;
+
+  reqEl.innerHTML = '';
+  optEl.innerHTML = '';
+
+  let selectedCatCount = 0;
+
+  categories.forEach((cat, idx) => {
+    const isReq = isCategoryRequired(cat.categoryId);
+    const included = isCategoryIncluded(cat.categoryId);
+    if (included) selectedCatCount += 1;
+    const tCount = (cat.counts && cat.counts.total) || bank.getQuestionsByCategory(cat.categoryId).length;
+    const shortName = cat.shortName || cat.category;
+
+    if (isReq) {
+      const pill = document.createElement('div');
+      pill.className = 'scope-req-pill';
+      pill.setAttribute('aria-label', `${shortName}（必选）`);
+      pill.innerHTML = `
+        <span class="scope-req-check" aria-hidden="true">✓</span>
+        <span class="scope-req-name">${idx + 1}. ${escapeHtml(shortName)}</span>
+        <span class="scope-tag scope-tag-req">必选</span>
+      `;
+      reqEl.appendChild(pill);
+    } else {
+      const row = document.createElement('label');
+      row.className = `scope-opt-row ${included ? 'is-checked' : ''}`;
+      row.innerHTML = `
+        <div class="scope-opt-main">
+          <div class="scope-opt-title-row">
+            <span class="scope-opt-name">${idx + 1}. ${escapeHtml(shortName)}</span>
+            <span class="scope-tag scope-tag-opt">可选</span>
+            ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
+          </div>
+          <div class="scope-opt-meta">共 ${tCount} 题 · ${included ? '已纳入刷题与模考范围' : '未纳入当前范围'}</div>
+        </div>
+        <span class="switch-inline scope-switch">
+          <input type="checkbox" ${included ? 'checked' : ''} data-scope-cat="${escapeHtml(cat.categoryId)}">
+          <span class="switch-track"></span>
+        </span>
+      `;
+      const checkbox = row.querySelector('input[type="checkbox"]');
+      checkbox.addEventListener('change', (e) => {
+        setOptionalCategoryIncluded(cat.categoryId, e.target.checked);
+      });
+      optEl.appendChild(row);
+    }
+  });
+
+  const pillEl = $('scope-summary-pill');
+  if (pillEl) {
+    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · ${scopedTotal} 题`;
+  }
+}
+
+// =========================================================================
 // 首页渲染
 // =========================================================================
 function renderHome() {
   const manifest = bank.getManifest();
   if (!manifest) return;
 
-  const allQuestions = bank.getAllQuestions();
-  const stats = storage.computeStats(allQuestions.map((q) => q.id));
+  const categories = bank.getCategories();
+  const scopedQuestions = getScopedQuestions();
+  const stats = storage.computeStats(scopedQuestions.map((q) => q.id));
   const pct = stats.total > 0 ? Math.round((stats.answered / stats.total) * 100) : 0;
 
   $('app-title').textContent = '白云机场长期证刷题';
@@ -239,7 +385,7 @@ function renderHome() {
   $('stat-progress-fill').style.width = `${pct}%`;
   $('stat-progress-track').setAttribute('aria-valuenow', String(pct));
 
-  const breakdown = bank.getBreakdown();
+  const breakdown = computeBreakdown(scopedQuestions);
   const parts = [`单选 ${breakdown.single}`, `判断 ${breakdown.judge}`];
   if (breakdown.multiple > 0) parts.push(`多选 ${breakdown.multiple}`);
   $('stat-bank-breakdown').textContent = parts.join(' · ');
@@ -247,12 +393,15 @@ function renderHome() {
 
   const lastAllIdx = storage.getLastIndex('all') || 0;
   $('meta-sequential').textContent =
-    stats.answered > 0 ? `上次练至第 ${Math.min(lastAllIdx + 1, stats.total)} 题` : `共 ${stats.total} 题按序练习`;
+    stats.answered > 0 && stats.total > 0
+      ? `上次练至第 ${Math.min(lastAllIdx + 1, stats.total)} 题`
+      : `当前范围共 ${stats.total} 题`;
 
   $('badge-wrong-count').textContent = String(storage.getWrongIds().length);
   $('badge-fav-count').textContent = String(storage.getFavoriteIds().length);
 
-  const categories = bank.getCategories();
+  renderScopeSelector(categories, scopedQuestions.length);
+
   $('category-count-hint').textContent = `共 ${categories.length} 个分类`;
 
   const listEl = $('category-list');
@@ -266,13 +415,20 @@ function renderHome() {
     const sCount = (cat.counts && cat.counts.single) || 0;
     const jCount = (cat.counts && cat.counts.judge) || 0;
     const tCount = (cat.counts && cat.counts.total) || catStats.total;
+    const isReq = isCategoryRequired(cat.categoryId);
+    const included = isCategoryIncluded(cat.categoryId);
 
     const card = document.createElement('div');
-    card.className = 'glass-card cat-card';
+    card.className = `glass-card cat-card${included ? '' : ' is-excluded'}`;
     card.innerHTML = `
       <div class="cat-card-top">
-        <div>
-          <div class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</div>
+        <div class="cat-title-col">
+          <div class="cat-name-row">
+            <span class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</span>
+            <span class="scope-tag ${isReq ? 'scope-tag-req' : 'scope-tag-opt'}">${isReq ? '必选' : '可选'}</span>
+            ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
+            ${included ? '' : '<span class="scope-tag scope-tag-excluded">未纳入当前范围</span>'}
+          </div>
           <div class="cat-counts">单选 ${sCount} · 判断 ${jCount} · 共 ${tCount} 题</div>
         </div>
         <div class="cat-acc">${accText}</div>
@@ -341,7 +497,7 @@ function startSession(config) {
 }
 
 function startSequentialAll() {
-  const qs = bank.getAllQuestions();
+  const qs = getScopedQuestions();
   startSession({
     mode: 'sequential',
     title: '顺序练习',
@@ -357,7 +513,7 @@ function startRandomAll() {
     mode: 'random',
     title: '随机刷题',
     usePersistedProgress: false,
-    questions: shuffleArray(bank.getAllQuestions())
+    questions: shuffleArray(getScopedQuestions())
   });
 }
 
@@ -418,21 +574,26 @@ function startFavorites() {
 // 模拟考试
 // =========================================================================
 function updateExamCustomMax() {
-  const total = bank.getAllQuestions().length || 292;
+  const total = getScopedQuestions().length || bank.getAllQuestions().length || 244;
   const input = $('exam-custom-count');
   input.max = String(total);
   if (Number(input.value) > total) input.value = String(total);
 }
 
 function startMockExam() {
-  const totalAvailable = bank.getAllQuestions().length;
+  const pool = getScopedQuestions();
+  const totalAvailable = pool.length;
+  if (totalAvailable === 0) {
+    showToast('当前题库范围暂无题目');
+    return;
+  }
   let count = parseInt($('exam-custom-count').value, 10);
   if (Number.isNaN(count) || count < 1) count = Math.min(100, totalAvailable);
   count = Math.min(count, totalAvailable);
 
   const durationMin = parseInt($('exam-duration-select').value, 10) || 60;
   const passScore = parseInt($('exam-pass-select').value, 10) || 80;
-  const examQuestions = bank.sample(count);
+  const examQuestions = bank.sample(count, pool);
 
   closeModal('modal-exam-config');
 
@@ -681,6 +842,25 @@ function renderQuizView() {
   $('q-wrong-badge').classList.toggle('hidden', !storage.isWrong(q.id));
   $('q-stem').textContent = `${num}. ${q.question}`;
 
+  // 题干配图渲染（含点击全屏灯箱放大）
+  const stemImgWrap = $('q-image-wrap');
+  const stemImgSrc = getQuestionImage(q);
+  if (stemImgSrc) {
+    stemImgWrap.innerHTML = `
+      <button type="button" class="question-image-btn" aria-label="点击放大查看题目配图">
+        <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" class="question-image">
+        <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
+      </button>
+    `;
+    stemImgWrap.querySelector('.question-image-btn').addEventListener('click', () => {
+      openLightbox(stemImgSrc, `第 ${num} 题配图`);
+    });
+    stemImgWrap.classList.remove('hidden');
+  } else {
+    stemImgWrap.innerHTML = '';
+    stemImgWrap.classList.add('hidden');
+  }
+
   const rec = getAnswerRecord(q);
   const isSubmitted = Boolean(rec && rec.submitted);
   const isMultiple = q.type === 'multiple';
@@ -693,31 +873,86 @@ function renderQuizView() {
     ? normalizeSelected(sess.draftMulti[q.id])
     : [];
 
+  const isImgOptions = hasOptionImages(q);
   const optionsEl = $('q-options');
   optionsEl.innerHTML = '';
+  optionsEl.classList.toggle('is-image-grid', isImgOptions);
 
   getOptionKeys(q).forEach((key) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'option-btn';
-    if (isMultiple) btn.classList.add('is-multi');
-    btn.dataset.optKey = key;
-
+    const optImgSrc = getOptionImage(q, key);
+    const optText = q.options && q.options[key] ? String(q.options[key]) : '';
     const isKeySelected = selectedKeys.includes(key);
     const isKeyCorrect = correctKeys.includes(key);
+    const displayKey = q.type === 'judge' ? (key === 'T' ? '✓' : '✗') : key;
 
-    if (isSubmitted && !isExam) {
-      btn.disabled = true;
-      if (isKeyCorrect) btn.classList.add('is-correct');
-      else if (isKeySelected && !isKeyCorrect) btn.classList.add('is-wrong');
+    let stateClass = '';
+    const locked = isSubmitted && !isExam;
+    if (locked) {
+      if (isKeyCorrect) stateClass = 'is-correct';
+      else if (isKeySelected && !isKeyCorrect) stateClass = 'is-wrong';
     } else if (isKeySelected) {
-      btn.classList.add('is-selected');
+      stateClass = 'is-selected';
     }
 
-    const displayKey = q.type === 'judge' ? (key === 'T' ? '✓' : '✗') : key;
+    if (optImgSrc) {
+      const card = document.createElement('div');
+      card.className = `option-card-img${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}`;
+      card.dataset.optKey = key;
+
+      const selectLabel = locked
+        ? isKeyCorrect
+          ? '正确答案'
+          : isKeySelected
+          ? '已选（错误）'
+          : `选项 ${displayKey}`
+        : isKeySelected
+        ? `已选 ${displayKey}`
+        : `选择 ${displayKey}`;
+
+      card.innerHTML = `
+        <button type="button" class="option-img-preview-btn" aria-label="放大查看选项 ${escapeHtml(displayKey)} 图片">
+          <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(displayKey)} 配图" loading="lazy" class="option-img">
+          <span class="option-zoom-pill" aria-hidden="true">${ICONS.zoom}</span>
+        </button>
+        <button type="button" class="option-img-select-btn" ${locked ? 'disabled' : ''}>
+          <span class="option-key">${escapeHtml(displayKey)}</span>
+          <span class="option-img-label">${escapeHtml(optText || selectLabel)}</span>
+        </button>
+      `;
+
+      card.querySelector('.option-img-preview-btn').addEventListener('click', () => {
+        openLightbox(
+          optImgSrc,
+          `选项 ${displayKey}`,
+          locked
+            ? null
+            : {
+                label: `选择 选项 ${displayKey}`,
+                onSelect: () => {
+                  closeLightbox();
+                  handleOptionSelect(key);
+                }
+              }
+        );
+      });
+
+      card.querySelector('.option-img-select-btn').addEventListener('click', () => {
+        handleOptionSelect(key);
+      });
+
+      optionsEl.appendChild(card);
+      return;
+    }
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `option-btn${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}`;
+    btn.dataset.optKey = key;
+    if (locked) btn.disabled = true;
+
     btn.innerHTML = `
       <span class="option-key">${escapeHtml(displayKey)}</span>
-      <span class="option-text">${escapeHtml(q.options[key])}</span>
+      <span class="option-text">${escapeHtml(optText)}</span>
     `;
 
     btn.addEventListener('click', () => handleOptionSelect(key));
@@ -979,14 +1214,42 @@ function renderSearchResults() {
     const item = document.createElement('article');
     item.className = 'glass-card glass-reading search-item';
 
+    const stemImgSrc = getQuestionImage(q);
+    const stemImgHtml = stemImgSrc
+      ? `<div class="search-image-wrap">
+           <button type="button" class="search-image-btn" data-zoom-src="${escapeHtml(stemImgSrc)}" data-zoom-caption="#${idx + 1} 题目配图" aria-label="点击放大查看题目配图">
+             <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" class="search-image">
+             <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
+           </button>
+         </div>`
+      : '';
+
+    const isImgOptions = hasOptionImages(q);
     const optionsHtml = getOptionKeys(q)
       .map((k) => {
         const isAns = revealed && correctKeys.includes(k);
         const keyLabel = q.type === 'judge' ? (k === 'T' ? '✓' : '✗') : `${k}.`;
+        const optImgSrc = getOptionImage(q, k);
+        const optText = q.options && q.options[k] ? String(q.options[k]) : '';
+
+        if (optImgSrc) {
+          return `
+            <div class="search-opt search-opt-img-card ${isAns ? 'is-answer' : ''}">
+              <div class="search-opt-img-head">
+                <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
+                ${optText ? `<span>${highlightText(optText, keyword)}</span>` : ''}
+              </div>
+              <button type="button" class="search-opt-img-btn" data-zoom-src="${escapeHtml(optImgSrc)}" data-zoom-caption="选项 ${escapeHtml(k)}" aria-label="点击放大查看选项 ${escapeHtml(k)} 图片">
+                <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(k)} 配图" loading="lazy" class="option-img">
+              </button>
+            </div>
+          `;
+        }
+
         return `
           <div class="search-opt ${isAns ? 'is-answer' : ''}">
             <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
-            <span>${highlightText(q.options[k], keyword)}</span>
+            <span>${highlightText(optText, keyword)}</span>
           </div>
         `;
       })
@@ -1014,9 +1277,16 @@ function renderSearchResults() {
         </button>
       </div>
       <h3 class="search-stem">${highlightText(q.question, keyword)}</h3>
-      <div class="search-options">${optionsHtml}</div>
+      ${stemImgHtml}
+      <div class="search-options${isImgOptions ? ' is-image-grid' : ''}">${optionsHtml}</div>
       ${answerBlockHtml}
     `;
+
+    item.querySelectorAll('[data-zoom-src]').forEach((zoomBtn) => {
+      zoomBtn.addEventListener('click', () => {
+        openLightbox(zoomBtn.dataset.zoomSrc, zoomBtn.dataset.zoomCaption || '图片预览');
+      });
+    });
 
     const favBtn = item.querySelector('[data-search-fav]');
     favBtn.addEventListener('click', () => {
@@ -1193,7 +1463,7 @@ function bindEvents() {
   $('exam-count-chips').addEventListener('click', (e) => {
     const chip = e.target.closest('.chip');
     if (!chip) return;
-    const total = bank.getAllQuestions().length;
+    const total = getScopedQuestions().length;
     const val = chip.dataset.count;
     const num = val === 'all' ? total : parseInt(val, 10);
     $('exam-custom-count').value = String(Math.min(num, total));
@@ -1203,7 +1473,7 @@ function bindEvents() {
   });
 
   $('exam-custom-count').addEventListener('input', () => {
-    const total = bank.getAllQuestions().length;
+    const total = getScopedQuestions().length;
     const val = parseInt($('exam-custom-count').value, 10);
     document.querySelectorAll('#exam-count-chips .chip').forEach((c) => {
       const chipNum = c.dataset.count === 'all' ? total : parseInt(c.dataset.count, 10);
@@ -1212,6 +1482,23 @@ function bindEvents() {
   });
 
   $('btn-start-exam').addEventListener('click', startMockExam);
+
+  // 灯箱事件绑定
+  $('btn-close-lightbox').addEventListener('click', closeLightbox);
+  $('btn-lightbox-zoom').addEventListener('click', toggleLightboxZoom);
+  $('lightbox-img').addEventListener('click', (e) => {
+    e.stopPropagation();
+    toggleLightboxZoom();
+  });
+  $('btn-lightbox-select').addEventListener('click', () => {
+    const cb = uiState.lightboxSelectCallback;
+    if (typeof cb === 'function') cb();
+  });
+  $('lightbox-stage').addEventListener('click', (e) => {
+    if (e.target === $('lightbox-stage')) {
+      closeLightbox();
+    }
+  });
 
   $('btn-result-home').addEventListener('click', () => {
     renderHome();
@@ -1330,7 +1617,11 @@ function bindEvents() {
   document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
     backdrop.addEventListener('click', (e) => {
       if (e.target === backdrop && backdrop.id !== 'modal-confirm') {
-        backdrop.classList.add('hidden');
+        if (backdrop.id === 'modal-lightbox') {
+          closeLightbox();
+        } else {
+          backdrop.classList.add('hidden');
+        }
       }
     });
   });

@@ -88,6 +88,21 @@ export function getExplanationLabel(q) {
   return '解析';
 }
 
+export function getQuestionImage(q) {
+  if (!q || typeof q.image !== 'string') return '';
+  return q.image.trim();
+}
+
+export function getOptionImage(q, key) {
+  if (!q || !q.optionImages || typeof q.optionImages[key] !== 'string') return '';
+  return q.optionImages[key].trim();
+}
+
+export function hasOptionImages(q) {
+  if (!q || !q.optionImages || typeof q.optionImages !== 'object') return false;
+  return Object.values(q.optionImages).some((v) => typeof v === 'string' && v.trim().length > 0);
+}
+
 export class QuestionBank {
   /**
    * @param {Object} [options]

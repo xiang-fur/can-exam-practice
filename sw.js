@@ -3,11 +3,12 @@
  *
  * 采用 Network-First（网络优先、离线回退缓存）策略：
  * 在线时自动获取最新题库与界面更新，断网或弱网时仍可完整离线刷题。
+ * 题库配图（./data/images/*）与分类文件在访问时自动缓存以兼顾首屏速度与离线可用性。
  *
  * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
 
-const CACHE_NAME = 'can-exam-practice-v1';
+const CACHE_NAME = 'can-exam-practice-v2';
 
 const PRECACHE_ASSETS = [
   './',
@@ -23,13 +24,7 @@ const PRECACHE_ASSETS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './data/manifest.json',
-  './data/all_questions.json',
-  './data/cat1_pass_overview.json',
-  './data/cat2_training_assessment.json',
-  './data/cat3_pass_usage.json',
-  './data/cat4_points_management.json',
-  './data/cat5_basic_knowledge.json',
-  './data/cat6_escort_personnel.json'
+  './data/all_questions.json'
 ];
 
 self.addEventListener('install', (event) => {

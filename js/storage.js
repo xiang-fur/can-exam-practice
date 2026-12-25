@@ -22,7 +22,11 @@ export class ExamStorage {
         autoNext: false,
         removeWrongOnCorrect: true,
         theme: 'system',
-        webappGuideDismissed: false
+        webappGuideDismissed: false,
+        optionalCategories: {
+          cat6: true,
+          cat7: true
+        }
       }
     };
   }
@@ -33,6 +37,10 @@ export class ExamStorage {
       const raw = localStorage.getItem(this.storageKey);
       if (!raw) return defaults;
       const parsed = JSON.parse(raw);
+      const savedOptional =
+        parsed && parsed.settings && typeof parsed.settings.optionalCategories === 'object' && parsed.settings.optionalCategories
+          ? parsed.settings.optionalCategories
+          : {};
       return {
         progress: parsed && typeof parsed.progress === 'object' && parsed.progress ? parsed.progress : {},
         lastIndex: parsed && typeof parsed.lastIndex === 'object' && parsed.lastIndex ? parsed.lastIndex : {},
@@ -48,7 +56,12 @@ export class ExamStorage {
             parsed && parsed.settings && ['system', 'light', 'dark'].includes(parsed.settings.theme)
               ? parsed.settings.theme
               : 'system',
-          webappGuideDismissed: Boolean(parsed && parsed.settings && parsed.settings.webappGuideDismissed)
+          webappGuideDismissed: Boolean(parsed && parsed.settings && parsed.settings.webappGuideDismissed),
+          optionalCategories: {
+            cat6: typeof savedOptional.cat6 === 'boolean' ? savedOptional.cat6 : true,
+            cat7: typeof savedOptional.cat7 === 'boolean' ? savedOptional.cat7 : true,
+            ...savedOptional
+          }
         }
       };
     } catch (err) {
