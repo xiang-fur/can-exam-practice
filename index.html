@@ -56,17 +56,17 @@
       <div class="container">
         <div class="glass-card error-card">
           <div class="error-icon" aria-hidden="true">!</div>
-          <h1 class="error-title">题库加载失败</h1>
-          <p id="error-message" class="error-desc">无法读取题库 JSON 文件。</p>
+          <h1 class="error-title" data-i18n="error.title">题库加载失败</h1>
+          <p id="error-message" class="error-desc" data-i18n="error.default">无法读取题库 JSON 文件。</p>
           <div class="error-tips">
-            <p><strong>可能原因与解决方法：</strong></p>
+            <p><strong data-i18n="error.tipsTitle">可能原因与解决方法：</strong></p>
             <ul>
-              <li>请勿直接双击打开 <code>index.html</code>（浏览器的 <code>file://</code> 安全策略会阻止 ES 模块与本地 JSON 读取）。</li>
-              <li>请部署到 <strong>GitHub Pages</strong>，或在项目目录下启动本地 HTTP 服务后通过浏览器访问，例如：<code>python3 -m http.server 8000</code>。</li>
-              <li>请确认 <code>./data/manifest.json</code> 与各分类题库文件完整存在。</li>
+              <li data-i18n-html="error.tip1">请勿直接双击打开 <code>index.html</code>（浏览器的 <code>file://</code> 安全策略会阻止 ES 模块与本地 JSON 读取）。</li>
+              <li data-i18n-html="error.tip2">请部署到 <strong>GitHub Pages</strong>，或在项目目录下启动本地 HTTP 服务后通过浏览器访问，例如：<code>python3 -m http.server 8000</code>。</li>
+              <li data-i18n-html="error.tip3">请确认 <code>./data/manifest.json</code> 与各分类题库文件完整存在。</li>
             </ul>
           </div>
-          <button id="btn-retry-load" type="button" class="btn btn-primary btn-block">重试加载</button>
+          <button id="btn-retry-load" type="button" class="btn btn-primary btn-block" data-i18n="error.retry">重试加载</button>
         </div>
       </div>
     </section>
@@ -76,7 +76,7 @@
       <div class="container loading-wrap">
         <div class="glass-pill loading-pill">
           <div class="spinner" aria-hidden="true"></div>
-          <p class="loading-text">正在加载题库…</p>
+          <p class="loading-text" data-i18n="app.loading">正在加载题库…</p>
         </div>
       </div>
     </section>
@@ -87,20 +87,20 @@
         <div class="container">
           <div class="glass-bar header-inner">
             <div class="brand">
-              <h1 id="app-title" class="brand-title">广州白云机场长期证考试刷题</h1>
-              <p id="app-subtitle" class="brand-subtitle">长期证新办考试</p>
+              <h1 id="app-title" class="brand-title" data-i18n="app.title">白云机场长期证刷题</h1>
+              <p id="app-subtitle" class="brand-subtitle" data-i18n="app.subtitle">长期证新办考试 · 2025 题库</p>
             </div>
             <div class="header-actions">
-              <button id="btn-theme-home" type="button" class="glass-icon-btn" aria-label="切换深浅色主题" title="切换主题">
+              <button id="btn-theme-home" type="button" class="glass-icon-btn" data-i18n-aria="aria.toggleTheme" data-i18n-title="title.theme" aria-label="切换深浅色主题" title="切换主题">
                 <span class="theme-icon" aria-hidden="true"></span>
               </button>
-              <button id="btn-open-scope" type="button" class="glass-icon-btn" aria-label="题库范围选择" title="题库范围">
+              <button id="btn-open-scope" type="button" class="glass-icon-btn" data-i18n-aria="aria.scope" data-i18n-title="title.scope" aria-label="题库范围选择" title="题库范围">
                 <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M9 11l3 3L22 4"></path>
                   <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
                 </svg>
               </button>
-              <button id="btn-open-settings" type="button" class="glass-icon-btn" aria-label="设置与数据管理" title="设置">
+              <button id="btn-open-settings" type="button" class="glass-icon-btn" data-i18n-aria="aria.settings" data-i18n-title="title.settings" aria-label="设置与数据管理" title="设置">
                 <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="12" cy="12" r="3"></circle>
                   <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -116,16 +116,16 @@
         <section class="glass-card summary-card" aria-label="学习总览">
           <div class="summary-top">
             <div>
-              <div class="summary-label">总体刷题进度</div>
+              <div class="summary-label" data-i18n="summary.progress">总体刷题进度</div>
               <div class="summary-main">
                 <span id="stat-answered" class="summary-num">0</span>
                 <span class="summary-sep">/</span>
                 <span id="stat-total" class="summary-total">0</span>
-                <span class="summary-unit">题</span>
+                <span class="summary-unit" data-i18n="summary.unit">题</span>
               </div>
             </div>
             <div class="summary-accuracy">
-              <div class="summary-label">总正确率</div>
+              <div class="summary-label" data-i18n="summary.accuracy">总正确率</div>
               <div id="stat-accuracy" class="accuracy-val">--</div>
             </div>
           </div>
@@ -146,19 +146,19 @@
               <div id="webapp-guide-title" class="webapp-guide-title">添加到主屏幕，离线全屏刷题</div>
               <p id="webapp-guide-desc" class="webapp-guide-desc"></p>
             </div>
-            <button id="btn-dismiss-webapp" type="button" class="glass-icon-btn webapp-guide-close" aria-label="关闭并不再显示" title="关闭并不再显示">
+            <button id="btn-dismiss-webapp" type="button" class="glass-icon-btn webapp-guide-close" data-i18n-aria="aria.dismissGuide" data-i18n-title="aria.dismissGuide" aria-label="关闭并不再显示" title="关闭并不再显示">
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
             </button>
           </div>
           <div id="webapp-guide-actions" class="webapp-guide-actions hidden">
-            <button id="btn-install-webapp" type="button" class="btn btn-primary btn-sm">立即添加到主屏幕</button>
+            <button id="btn-install-webapp" type="button" class="btn btn-primary btn-sm" data-i18n="webapp.installBtn">立即添加到主屏幕</button>
           </div>
         </aside>
 
         <!-- 快捷刷题模式 -->
         <section class="section-block" aria-label="刷题模式">
           <div class="section-header-row">
-            <h2 class="section-title">刷题模式</h2>
+            <h2 class="section-title" data-i18n="home.modesTitle">刷题模式</h2>
           </div>
           <div class="mode-grid">
             <button id="btn-mode-sequential" type="button" class="glass-card mode-card">
@@ -167,7 +167,7 @@
                   <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
                 </span>
               </div>
-              <span class="mode-card-title">顺序练习</span>
+              <span class="mode-card-title" data-i18n="home.mode.sequential">顺序练习</span>
               <span id="meta-sequential" class="mode-card-desc">全库顺序刷题</span>
             </button>
 
@@ -177,8 +177,8 @@
                   <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
                 </span>
               </div>
-              <span class="mode-card-title">随机刷题</span>
-              <span class="mode-card-desc">打乱顺序强化记忆</span>
+              <span class="mode-card-title" data-i18n="home.mode.random">随机刷题</span>
+              <span class="mode-card-desc" data-i18n="home.mode.randomDesc">打乱顺序强化记忆</span>
             </button>
 
             <button id="btn-mode-exam" type="button" class="glass-card mode-card mode-card-accent">
@@ -187,8 +187,8 @@
                   <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15.5 14"></polyline></svg>
                 </span>
               </div>
-              <span class="mode-card-title">模拟考试</span>
-              <span class="mode-card-desc">计时组卷 · 自动评分</span>
+              <span class="mode-card-title" data-i18n="home.mode.exam">模拟考试</span>
+              <span class="mode-card-desc" data-i18n="home.mode.examDesc">计时组卷 · 自动评分</span>
             </button>
 
             <button id="btn-mode-search" type="button" class="glass-card mode-card">
@@ -197,8 +197,8 @@
                   <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
                 </span>
               </div>
-              <span class="mode-card-title">搜题 / 背题</span>
-              <span class="mode-card-desc">关键词检索 · 看答案</span>
+              <span class="mode-card-title" data-i18n="home.mode.search">搜题 / 背题</span>
+              <span class="mode-card-desc" data-i18n="home.mode.searchDesc">关键词检索 · 看答案</span>
             </button>
 
             <button id="btn-mode-wrong" type="button" class="glass-card mode-card">
@@ -208,8 +208,8 @@
                 </span>
                 <span id="badge-wrong-count" class="count-pill pill-danger">0</span>
               </div>
-              <span class="mode-card-title">错题本</span>
-              <span class="mode-card-desc">集中攻克易错题目</span>
+              <span class="mode-card-title" data-i18n="home.mode.wrong">错题本</span>
+              <span class="mode-card-desc" data-i18n="home.mode.wrongDesc">集中攻克易错题目</span>
             </button>
 
             <button id="btn-mode-favorite" type="button" class="glass-card mode-card">
@@ -219,8 +219,8 @@
                 </span>
                 <span id="badge-fav-count" class="count-pill pill-warn">0</span>
               </div>
-              <span class="mode-card-title">收藏夹</span>
-              <span class="mode-card-desc">随时回顾重点题目</span>
+              <span class="mode-card-title" data-i18n="home.mode.favorite">收藏夹</span>
+              <span class="mode-card-desc" data-i18n="home.mode.favoriteDesc">随时回顾重点题目</span>
             </button>
           </div>
         </section>
@@ -228,14 +228,14 @@
         <!-- 分类练习 -->
         <section class="section-block" aria-label="分类练习">
           <div class="section-header-row">
-            <h2 class="section-title">分类练习</h2>
+            <h2 class="section-title" data-i18n="home.categoriesTitle">分类练习</h2>
             <span id="category-count-hint" class="section-hint"></span>
           </div>
           <div id="category-list" class="category-list"></div>
         </section>
 
         <footer class="home-footer">
-          <span>本地离线进度存储 · 独立题库模块加载 · MIT + NO CLAUDE (MITNC-1.0)</span>
+          <span data-i18n="app.footer">本地离线进度存储 · 独立题库模块加载 · MIT + NO CLAUDE (MITNC-1.0)</span>
         </footer>
       </main>
     </section>
@@ -245,24 +245,24 @@
       <header class="floating-header-wrap">
         <div class="container">
           <div class="glass-bar quiz-header-inner">
-            <button id="btn-quiz-back" type="button" class="glass-icon-btn" aria-label="返回首页">
+            <button id="btn-quiz-back" type="button" class="glass-icon-btn" data-i18n-aria="aria.backHome" aria-label="返回首页">
               <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="15 18 9 12 15 6"></polyline>
               </svg>
             </button>
             <div class="quiz-title-wrap">
               <div id="quiz-mode-title" class="quiz-title">顺序练习</div>
-              <div id="quiz-sub-status" class="quiz-subtitle">1 / 292</div>
+              <div id="quiz-sub-status" class="quiz-subtitle">1 / 535</div>
             </div>
             <div class="quiz-header-right">
               <div id="exam-timer" class="exam-timer hidden" aria-live="off">60:00</div>
-              <button id="btn-exam-submit-top" type="button" class="btn btn-primary btn-sm hidden">交卷</button>
-              <button id="btn-toggle-fav" type="button" class="glass-icon-btn" aria-label="收藏题目" title="收藏题目 (S)">
+              <button id="btn-exam-submit-top" type="button" class="btn btn-primary btn-sm hidden" data-i18n="quiz.submitExam">交卷</button>
+              <button id="btn-toggle-fav" type="button" class="glass-icon-btn" data-i18n-aria="aria.favAdd" data-i18n-title="title.fav" aria-label="收藏题目" title="收藏题目 (S)">
                 <svg id="icon-fav-svg" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                 </svg>
               </button>
-              <button id="btn-theme-quiz" type="button" class="glass-icon-btn" aria-label="切换深浅色主题" title="切换主题">
+              <button id="btn-theme-quiz" type="button" class="glass-icon-btn" data-i18n-aria="aria.toggleTheme" data-i18n-title="title.theme" aria-label="切换深浅色主题" title="切换主题">
                 <span class="theme-icon" aria-hidden="true"></span>
               </button>
             </div>
@@ -279,11 +279,11 @@
           <label class="switch-inline" id="wrap-auto-next">
             <input id="chk-auto-next" type="checkbox">
             <span class="switch-track"></span>
-            <span class="switch-label">答对自动跳下一题</span>
+            <span class="switch-label" data-i18n="quiz.autoNext">答对自动跳下一题</span>
           </label>
           <div class="helper-right-actions">
-            <button id="btn-remove-wrong" type="button" class="text-btn text-btn-danger hidden">移出错题本</button>
-            <button id="btn-reset-current" type="button" class="text-btn">清空本组进度</button>
+            <button id="btn-remove-wrong" type="button" class="text-btn text-btn-danger hidden" data-i18n="quiz.removeWrong">移出错题本</button>
+            <button id="btn-reset-current" type="button" class="text-btn" data-i18n="quiz.resetProgress">清空当前进度</button>
           </div>
         </div>
 
@@ -292,7 +292,7 @@
           <div class="question-meta">
             <span id="q-type-badge" class="badge badge-type">单选题</span>
             <span id="q-cat-badge" class="badge badge-cat">通行证简介</span>
-            <span id="q-wrong-badge" class="badge badge-wrong hidden">错题</span>
+            <span id="q-wrong-badge" class="badge badge-wrong hidden" data-i18n="quiz.badgeWrong">错题</span>
           </div>
 
           <h2 id="q-stem" class="question-stem"></h2>
@@ -304,14 +304,14 @@
 
           <!-- 多选题提交按钮（预留） -->
           <div id="q-multi-actions" class="multi-actions hidden">
-            <button id="btn-submit-multi" type="button" class="btn btn-primary btn-block">提交答案</button>
+            <button id="btn-submit-multi" type="button" class="btn btn-primary btn-block" data-i18n="quiz.submitMulti">提交答案</button>
           </div>
 
           <!-- 判题反馈区 -->
           <div id="q-feedback" class="feedback-box hidden" aria-live="polite">
             <div class="feedback-head-row">
               <div id="q-feedback-head" class="feedback-head"></div>
-              <span id="q-auto-next-hint" class="auto-next-hint hidden">即将跳下一题…</span>
+              <span id="q-auto-next-hint" class="auto-next-hint hidden" data-i18n="quiz.autoNextHint">即将跳下一题…</span>
             </div>
             <div id="q-feedback-answer" class="feedback-answer"></div>
             <div id="q-feedback-explanation" class="feedback-explanation hidden"></div>
@@ -322,26 +322,26 @@
         </article>
 
         <!-- 桌面端快捷键提示 -->
-        <div class="shortcut-hint" aria-hidden="true">
+        <div class="shortcut-hint" aria-hidden="true" data-i18n-html="quiz.shortcutHint">
           快捷键：<code>A-D</code> / <code>1-4</code> 选择选项 · <code>←</code> <code>→</code> 切题 · <code>S</code> 收藏 · <code>G</code> 答题卡
         </div>
       </main>
 
-      <!-- iOS 液态玻璃悬浮底栏 -->
+      <!-- 悬浮底栏 -->
       <footer class="floating-dock-wrap">
         <div class="container">
           <div class="glass-dock quiz-footer-inner">
-            <button id="btn-prev-q" type="button" class="btn btn-glass footer-nav-btn">上一题</button>
-            <button id="btn-open-sheet" type="button" class="btn btn-glass footer-sheet-btn" aria-label="打开答题卡">
+            <button id="btn-prev-q" type="button" class="btn btn-glass footer-nav-btn" data-i18n="quiz.prev">上一题</button>
+            <button id="btn-open-sheet" type="button" class="btn btn-glass footer-sheet-btn" data-i18n-aria="aria.openSheet" aria-label="打开答题卡">
               <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
                 <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
                 <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
                 <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
               </svg>
-              <span id="sheet-btn-label">答题卡</span>
+              <span id="sheet-btn-label" data-i18n="sheet.title">答题卡</span>
             </button>
-            <button id="btn-next-q" type="button" class="btn btn-primary footer-nav-btn">下一题</button>
+            <button id="btn-next-q" type="button" class="btn btn-primary footer-nav-btn" data-i18n="quiz.next">下一题</button>
           </div>
         </div>
       </footer>
@@ -352,17 +352,17 @@
       <header class="floating-header-wrap">
         <div class="container">
           <div class="glass-bar quiz-header-inner header-centered">
-            <button id="btn-result-home" type="button" class="glass-icon-btn" aria-label="返回首页">
+            <button id="btn-result-home" type="button" class="glass-icon-btn" data-i18n-aria="aria.backHome" aria-label="返回首页">
               <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="15 18 9 12 15 6"></polyline>
               </svg>
             </button>
             <div class="quiz-title-wrap">
-              <div class="quiz-title">模拟考试成绩单</div>
-              <div id="result-subtitle" class="quiz-subtitle">已完成交卷</div>
+              <div class="quiz-title" data-i18n="result.title">模拟考试成绩单</div>
+              <div id="result-subtitle" class="quiz-subtitle" data-i18n="result.done">已完成交卷</div>
             </div>
             <div class="quiz-header-right">
-              <button id="btn-theme-result" type="button" class="glass-icon-btn" aria-label="切换主题">
+              <button id="btn-theme-result" type="button" class="glass-icon-btn" data-i18n-aria="aria.toggleTheme" aria-label="切换主题">
                 <span class="theme-icon" aria-hidden="true"></span>
               </button>
             </div>
@@ -372,41 +372,41 @@
 
       <main class="container main-content">
         <section class="glass-card glass-reading result-hero">
-          <div id="result-pass-badge" class="result-badge">及格</div>
+          <div id="result-pass-badge" class="result-badge">成绩合格</div>
           <div class="result-score-wrap">
             <span id="result-score" class="result-score">0</span>
-            <span class="result-score-unit">分</span>
+            <span class="result-score-unit" data-i18n="result.scoreUnit">分</span>
           </div>
           <p id="result-pass-line" class="result-pass-line">满分 100 分 · 及格线 80 分</p>
 
           <div class="result-stats-grid">
             <div class="result-stat">
               <div id="result-correct" class="result-stat-val text-correct">0</div>
-              <div class="result-stat-label">答对</div>
+              <div class="result-stat-label" data-i18n="result.statCorrect">答对</div>
             </div>
             <div class="result-stat">
               <div id="result-wrong" class="result-stat-val text-wrong">0</div>
-              <div class="result-stat-label">答错</div>
+              <div class="result-stat-label" data-i18n="result.statWrong">答错</div>
             </div>
             <div class="result-stat">
               <div id="result-unanswered" class="result-stat-val">0</div>
-              <div class="result-stat-label">未答</div>
+              <div class="result-stat-label" data-i18n="result.statUnanswered">未答</div>
             </div>
             <div class="result-stat">
               <div id="result-time" class="result-stat-val">00:00</div>
-              <div class="result-stat-label">用时</div>
+              <div class="result-stat-label" data-i18n="result.statTime">用时</div>
             </div>
           </div>
 
           <div class="result-actions">
             <button id="btn-review-wrong" type="button" class="btn btn-primary btn-block">查看错题与未答题</button>
-            <button id="btn-review-all" type="button" class="btn btn-glass btn-block">查看全部试卷解析</button>
-            <button id="btn-exam-again" type="button" class="btn btn-ghost btn-block">再考一次</button>
+            <button id="btn-review-all" type="button" class="btn btn-glass btn-block" data-i18n="result.reviewAll">查看全部试卷解析</button>
+            <button id="btn-exam-again" type="button" class="btn btn-ghost btn-block" data-i18n="result.again">再考一次</button>
           </div>
         </section>
 
         <section class="glass-card glass-reading" aria-label="考试答题情况">
-          <h3 class="card-section-title">题号总览（点击跳转解析）</h3>
+          <h3 class="card-section-title" data-i18n="result.overviewTitle">题号总览（点击跳转解析）</h3>
           <div id="result-sheet-grid" class="sheet-grid"></div>
         </section>
       </main>
@@ -417,17 +417,17 @@
       <header class="floating-header-wrap">
         <div class="container">
           <div class="glass-bar quiz-header-inner header-centered">
-            <button id="btn-search-back" type="button" class="glass-icon-btn" aria-label="返回首页">
+            <button id="btn-search-back" type="button" class="glass-icon-btn" data-i18n-aria="aria.backHome" aria-label="返回首页">
               <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="15 18 9 12 15 6"></polyline>
               </svg>
             </button>
             <div class="quiz-title-wrap">
-              <div class="quiz-title">搜题 / 背题模式</div>
-              <div id="search-count-sub" class="quiz-subtitle">共 292 题</div>
+              <div class="quiz-title" data-i18n="search.title">搜题 / 背题模式</div>
+              <div id="search-count-sub" class="quiz-subtitle"></div>
             </div>
             <div class="quiz-header-right">
-              <button id="btn-theme-search" type="button" class="glass-icon-btn" aria-label="切换主题">
+              <button id="btn-theme-search" type="button" class="glass-icon-btn" data-i18n-aria="aria.toggleTheme" aria-label="切换主题">
                 <span class="theme-icon" aria-hidden="true"></span>
               </button>
             </div>
@@ -443,29 +443,29 @@
                 <circle cx="11" cy="11" r="7"></circle>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
-              <input id="search-input" type="search" class="search-input" placeholder="搜索题干或选项关键词…" autocomplete="off">
-              <button id="btn-clear-search" type="button" class="search-clear hidden" aria-label="清空搜索">
+              <input id="search-input" type="search" class="search-input" data-i18n-placeholder="search.placeholder" placeholder="搜索题干或选项关键词…" autocomplete="off">
+              <button id="btn-clear-search" type="button" class="search-clear hidden" data-i18n-aria="aria.clearSearch" aria-label="清空搜索">
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
               </button>
             </div>
             <div class="search-filter-row">
-              <select id="search-cat-filter" class="select-input" aria-label="按分类筛选">
-                <option value="all">全部分类</option>
+              <select id="search-cat-filter" class="select-input" data-i18n-aria="aria.filterCategory" aria-label="按分类筛选">
+                <option value="all" data-i18n="search.allCategories">全部分类</option>
               </select>
-              <select id="search-type-filter" class="select-input" aria-label="按题型筛选">
-                <option value="all">全部题型</option>
-                <option value="single">单选题</option>
-                <option value="judge">判断题</option>
-                <option value="multiple">多选题</option>
+              <select id="search-type-filter" class="select-input" data-i18n-aria="aria.filterType" aria-label="按题型筛选">
+                <option value="all" data-i18n="search.allTypes">全部题型</option>
+                <option value="single" data-i18n="type.single">单选题</option>
+                <option value="judge" data-i18n="type.judge">判断题</option>
+                <option value="multiple" data-i18n="type.multiple">多选题</option>
               </select>
             </div>
             <div class="search-toggle-row">
               <label class="switch-inline">
                 <input id="chk-show-all-answers" type="checkbox" checked>
                 <span class="switch-track"></span>
-                <span class="switch-label">背题模式（显示全部答案）</span>
+                <span class="switch-label" data-i18n="search.reciteToggle">背题模式（显示全部答案）</span>
               </label>
-              <button id="btn-practice-filtered" type="button" class="text-btn">刷当前结果</button>
+              <button id="btn-practice-filtered" type="button" class="text-btn" data-i18n="search.practiceFiltered">刷当前结果</button>
             </div>
           </div>
         </div>
@@ -482,8 +482,8 @@
         <div class="sheet-grabber" aria-hidden="true"></div>
         <div class="modal-header modal-header-centered">
           <span class="modal-header-spacer" aria-hidden="true"></span>
-          <h3 id="sheet-modal-title" class="modal-title">答题卡</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-sheet" aria-label="关闭答题卡">
+          <h3 id="sheet-modal-title" class="modal-title" data-i18n="sheet.title">答题卡</h3>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-sheet" data-i18n-aria="aria.closeSheet" aria-label="关闭答题卡">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
         </div>
@@ -492,7 +492,7 @@
           <div id="sheet-grid" class="sheet-grid"></div>
         </div>
         <div id="sheet-footer" class="modal-footer hidden">
-          <button id="btn-sheet-submit-exam" type="button" class="btn btn-primary btn-block">立即交卷</button>
+          <button id="btn-sheet-submit-exam" type="button" class="btn btn-primary btn-block" data-i18n="sheet.submitNow">立即交卷</button>
         </div>
       </div>
     </div>
@@ -502,47 +502,47 @@
       <div class="glass-modal modal-dialog">
         <div class="modal-header modal-header-centered">
           <span class="modal-header-spacer" aria-hidden="true"></span>
-          <h3 id="exam-config-title" class="modal-title">模拟考试设置</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-exam-config" aria-label="关闭">
+          <h3 id="exam-config-title" class="modal-title" data-i18n="exam.configTitle">模拟考试设置</h3>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-exam-config" data-i18n-aria="aria.close" aria-label="关闭">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
         </div>
         <div class="modal-body form-stack">
           <div class="form-group">
-            <label class="form-label" for="exam-custom-count">试卷题数</label>
+            <label class="form-label" for="exam-custom-count" data-i18n="exam.countLabel">试卷题数</label>
             <div class="chip-group" id="exam-count-chips">
-              <button type="button" class="chip" data-count="50">50 题</button>
-              <button type="button" class="chip active" data-count="100">100 题（推荐）</button>
-              <button type="button" class="chip" data-count="150">150 题</button>
-              <button type="button" class="chip" data-count="all">全库</button>
+              <button type="button" class="chip" data-count="50" data-i18n="exam.chip50">50 题</button>
+              <button type="button" class="chip active" data-count="100" data-i18n="exam.chip100">100 题（推荐）</button>
+              <button type="button" class="chip" data-count="150" data-i18n="exam.chip150">150 题</button>
+              <button type="button" class="chip" data-count="all" data-i18n="exam.chipAll">全库</button>
             </div>
             <div class="custom-count-row">
-              <label for="exam-custom-count" class="custom-count-label">自定义题数：</label>
-              <input id="exam-custom-count" type="number" min="1" max="292" value="100" class="number-input">
+              <label for="exam-custom-count" class="custom-count-label" data-i18n="exam.customCountLabel">自定义题数：</label>
+              <input id="exam-custom-count" type="number" min="1" max="535" value="100" class="number-input">
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label" for="exam-duration-select">考试时长</label>
+            <label class="form-label" for="exam-duration-select" data-i18n="exam.durationLabel">考试时长</label>
             <select id="exam-duration-select" class="select-input select-full">
-              <option value="30">30 分钟</option>
-              <option value="45">45 分钟</option>
-              <option value="60" selected>60 分钟（标准）</option>
-              <option value="90">90 分钟</option>
+              <option value="30" data-i18n="exam.min30">30 分钟</option>
+              <option value="45" data-i18n="exam.min45">45 分钟</option>
+              <option value="60" selected data-i18n="exam.min60">60 分钟（标准）</option>
+              <option value="90" data-i18n="exam.min90">90 分钟</option>
             </select>
           </div>
           <div class="form-group">
-            <label class="form-label" for="exam-pass-select">及格标准（百分制）</label>
+            <label class="form-label" for="exam-pass-select" data-i18n="exam.passLabel">及格标准（百分制）</label>
             <select id="exam-pass-select" class="select-input select-full">
-              <option value="60">60 分及格</option>
-              <option value="80" selected>80 分及格</option>
-              <option value="90">90 分及格</option>
+              <option value="60" data-i18n="exam.pass60">60 分及格</option>
+              <option value="80" selected data-i18n="exam.pass80">80 分及格</option>
+              <option value="90" data-i18n="exam.pass90">90 分及格</option>
             </select>
           </div>
-          <p class="form-note">说明：从全部题库中随机抽题，交卷前可随时修改答案，交卷后自动评分并将错题加入错题本。</p>
+          <p class="form-note" data-i18n="exam.note">说明：从当前已选题库范围中随机抽题，交卷前可随时修改答案，交卷后自动评分并将错题加入错题本。</p>
         </div>
         <div class="modal-footer modal-footer-row">
-          <button type="button" class="btn btn-glass" data-close="modal-exam-config">取消</button>
-          <button id="btn-start-exam" type="button" class="btn btn-primary">开始考试</button>
+          <button type="button" class="btn btn-glass" data-close="modal-exam-config" data-i18n="exam.cancel">取消</button>
+          <button id="btn-start-exam" type="button" class="btn btn-primary" data-i18n="exam.start">开始考试</button>
         </div>
       </div>
     </div>
@@ -552,26 +552,37 @@
       <div class="glass-modal modal-dialog">
         <div class="modal-header modal-header-centered">
           <span class="modal-header-spacer" aria-hidden="true"></span>
-          <h3 id="settings-title" class="modal-title">设置与数据管理</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-settings" aria-label="关闭">
+          <h3 id="settings-title" class="modal-title" data-i18n="settings.title">设置与数据管理</h3>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-settings" data-i18n-aria="aria.close" aria-label="关闭">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
         </div>
         <div class="modal-body form-stack">
           <div class="form-group">
-            <div class="form-label">外观主题（浏览器自适应）</div>
+            <div class="form-label" data-i18n="settings.languageLabel">界面语言（i18n）</div>
+            <div class="segmented-control segmented-control-4" id="locale-chips" role="radiogroup" aria-label="Language">
+              <button type="button" class="seg-btn" data-locale-val="auto" data-i18n="locale.auto">自动</button>
+              <button type="button" class="seg-btn" data-locale-val="zh-CN">简中</button>
+              <button type="button" class="seg-btn" data-locale-val="zh-TW">繁中</button>
+              <button type="button" class="seg-btn" data-locale-val="en">EN</button>
+            </div>
+            <div id="locale-system-hint" class="setting-desc"></div>
+          </div>
+
+          <div class="form-group">
+            <div class="form-label" data-i18n="settings.themeLabel">外观主题（浏览器自适应）</div>
             <div class="segmented-control" id="theme-chips" role="radiogroup" aria-label="外观主题选择">
-              <button type="button" class="seg-btn" data-theme-val="system">跟随系统</button>
-              <button type="button" class="seg-btn" data-theme-val="light">浅色</button>
-              <button type="button" class="seg-btn" data-theme-val="dark">深色</button>
+              <button type="button" class="seg-btn" data-theme-val="system" data-i18n="settings.themeSystem">跟随系统</button>
+              <button type="button" class="seg-btn" data-theme-val="light" data-i18n="settings.themeLight">浅色</button>
+              <button type="button" class="seg-btn" data-theme-val="dark" data-i18n="settings.themeDark">深色</button>
             </div>
             <div id="theme-system-hint" class="setting-desc"></div>
           </div>
 
           <div class="setting-row">
             <div>
-              <div class="setting-name">答对自动跳下一题</div>
-              <div class="setting-desc">练习模式下选对后停留约 1.2 秒，再平滑进入下一题</div>
+              <div class="setting-name" data-i18n="settings.autoNextTitle">答对自动跳下一题</div>
+              <div class="setting-desc" data-i18n="settings.autoNextDesc">练习模式下选对后停留约 1.2 秒，再平滑进入下一题</div>
             </div>
             <label class="switch-inline">
               <input id="setting-auto-next" type="checkbox">
@@ -581,8 +592,8 @@
 
           <div class="setting-row">
             <div>
-              <div class="setting-name">错题答对自动移除</div>
-              <div class="setting-desc">在错题本模式中答对题目后自动移出错题本</div>
+              <div class="setting-name" data-i18n="settings.removeWrongTitle">错题答对自动移除</div>
+              <div class="setting-desc" data-i18n="settings.removeWrongDesc">在错题本模式中答对题目后自动移出错题本</div>
             </div>
             <label class="switch-inline">
               <input id="setting-remove-wrong" type="checkbox">
@@ -593,11 +604,11 @@
           <hr class="divider">
 
           <div class="form-group">
-            <div class="form-label">本地数据清理（仅影响本设备浏览器）</div>
+            <div class="form-label" data-i18n="settings.dataLabel">本地数据清理（仅影响本设备浏览器）</div>
             <div class="danger-btn-list">
-              <button id="btn-clear-progress" type="button" class="btn btn-outline-danger btn-block">清空全部答题进度</button>
-              <button id="btn-clear-wrong" type="button" class="btn btn-outline-danger btn-block">清空错题本</button>
-              <button id="btn-clear-favorites" type="button" class="btn btn-outline-danger btn-block">清空收藏夹</button>
+              <button id="btn-clear-progress" type="button" class="btn btn-outline-danger btn-block" data-i18n="settings.clearProgress">清空全部答题进度</button>
+              <button id="btn-clear-wrong" type="button" class="btn btn-outline-danger btn-block" data-i18n="settings.clearWrong">清空错题本</button>
+              <button id="btn-clear-favorites" type="button" class="btn btn-outline-danger btn-block" data-i18n="settings.clearFav">清空收藏夹</button>
             </div>
           </div>
         </div>
@@ -609,43 +620,43 @@
       <div class="glass-modal modal-dialog">
         <div class="modal-header modal-header-centered">
           <span class="modal-header-spacer" aria-hidden="true"></span>
-          <h3 id="scope-modal-title" class="modal-title">题库范围选择</h3>
-          <button type="button" class="glass-icon-btn modal-close" data-close="modal-scope" aria-label="关闭">
+          <h3 id="scope-modal-title" class="modal-title" data-i18n="scope.title">题库范围选择</h3>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-scope" data-i18n-aria="aria.close" aria-label="关闭">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
           </button>
         </div>
         <div class="modal-body form-stack">
           <div class="scope-modal-summary">
-            <span id="scope-summary-pill" class="scope-summary-pill">已选 7 / 7 个题库 · 535 题</span>
+            <span id="scope-summary-pill" class="scope-summary-pill">已选 7 / 7 个题库 · 共 535 题</span>
           </div>
           <div class="form-group">
-            <div class="form-label">必选题库（默认锁定）</div>
+            <div class="form-label" data-i18n="scope.requiredLabel">必选题库（默认锁定）</div>
             <div id="scope-required-list" class="scope-required-list" aria-label="必选题库"></div>
           </div>
           <div class="form-group">
-            <div class="form-label">可选题库（按申办资质勾选）</div>
+            <div class="form-label" data-i18n="scope.optionalLabel">可选题库（按申办资质勾选）</div>
             <div id="scope-optional-list" class="scope-optional-list" aria-label="可选题库"></div>
           </div>
-          <p class="scope-note">练习题库一、二、三、四、五为每个考生都要学习的内容，有6，7区的要学习《控制区通行证机坪飞行区专项安全知识》，申请引领人资质需要学习引领人的题。</p>
+          <p class="scope-note" data-i18n="scope.note">练习题库一、二、三、四、五为每个考生都要学习的内容，有6，7区的要学习《控制区通行证机坪飞行区专项安全知识》，申请引领人资质需要学习引领人的题。</p>
         </div>
         <div class="modal-footer modal-footer-row">
-          <button id="btn-save-scope" type="button" class="btn btn-primary btn-block">保存范围</button>
+          <button id="btn-save-scope" type="button" class="btn btn-primary btn-block" data-i18n="scope.save">保存范围</button>
         </div>
       </div>
     </div>
 
-    <!-- 二次确认弹窗（iOS 居中提醒样式） -->
+    <!-- 二次确认弹窗 -->
     <div id="modal-confirm" class="modal-backdrop hidden" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc">
       <div class="glass-modal modal-dialog modal-dialog-sm modal-alert">
         <div class="modal-header modal-alert-header">
-          <h3 id="confirm-title" class="modal-title">确认操作</h3>
+          <h3 id="confirm-title" class="modal-title" data-i18n="confirm.defaultTitle">确认操作</h3>
         </div>
         <div class="modal-body modal-alert-body">
           <p id="confirm-desc" class="confirm-desc"></p>
         </div>
         <div class="modal-footer modal-footer-row modal-alert-footer">
-          <button id="btn-confirm-cancel" type="button" class="btn btn-glass">取消</button>
-          <button id="btn-confirm-ok" type="button" class="btn btn-danger">确认</button>
+          <button id="btn-confirm-cancel" type="button" class="btn btn-glass" data-i18n="confirm.cancel">取消</button>
+          <button id="btn-confirm-ok" type="button" class="btn btn-danger" data-i18n="confirm.ok">确认</button>
         </div>
       </div>
     </div>
@@ -654,20 +665,20 @@
     <div id="modal-lightbox" class="modal-backdrop lightbox-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
       <div class="lightbox-bar">
         <span class="lightbox-spacer" aria-hidden="true"></span>
-        <div id="lightbox-caption" class="lightbox-caption">图片预览</div>
-        <button id="btn-close-lightbox" type="button" class="glass-icon-btn lightbox-close" aria-label="关闭大图预览">
+        <div id="lightbox-caption" class="lightbox-caption" data-i18n="lightbox.defaultCaption">图片预览</div>
+        <button id="btn-close-lightbox" type="button" class="glass-icon-btn lightbox-close" data-i18n-aria="aria.closeLightbox" aria-label="关闭大图预览">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div id="lightbox-stage" class="lightbox-stage">
-        <img id="lightbox-img" src="" alt="放大预览图片" class="lightbox-img">
+        <img id="lightbox-img" src="" alt="" class="lightbox-img">
       </div>
       <div class="lightbox-footer">
         <div class="lightbox-footer-actions">
-          <button id="btn-lightbox-zoom" type="button" class="btn btn-glass btn-sm lightbox-zoom-btn">放大细节</button>
-          <button id="btn-lightbox-select" type="button" class="btn btn-primary btn-sm hidden">选择此项</button>
+          <button id="btn-lightbox-zoom" type="button" class="btn btn-glass btn-sm lightbox-zoom-btn" data-i18n="lightbox.zoomIn">放大细节</button>
+          <button id="btn-lightbox-select" type="button" class="btn btn-primary btn-sm hidden" data-i18n="lightbox.selectItem">选择此项</button>
         </div>
-        <span class="lightbox-tip">点击背景或关闭按钮返回作答</span>
+        <span class="lightbox-tip" data-i18n="lightbox.tip">点击背景或关闭按钮返回作答</span>
       </div>
     </div>
 

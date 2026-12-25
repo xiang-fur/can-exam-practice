@@ -256,9 +256,10 @@ export class QuestionBank {
     return pool.slice(0, limit);
   }
 
-  search({ keyword = '', categoryId = 'all', type = 'all' } = {}) {
+  search({ keyword = '', categoryId = 'all', type = 'all', source = null } = {}) {
     const kw = String(keyword || '').trim().toLowerCase();
-    return this.allQuestions.filter((q) => {
+    const list = Array.isArray(source) ? source : this.allQuestions;
+    return list.filter((q) => {
       if (categoryId !== 'all' && q.categoryId !== categoryId) return false;
       if (type !== 'all' && q.type !== type) return false;
       if (!kw) return true;

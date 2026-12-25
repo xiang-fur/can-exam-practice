@@ -8,16 +8,21 @@
  */
 
 export class WebAppManager {
-  constructor({ isDismissed, setDismissed, onChange, onInstalled } = {}) {
+  constructor({ isDismissed, setDismissed, onChange, onInstalled, t } = {}) {
     this.isDismissed = isDismissed || (() => false);
     this.setDismissed = setDismissed || (() => {});
     this.onChange = onChange || (() => {});
     this.onInstalled = onInstalled || (() => {});
+    this.t = typeof t === 'function' ? t : null;
     this.deferredPrompt = null;
     this.standaloneQuery =
       typeof window !== 'undefined' && typeof window.matchMedia === 'function'
         ? window.matchMedia('(display-mode: standalone)')
         : null;
+  }
+
+  tr(key, fallback) {
+    return this.t ? this.t(key) : fallback;
   }
 
   init() {
@@ -111,9 +116,9 @@ export class WebAppManager {
       return {
         platform,
         canOneTapInstall: true,
-        title: '添加到主屏幕，离线全屏刷题',
-        desc: '安装为桌面 WebApp 后，可无地址栏全屏刷题，断网也能正常使用全部 292 道题库。',
-        actionLabel: '立即添加到主屏幕'
+        title: this.tr('webapp.installTitle', '添加到主屏幕，离线全屏刷题'),
+        desc: this.tr('webapp.installDesc', '安装为桌面 WebApp 后，可无地址栏全屏刷题，断网也能正常使用全部题库。'),
+        actionLabel: this.tr('webapp.installBtn', '立即添加到主屏幕')
       };
     }
 
@@ -121,8 +126,8 @@ export class WebAppManager {
       return {
         platform,
         canOneTapInstall: false,
-        title: '添加到 iPhone / iPad 主屏幕',
-        desc: '点击浏览器菜单中的「分享」图标，向下滑动选择「添加到主屏幕」，即可全屏离线刷题。',
+        title: this.tr('webapp.iosTitle', '添加到主屏幕'),
+        desc: this.tr('webapp.iosDesc', '点击浏览器菜单中的「分享」图标，向下滑动选择「添加到主屏幕」，即可全屏离线刷题。'),
         actionLabel: ''
       };
     }
@@ -131,8 +136,8 @@ export class WebAppManager {
       return {
         platform,
         canOneTapInstall: false,
-        title: '添加到手机主屏幕',
-        desc: '点击浏览器右上角「菜单」，选择「添加到主屏幕」或「安装应用」，即可全屏离线刷题。',
+        title: this.tr('webapp.androidTitle', '添加到手机主屏幕'),
+        desc: this.tr('webapp.androidDesc', '点击浏览器右上角「菜单」，选择「添加到主屏幕」或「安装应用」，即可全屏离线刷题。'),
         actionLabel: ''
       };
     }
@@ -140,8 +145,8 @@ export class WebAppManager {
     return {
       platform,
       canOneTapInstall: false,
-      title: '支持安装为独立 WebApp',
-      desc: '点击浏览器地址栏右侧安装图标（或 Safari 菜单「共享 → 添加到程序坞」），即可离线独立窗口刷题。',
+      title: this.tr('webapp.desktopTitle', '支持安装为独立 WebApp'),
+      desc: this.tr('webapp.desktopDesc', '点击浏览器地址栏右侧安装图标（或浏览器菜单中的「添加到程序坞 / 安装应用」），即可离线独立窗口刷题。'),
       actionLabel: ''
     };
   }

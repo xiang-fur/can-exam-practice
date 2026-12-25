@@ -22,6 +22,7 @@ export class ExamStorage {
         autoNext: false,
         removeWrongOnCorrect: true,
         theme: 'system',
+        locale: 'auto',
         webappGuideDismissed: false,
         scopeConfigured: false,
         optionalCategories: {
@@ -57,6 +58,10 @@ export class ExamStorage {
             parsed && parsed.settings && ['system', 'light', 'dark'].includes(parsed.settings.theme)
               ? parsed.settings.theme
               : 'system',
+          locale:
+            parsed && parsed.settings && ['auto', 'zh-CN', 'zh-TW', 'en'].includes(parsed.settings.locale)
+              ? parsed.settings.locale
+              : 'auto',
           webappGuideDismissed: Boolean(parsed && parsed.settings && parsed.settings.webappGuideDismissed),
           scopeConfigured: Boolean(parsed && parsed.settings && parsed.settings.scopeConfigured),
           optionalCategories: {

@@ -10,14 +10,12 @@
 
 import {
   createQuestionBank,
-  getQuestionTypeLabel,
   getOptionKeys,
   getCorrectKeys,
   normalizeSelected,
   isAnswerCorrect,
   getCorrectAnswerText,
   getExplanationText,
-  getExplanationLabel,
   getQuestionImage,
   getOptionImage,
   hasOptionImages,
@@ -26,6 +24,7 @@ import {
 import { ExamStorage } from './js/storage.js';
 import { ThemeManager } from './js/theme.js';
 import { WebAppManager } from './js/webapp.js';
+import { I18nManager } from './js/i18n.js';
 
 const REQUIRED_CATEGORY_IDS = new Set(['cat1', 'cat2', 'cat3', 'cat4', 'cat5']);
 const AUTO_NEXT_DELAY_MS = 1200;
@@ -62,7 +61,8 @@ const uiState = {
   modalCloseTimers: new Map(),
   pendingQuestionTransition: null,
   pendingGradeFeedback: null,
-  themeInitialized: false
+  themeInitialized: false,
+  i18nReady: false
 };
 
 const $ = (id) => document.getElementById(id);
@@ -91,6 +91,59 @@ const views = {
   search: $('search-view')
 };
 
+const i18n = new I18nManager({
+  getPreference: () => storage.getSetting('locale'),
+  setPreference: (val) => storage.setSetting('locale', val),
+  onChange: ({ preference, effective }) => {
+    document.querySelectorAll('#locale-chips .seg-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.localeVal === preference);
+    });
+    const hintEl = $('locale-system-hint');
+    if (hintEl) {
+      const curLang = i18n.t(`locale.name.${effective}`);
+      const sysLang = i18n.t(`locale.name.${i18n.getBrowserLocale()}`);
+      hintEl.textContent =
+        preference === 'auto'
+          ? i18n.t('locale.hintAuto', { lang: curLang })
+          : i18n.t('locale.hintManual', { lang: curLang, sysLang });
+    }
+    if (!uiState.i18nReady) return;
+    themeManager.apply();
+    webAppManager.emit();
+    if (bank.getManifest()) {
+      populateSearchCategoryFilter();
+      if (uiState.currentView === 'home') renderHome();
+      else if (uiState.currentView === 'quiz') renderQuizView();
+      else if (uiState.currentView === 'result') renderExamResult();
+      else if (uiState.currentView === 'search') renderSearchResults();
+      if ($('modal-scope') && $('modal-scope').classList.contains('is-open')) {
+        renderScopeModalContent();
+      }
+      if ($('modal-sheet') && $('modal-sheet').classList.contains('is-open')) {
+        openAnswerSheet();
+      }
+    }
+  }
+});
+
+const t = (key, params) => i18n.t(key, params);
+
+function getCategoryDisplayName(catOrQuestion) {
+  if (!catOrQuestion) return t('cat.uncategorized');
+  if (typeof catOrQuestion === 'string') {
+    return i18n.getCategoryName(catOrQuestion, bank.getCategoryShortName(catOrQuestion));
+  }
+  const catId = catOrQuestion.categoryId;
+  const fallback = catOrQuestion.shortName || catOrQuestion.category || bank.getCategoryShortName(catOrQuestion);
+  return i18n.getCategoryName(catId || catOrQuestion, fallback);
+}
+
+function getSessionTitle(sess) {
+  if (!sess) return '';
+  if (typeof sess.getTitle === 'function') return sess.getTitle();
+  return sess.title || '';
+}
+
 const themeManager = new ThemeManager({
   getPreference: () => storage.getSetting('theme'),
   setPreference: (val) => storage.setSetting('theme', val),
@@ -108,11 +161,13 @@ const themeManager = new ThemeManager({
     });
     const hintEl = $('theme-system-hint');
     if (hintEl) {
-      const sysLabel = themeManager.getSystemTheme() === 'dark' ? '深色' : '浅色';
+      const sysLabel =
+        themeManager.getSystemTheme() === 'dark' ? t('settings.themeDark') : t('settings.themeLight');
+      const curLabel = preference === 'dark' ? t('settings.themeDark') : t('settings.themeLight');
       hintEl.textContent =
         preference === 'system'
-          ? `当前已跟随浏览器系统外观（${sysLabel}模式）`
-          : `当前已手动固定为${preference === 'dark' ? '深色' : '浅色'}模式（系统为${sysLabel}）`;
+          ? t('settings.themeHintSystem', { sys: sysLabel })
+          : t('settings.themeHintManual', { cur: curLabel, sys: sysLabel });
     }
   }
 });
@@ -120,6 +175,7 @@ const themeManager = new ThemeManager({
 const webAppManager = new WebAppManager({
   isDismissed: () => Boolean(storage.getSetting('webappGuideDismissed')),
   setDismissed: (val) => storage.setSetting('webappGuideDismissed', Boolean(val)),
+  t,
   onChange: ({ visible, info }) => {
     const card = $('webapp-guide');
     if (!card) return;
@@ -151,7 +207,7 @@ const webAppManager = new WebAppManager({
     }
   },
   onInstalled: () => {
-    showToast('已添加到主屏幕，支持离线全屏刷题');
+    showToast(t('toast.webappInstalled'));
   }
 });
 
@@ -311,23 +367,24 @@ function resetLightboxState() {
   const img = $('lightbox-img');
   if (img) img.classList.remove('is-zoomed');
   const zoomBtn = $('btn-lightbox-zoom');
-  if (zoomBtn) zoomBtn.textContent = '放大细节';
+  if (zoomBtn) zoomBtn.textContent = t('lightbox.zoomIn');
   const selectBtn = $('btn-lightbox-select');
   if (selectBtn) selectBtn.classList.add('hidden');
 }
 
-function openLightbox(src, caption = '图片预览', selectAction = null) {
+function openLightbox(src, caption = '', selectAction = null) {
   if (!src) return;
   resetLightboxState();
+  const titleText = caption || t('lightbox.defaultCaption');
   const img = $('lightbox-img');
   img.src = src;
-  img.alt = caption || '放大预览图片';
-  $('lightbox-caption').textContent = caption || '图片预览';
+  img.alt = titleText;
+  $('lightbox-caption').textContent = titleText;
 
   const selectBtn = $('btn-lightbox-select');
   if (selectAction && typeof selectAction.onSelect === 'function') {
     uiState.lightboxSelectCallback = selectAction.onSelect;
-    selectBtn.textContent = selectAction.label || '选择此项';
+    selectBtn.textContent = selectAction.label || t('lightbox.selectItem');
     selectBtn.classList.remove('hidden');
   } else {
     selectBtn.classList.add('hidden');
@@ -346,14 +403,14 @@ function toggleLightboxZoom() {
   if (!img) return;
   const zoomed = img.classList.toggle('is-zoomed');
   const zoomBtn = $('btn-lightbox-zoom');
-  if (zoomBtn) zoomBtn.textContent = zoomed ? '还原大小' : '放大细节';
+  if (zoomBtn) zoomBtn.textContent = zoomed ? t('lightbox.zoomOut') : t('lightbox.zoomIn');
 }
 
 function showConfirm(title, desc, okText, onConfirm, isDanger = true) {
   $('confirm-title').textContent = title;
   $('confirm-desc').textContent = desc;
   const okBtn = $('btn-confirm-ok');
-  okBtn.textContent = okText || '确认';
+  okBtn.textContent = okText || t('confirm.ok');
   okBtn.className = isDanger ? 'btn btn-danger' : 'btn btn-primary';
   uiState.confirmCallback = onConfirm;
   openModal('modal-confirm');
@@ -381,8 +438,8 @@ async function initData() {
     console.error('加载题库失败:', err);
     const isFileProto = window.location.protocol === 'file:';
     $('error-message').textContent = isFileProto
-      ? '检测到当前通过 file:// 本地文件方式打开，浏览器已拦截模块与 JSON 读取请求。'
-      : `加载题库时发生错误：${err.message || '网络或文件读取失败'}`;
+      ? t('error.fileProtocol')
+      : t('error.generic', { message: err.message || t('error.networkFallback') });
     showView('error');
   }
 }
@@ -420,7 +477,11 @@ function updateScopeSummaryPill(draft) {
   const selectedCatCount = categories.filter((cat) => isCategoryIncluded(cat.categoryId, draft)).length;
   const pillEl = $('scope-summary-pill');
   if (pillEl) {
-    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · 共 ${scopedTotal} 题`;
+    pillEl.textContent = t('scope.summary', {
+      selected: selectedCatCount,
+      total: categories.length,
+      questions: scopedTotal
+    });
   }
 }
 
@@ -440,16 +501,16 @@ function renderScopeModalContent() {
     const isReq = isCategoryRequired(cat.categoryId);
     const included = isCategoryIncluded(cat.categoryId, draft);
     const tCount = (cat.counts && cat.counts.total) || bank.getQuestionsByCategory(cat.categoryId).length;
-    const shortName = cat.shortName || cat.category;
+    const shortName = getCategoryDisplayName(cat);
 
     if (isReq) {
       const pill = document.createElement('div');
       pill.className = 'scope-req-pill';
-      pill.setAttribute('aria-label', `${shortName}（必选）`);
+      pill.setAttribute('aria-label', `${shortName} (${t('cat.tagRequired')})`);
       pill.innerHTML = `
         <span class="scope-req-check" aria-hidden="true">✓</span>
         <span class="scope-req-name">${idx + 1}. ${escapeHtml(shortName)}</span>
-        <span class="scope-tag scope-tag-req">必选</span>
+        <span class="scope-tag scope-tag-req">${escapeHtml(t('cat.tagRequired'))}</span>
       `;
       reqEl.appendChild(pill);
     } else {
@@ -459,10 +520,10 @@ function renderScopeModalContent() {
         <div class="scope-opt-main">
           <div class="scope-opt-title-row">
             <span class="scope-opt-name">${idx + 1}. ${escapeHtml(shortName)}</span>
-            <span class="scope-tag scope-tag-opt">可选</span>
-            ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
+            <span class="scope-tag scope-tag-opt">${escapeHtml(t('cat.tagOptional'))}</span>
+            ${cat.hasImages ? `<span class="scope-tag scope-tag-img">${escapeHtml(t('cat.tagImages'))}</span>` : ''}
           </div>
-          <div class="scope-opt-meta">共 ${tCount} 题 · ${included ? '将纳入刷题与模考范围' : '暂不纳入当前范围'}</div>
+          <div class="scope-opt-meta">${escapeHtml(t(included ? 'scope.optMetaIncluded' : 'scope.optMetaExcluded', { count: tCount }))}</div>
         </div>
         <span class="switch-inline scope-switch">
           <input type="checkbox" ${included ? 'checked' : ''} data-scope-cat="${escapeHtml(cat.categoryId)}">
@@ -477,7 +538,7 @@ function renderScopeModalContent() {
         uiState.draftOptionalScope = draft;
         row.classList.toggle('is-checked', checked);
         if (metaEl) {
-          metaEl.textContent = `共 ${tCount} 题 · ${checked ? '将纳入刷题与模考范围' : '暂不纳入当前范围'}`;
+          metaEl.textContent = t(checked ? 'scope.optMetaIncluded' : 'scope.optMetaExcluded', { count: tCount });
         }
         updateScopeSummaryPill(draft);
       });
@@ -499,11 +560,12 @@ function saveScopeModal() {
   storage.setSetting('optionalCategories', nextScope);
   storage.setSetting('scopeConfigured', true);
   uiState.draftOptionalScope = null;
+  populateSearchCategoryFilter();
   updateExamCustomMax();
   renderHome();
   closeModal('modal-scope');
   const total = getScopedQuestions().length;
-  showToast(`已保存题库范围（共 ${total} 题）`);
+  showToast(t('toast.scopeSaved', { total }));
 }
 
 // =========================================================================
@@ -518,10 +580,8 @@ function renderHome() {
   const stats = storage.computeStats(scopedQuestions.map((q) => q.id));
   const pct = stats.total > 0 ? Math.round((stats.answered / stats.total) * 100) : 0;
 
-  $('app-title').textContent = '白云机场长期证刷题';
-  $('app-subtitle').textContent = manifest.subject
-    ? `${manifest.subject} · 2025 题库`
-    : manifest.title || '2025 题库';
+  $('app-title').textContent = t('app.title');
+  $('app-subtitle').textContent = t('app.subtitle');
 
   $('stat-answered').textContent = String(stats.answered);
   $('stat-total').textContent = String(stats.total);
@@ -530,22 +590,31 @@ function renderHome() {
   $('stat-progress-track').setAttribute('aria-valuenow', String(pct));
 
   const breakdown = computeBreakdown(scopedQuestions);
-  const parts = [`单选 ${breakdown.single}`, `判断 ${breakdown.judge}`];
-  if (breakdown.multiple > 0) parts.push(`多选 ${breakdown.multiple}`);
+  const parts = [
+    t('summary.single', { count: breakdown.single }),
+    t('summary.judge', { count: breakdown.judge })
+  ];
+  if (breakdown.multiple > 0) parts.push(t('summary.multiple', { count: breakdown.multiple }));
   $('stat-bank-breakdown').textContent = parts.join(' · ');
-  $('stat-correct-detail').textContent = `答对 ${stats.correct} · 答错 ${stats.wrong}`;
+  $('stat-correct-detail').textContent = t('summary.correctDetail', {
+    correct: stats.correct,
+    wrong: stats.wrong
+  });
 
   const lastAllIdx = storage.getLastIndex('all') || 0;
   $('meta-sequential').textContent =
     stats.answered > 0 && stats.total > 0
-      ? `上次练至第 ${Math.min(lastAllIdx + 1, stats.total)} 题`
-      : `当前范围共 ${stats.total} 题`;
+      ? t('home.mode.sequentialResume', { index: Math.min(lastAllIdx + 1, stats.total) })
+      : t('home.mode.sequentialTotal', { total: stats.total });
 
   $('badge-wrong-count').textContent = String(storage.getWrongIds().length);
   $('badge-fav-count').textContent = String(storage.getFavoriteIds().length);
 
   const includedCount = categories.filter((c) => isCategoryIncluded(c.categoryId)).length;
-  $('category-count-hint').textContent = `已纳入 ${includedCount} / ${categories.length} 个分类`;
+  $('category-count-hint').textContent = t('home.categoriesHint', {
+    included: includedCount,
+    total: categories.length
+  });
 
   const listEl = $('category-list');
   listEl.innerHTML = '';
@@ -554,12 +623,15 @@ function renderHome() {
     const catQuestions = bank.getQuestionsByCategory(cat.categoryId);
     const catStats = storage.computeStats(catQuestions.map((q) => q.id));
     const catPct = catStats.total > 0 ? Math.round((catStats.answered / catStats.total) * 100) : 0;
-    const accText = catStats.accuracy === null ? '未开始' : `正确率 ${catStats.accuracy}%`;
+    const accText =
+      catStats.accuracy === null ? t('cat.unstarted') : t('cat.accuracy', { acc: catStats.accuracy });
     const sCount = (cat.counts && cat.counts.single) || 0;
     const jCount = (cat.counts && cat.counts.judge) || 0;
     const tCount = (cat.counts && cat.counts.total) || catStats.total;
     const isReq = isCategoryRequired(cat.categoryId);
     const included = isCategoryIncluded(cat.categoryId);
+    const displayName = getCategoryDisplayName(cat);
+    const countsText = t('cat.counts', { single: sCount, judge: jCount, total: tCount });
 
     const card = document.createElement('div');
     card.className = `glass-card cat-card${included ? '' : ' is-excluded'}`;
@@ -571,12 +643,12 @@ function renderHome() {
         <div class="cat-card-top cat-card-top-excluded">
           <div class="cat-title-col">
             <div class="cat-name-row">
-              <span class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</span>
-              <span class="scope-tag scope-tag-opt">可选</span>
-              ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
-              <span class="scope-tag scope-tag-excluded">未纳入当前范围</span>
+              <span class="cat-name">${idx + 1}. ${escapeHtml(displayName)}</span>
+              <span class="scope-tag scope-tag-opt">${escapeHtml(t('cat.tagOptional'))}</span>
+              ${cat.hasImages ? `<span class="scope-tag scope-tag-img">${escapeHtml(t('cat.tagImages'))}</span>` : ''}
+              <span class="scope-tag scope-tag-excluded">${escapeHtml(t('cat.tagExcluded'))}</span>
             </div>
-            <div class="cat-counts">单选 ${sCount} · 判断 ${jCount} · 共 ${tCount} 题</div>
+            <div class="cat-counts">${escapeHtml(countsText)}</div>
           </div>
         </div>
       `;
@@ -588,13 +660,13 @@ function renderHome() {
       <div class="cat-card-top">
         <div class="cat-title-col">
           <div class="cat-name-row">
-            <span class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</span>
-            <span class="scope-tag ${isReq ? 'scope-tag-req' : 'scope-tag-opt'}">${isReq ? '必选' : '可选'}</span>
-            ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
+            <span class="cat-name">${idx + 1}. ${escapeHtml(displayName)}</span>
+            <span class="scope-tag ${isReq ? 'scope-tag-req' : 'scope-tag-opt'}">${escapeHtml(isReq ? t('cat.tagRequired') : t('cat.tagOptional'))}</span>
+            ${cat.hasImages ? `<span class="scope-tag scope-tag-img">${escapeHtml(t('cat.tagImages'))}</span>` : ''}
           </div>
-          <div class="cat-counts">单选 ${sCount} · 判断 ${jCount} · 共 ${tCount} 题</div>
+          <div class="cat-counts">${escapeHtml(countsText)}</div>
         </div>
-        <div class="cat-acc">${accText}</div>
+        <div class="cat-acc">${escapeHtml(accText)}</div>
       </div>
       <div class="cat-progress-row">
         <div class="progress-track">
@@ -604,9 +676,9 @@ function renderHome() {
       </div>
       <div class="cat-actions">
         <button type="button" class="btn btn-primary cat-btn-primary" data-cat-seq="${escapeHtml(cat.categoryId)}">
-          ${catStats.answered > 0 && catStats.answered < tCount ? '继续练习' : '顺序练习'}
+          ${escapeHtml(catStats.answered > 0 && catStats.answered < tCount ? t('cat.continue') : t('cat.sequential'))}
         </button>
-        <button type="button" class="btn btn-glass" data-cat-rand="${escapeHtml(cat.categoryId)}">随机刷题</button>
+        <button type="button" class="btn btn-glass" data-cat-rand="${escapeHtml(cat.categoryId)}">${escapeHtml(t('cat.random'))}</button>
       </div>
     `;
 
@@ -633,13 +705,14 @@ function startSession(config) {
   clearAutoNextTimer();
 
   if (!config.questions || config.questions.length === 0) {
-    showToast('当前没有可练习的题目');
+    showToast(t('toast.noQuestions'));
     return;
   }
 
   uiState.session = {
     mode: config.mode,
-    title: config.title,
+    title: config.title || '',
+    getTitle: config.getTitle || null,
     scopeKey: config.scopeKey || null,
     usePersistedProgress: Boolean(config.usePersistedProgress),
     questions: config.questions,
@@ -663,7 +736,7 @@ function startSequentialAll() {
   const qs = getScopedQuestions();
   startSession({
     mode: 'sequential',
-    title: '顺序练习',
+    getTitle: () => t('home.mode.sequential'),
     scopeKey: 'all',
     usePersistedProgress: true,
     questions: qs,
@@ -674,7 +747,7 @@ function startSequentialAll() {
 function startRandomAll() {
   startSession({
     mode: 'random',
-    title: '随机刷题',
+    getTitle: () => t('home.mode.random'),
     usePersistedProgress: false,
     questions: shuffleArray(getScopedQuestions())
   });
@@ -686,20 +759,20 @@ async function startCategoryPractice(catMeta, isRandom) {
   }
   const qs = await bank.loadCategory(catMeta.categoryId);
   if (!qs || qs.length === 0) {
-    showToast('该分类暂无题目');
+    showToast(t('toast.catEmpty'));
     return;
   }
   if (isRandom) {
     startSession({
       mode: 'random',
-      title: `${catMeta.shortName || catMeta.category} · 随机`,
+      getTitle: () => t('cat.randomSuffix', { name: getCategoryDisplayName(catMeta) }),
       usePersistedProgress: false,
       questions: shuffleArray(qs)
     });
   } else {
     startSession({
       mode: 'category',
-      title: catMeta.shortName || catMeta.category,
+      getTitle: () => getCategoryDisplayName(catMeta),
       scopeKey: catMeta.categoryId,
       usePersistedProgress: true,
       questions: qs,
@@ -711,12 +784,12 @@ async function startCategoryPractice(catMeta, isRandom) {
 function startWrongBook() {
   const qs = bank.getQuestionsByIds(storage.getWrongIds());
   if (qs.length === 0) {
-    showToast('错题本为空，太棒了！');
+    showToast(t('toast.wrongEmpty'));
     return;
   }
   startSession({
     mode: 'wrong',
-    title: '错题本重练',
+    getTitle: () => t('session.wrongTitle'),
     usePersistedProgress: false,
     questions: qs
   });
@@ -725,12 +798,12 @@ function startWrongBook() {
 function startFavorites() {
   const qs = bank.getQuestionsByIds(storage.getFavoriteIds());
   if (qs.length === 0) {
-    showToast('收藏夹为空，答题时可点击右上角星标收藏');
+    showToast(t('toast.favEmpty'));
     return;
   }
   startSession({
     mode: 'favorite',
-    title: '收藏夹练习',
+    getTitle: () => t('session.favTitle'),
     usePersistedProgress: false,
     questions: qs
   });
@@ -750,7 +823,7 @@ function startMockExam() {
   const pool = getScopedQuestions();
   const totalAvailable = pool.length;
   if (totalAvailable === 0) {
-    showToast('当前题库范围暂无题目');
+    showToast(t('toast.scopeEmpty'));
     return;
   }
   let count = parseInt($('exam-custom-count').value, 10);
@@ -765,7 +838,7 @@ function startMockExam() {
 
   startSession({
     mode: 'exam',
-    title: '模拟考试',
+    getTitle: () => t('home.mode.exam'),
     usePersistedProgress: false,
     questions: examQuestions,
     exam: {
@@ -788,7 +861,7 @@ function startExamTimer() {
     updateExamTimerDisplay();
     if (uiState.session.exam.remainingSeconds <= 0) {
       clearExamTimer();
-      showToast('考试时间到，已自动交卷');
+      showToast(t('toast.examTimeUp'));
       finalizeExam();
     }
   }, 1000);
@@ -816,12 +889,12 @@ function promptSubmitExam() {
   const unanswered = total - answered;
   const desc =
     unanswered > 0
-      ? `当前还有 ${unanswered} 道题未作答，确定现在交卷并查看成绩吗？`
-      : `全部 ${total} 道题均已作答，确定交卷并查看成绩吗？`;
+      ? t('confirm.submitExamUnanswered', { unanswered })
+      : t('confirm.submitExamAllDone', { total });
   showConfirm(
-    '确认交卷',
+    t('confirm.submitExamTitle'),
     desc,
-    '确认交卷',
+    t('confirm.submitExamOk'),
     () => {
       closeModal('modal-sheet');
       finalizeExam();
@@ -895,12 +968,15 @@ function renderExamResult() {
   if (!res) return;
 
   const badge = $('result-pass-badge');
-  badge.textContent = res.passed ? '成绩合格' : '暂未及格';
+  badge.textContent = res.passed ? t('result.pass') : t('result.fail');
   badge.className = `result-badge ${res.passed ? 'is-pass' : 'is-fail'}`;
 
   $('result-score').textContent = String(res.score);
-  $('result-pass-line').textContent = `共 ${res.questions.length} 题 · 满分 100 分 · 及格线 ${res.passScore} 分`;
-  $('result-subtitle').textContent = `用时 ${formatDuration(res.usedSeconds)}`;
+  $('result-pass-line').textContent = t('result.passLine', {
+    total: res.questions.length,
+    pass: res.passScore
+  });
+  $('result-subtitle').textContent = t('result.usedTime', { time: formatDuration(res.usedSeconds) });
   $('result-correct').textContent = String(res.correctCount);
   $('result-wrong').textContent = String(res.wrongCount);
   $('result-unanswered').textContent = String(res.unansweredCount);
@@ -910,7 +986,9 @@ function renderExamResult() {
   const reviewWrongBtn = $('btn-review-wrong');
   reviewWrongBtn.disabled = wrongOrBlank.length === 0;
   reviewWrongBtn.textContent =
-    wrongOrBlank.length > 0 ? `查看错题与未答题（${wrongOrBlank.length} 题）` : '全部答对，无错题';
+    wrongOrBlank.length > 0
+      ? t('result.reviewWrong', { count: wrongOrBlank.length })
+      : t('result.noWrong');
 
   const grid = $('result-sheet-grid');
   grid.innerHTML = '';
@@ -934,12 +1012,12 @@ function startExamReview(onlyWrong, startIndex = 0) {
     ? res.questions.filter((q) => !res.answers[q.id].isCorrect)
     : res.questions.slice();
   if (qs.length === 0) {
-    showToast('没有错题需要检视');
+    showToast(t('toast.noWrongReview'));
     return;
   }
   startSession({
     mode: 'exam-review',
-    title: onlyWrong ? '考后错题解析' : '模拟考试解析',
+    getTitle: () => (onlyWrong ? t('session.reviewWrongTitle') : t('session.reviewAllTitle')),
     usePersistedProgress: false,
     questions: qs,
     startIndex,
@@ -972,8 +1050,8 @@ function renderQuizView() {
     storage.setLastIndex(sess.scopeKey, sess.index);
   }
 
-  $('quiz-mode-title').textContent = sess.title;
-  $('quiz-sub-status').textContent = `第 ${num} / ${total} 题`;
+  $('quiz-mode-title').textContent = getSessionTitle(sess);
+  $('quiz-sub-status').textContent = t('quiz.subStatus', { num, total });
   $('quiz-progress-fill').style.width = `${Math.round((num / total) * 100)}%`;
 
   const isExam = sess.mode === 'exam';
@@ -985,7 +1063,7 @@ function renderQuizView() {
   const isFav = storage.isFavorite(q.id);
   const favBtn = $('btn-toggle-fav');
   favBtn.classList.toggle('is-active-fav', isFav);
-  favBtn.setAttribute('aria-label', isFav ? '取消收藏' : '收藏题目');
+  favBtn.setAttribute('aria-label', isFav ? t('aria.favRemove') : t('aria.favAdd'));
 
   const helperBar = $('quiz-helper-bar');
   helperBar.classList.toggle('hidden', isExam || isReview);
@@ -994,17 +1072,17 @@ function renderQuizView() {
 
   const resetBtn = $('btn-reset-current');
   if (sess.mode === 'wrong') {
-    resetBtn.textContent = '清空错题本';
+    resetBtn.textContent = t('quiz.resetWrong');
     resetBtn.classList.remove('hidden');
   } else if (sess.usePersistedProgress) {
-    resetBtn.textContent = '清空当前进度';
+    resetBtn.textContent = t('quiz.resetProgress');
     resetBtn.classList.remove('hidden');
   } else {
     resetBtn.classList.add('hidden');
   }
 
-  $('q-type-badge').textContent = getQuestionTypeLabel(q);
-  $('q-cat-badge').textContent = bank.getCategoryShortName(q);
+  $('q-type-badge').textContent = i18n.getQuestionTypeLabel(q);
+  $('q-cat-badge').textContent = getCategoryDisplayName(q);
   $('q-wrong-badge').classList.toggle('hidden', !storage.isWrong(q.id));
   $('q-stem').textContent = `${num}. ${q.question}`;
 
@@ -1013,13 +1091,13 @@ function renderQuizView() {
   const stemImgSrc = getQuestionImage(q);
   if (stemImgSrc) {
     stemImgWrap.innerHTML = `
-      <button type="button" class="question-image-btn" aria-label="点击放大查看题目配图">
-        <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" class="question-image">
-        <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
+      <button type="button" class="question-image-btn" aria-label="${escapeHtml(t('aria.zoomStem'))}">
+        <img src="${escapeHtml(stemImgSrc)}" alt="${escapeHtml(t('quiz.stemImageAlt'))}" loading="lazy" class="question-image">
+        <span class="image-zoom-hint">${ICONS.zoom}<span>${escapeHtml(t('quiz.zoomHint'))}</span></span>
       </button>
     `;
     stemImgWrap.querySelector('.question-image-btn').addEventListener('click', () => {
-      openLightbox(stemImgSrc, `第 ${num} 题配图`);
+      openLightbox(stemImgSrc, t('quiz.stemImageCaption', { num }));
     });
     stemImgWrap.classList.remove('hidden');
   } else {
@@ -1082,17 +1160,17 @@ function renderQuizView() {
 
       const selectLabel = locked
         ? isKeyCorrect
-          ? '正确答案'
+          ? t('quiz.optCorrect')
           : isKeySelected
-          ? '已选（错误）'
-          : `选项 ${displayKey}`
+          ? t('quiz.optWrong')
+          : t('quiz.optLabel', { key: displayKey })
         : isKeySelected
-        ? `已选 ${displayKey}`
-        : `选择 ${displayKey}`;
+        ? t('quiz.optSelected', { key: displayKey })
+        : t('quiz.optSelect', { key: displayKey });
 
       card.innerHTML = `
-        <button type="button" class="option-img-preview-btn" aria-label="放大查看选项 ${escapeHtml(displayKey)} 图片">
-          <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(displayKey)} 配图" loading="lazy" class="option-img">
+        <button type="button" class="option-img-preview-btn" aria-label="${escapeHtml(t('aria.zoomOption', { key: displayKey }))}">
+          <img src="${escapeHtml(optImgSrc)}" alt="${escapeHtml(t('quiz.optImageAlt', { key: displayKey }))}" loading="lazy" class="option-img">
           <span class="option-zoom-pill" aria-hidden="true">${ICONS.zoom}</span>
         </button>
         <button type="button" class="option-img-select-btn" ${locked ? 'disabled' : ''}>
@@ -1104,11 +1182,11 @@ function renderQuizView() {
       card.querySelector('.option-img-preview-btn').addEventListener('click', () => {
         openLightbox(
           optImgSrc,
-          `选项 ${displayKey}`,
+          t('quiz.optCaption', { key: displayKey }),
           locked
             ? null
             : {
-                label: `选择 选项 ${displayKey}`,
+                label: t('quiz.optLightboxSelect', { key: displayKey }),
                 onSelect: () => {
                   closeLightbox();
                   handleOptionSelect(key);
@@ -1152,16 +1230,16 @@ function renderQuizView() {
     fbEl.classList.remove('hidden', 'is-correct', 'is-wrong');
     fbEl.classList.add(rec.isCorrect ? 'is-correct' : 'is-wrong');
     $('q-feedback-head').textContent = rec.unanswered
-      ? '未作答'
+      ? t('quiz.feedbackUnanswered')
       : rec.isCorrect
-      ? '回答正确'
-      : '回答错误';
-    $('q-feedback-answer').textContent = `正确答案：${getCorrectAnswerText(q)}`;
+      ? t('quiz.feedbackCorrect')
+      : t('quiz.feedbackWrong');
+    $('q-feedback-answer').textContent = t('quiz.correctAnswer', { answer: getCorrectAnswerText(q) });
 
     const expText = getExplanationText(q);
     const expEl = $('q-feedback-explanation');
     if (expText) {
-      const label = getExplanationLabel(q);
+      const label = i18n.getExplanationLabel(q);
       expEl.innerHTML = `<span class="exp-label">${escapeHtml(label)}：</span>${escapeHtml(expText)}`;
       expEl.classList.remove('hidden');
     } else {
@@ -1207,10 +1285,10 @@ function renderQuizView() {
   $('btn-prev-q').disabled = sess.index === 0;
   const nextBtn = $('btn-next-q');
   if (isExam && sess.index === total - 1) {
-    nextBtn.textContent = '交卷';
+    nextBtn.textContent = t('quiz.submitExam');
     nextBtn.disabled = false;
   } else {
-    nextBtn.textContent = sess.index === total - 1 ? '已是末题' : '下一题';
+    nextBtn.textContent = sess.index === total - 1 ? t('quiz.lastQuestion') : t('quiz.next');
     nextBtn.disabled = sess.index === total - 1;
   }
   $('sheet-btn-label').textContent = `${num}/${total}`;
@@ -1278,7 +1356,7 @@ function gradeQuestion(q, selected) {
     storage.addWrong(q.id);
   } else if (sess.mode === 'wrong' && storage.getSetting('removeWrongOnCorrect')) {
     if (storage.removeWrong(q.id)) {
-      showToast('答对了，已自动移出错题本');
+      showToast(t('toast.removedWrongAuto'));
     }
   }
 
@@ -1375,14 +1453,14 @@ function openAnswerSheet() {
   const legend = $('sheet-legend');
   if (isExam) {
     legend.innerHTML = `
-      <span class="legend-item"><span class="legend-dot is-selected"></span>已答 ${selectedCnt}</span>
-      <span class="legend-item"><span class="legend-dot"></span>未答 ${unansweredCnt}</span>
+      <span class="legend-item"><span class="legend-dot is-selected"></span>${escapeHtml(t('sheet.answered', { count: selectedCnt }))}</span>
+      <span class="legend-item"><span class="legend-dot"></span>${escapeHtml(t('sheet.unanswered', { count: unansweredCnt }))}</span>
     `;
   } else {
     legend.innerHTML = `
-      <span class="legend-item"><span class="legend-dot is-correct"></span>答对 ${correctCnt}</span>
-      <span class="legend-item"><span class="legend-dot is-wrong"></span>答错 ${wrongCnt}</span>
-      <span class="legend-item"><span class="legend-dot"></span>未答 ${unansweredCnt}</span>
+      <span class="legend-item"><span class="legend-dot is-correct"></span>${escapeHtml(t('sheet.correct', { count: correctCnt }))}</span>
+      <span class="legend-item"><span class="legend-dot is-wrong"></span>${escapeHtml(t('sheet.wrong', { count: wrongCnt }))}</span>
+      <span class="legend-item"><span class="legend-dot"></span>${escapeHtml(t('sheet.unanswered', { count: unansweredCnt }))}</span>
     `;
   }
 
@@ -1391,21 +1469,32 @@ function openAnswerSheet() {
 }
 
 // =========================================================================
-// 搜题 / 背题模式
+// 搜题 / 背题模式（仅包含当前已选择的题库范围）
 // =========================================================================
 function populateSearchCategoryFilter() {
   const select = $('search-cat-filter');
-  select.innerHTML = '<option value="all">全部分类</option>';
+  if (!select) return;
+  const prevVal = select.value || 'all';
+  select.innerHTML = `<option value="all">${escapeHtml(t('search.allCategories'))}</option>`;
+  let stillValid = prevVal === 'all';
+
   bank.getCategories().forEach((cat) => {
+    if (!isCategoryIncluded(cat.categoryId)) return;
     const opt = document.createElement('option');
     opt.value = cat.categoryId;
-    opt.textContent = cat.shortName || cat.category;
+    opt.textContent = getCategoryDisplayName(cat);
     select.appendChild(opt);
+    if (cat.categoryId === prevVal) {
+      stillValid = true;
+    }
   });
+
+  select.value = stillValid ? prevVal : 'all';
 }
 
 function openSearchView() {
   uiState.searchRevealed.clear();
+  populateSearchCategoryFilter();
   showView('search');
   renderSearchResults();
 }
@@ -1422,9 +1511,9 @@ function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
   const stemImgSrc = getQuestionImage(q);
   const stemImgHtml = stemImgSrc
     ? `<div class="search-image-wrap">
-         <button type="button" class="search-image-btn" data-zoom-src="${escapeHtml(stemImgSrc)}" data-zoom-caption="#${idx + 1} 题目配图" aria-label="点击放大查看题目配图">
-           <img src="${escapeHtml(stemImgSrc)}" alt="题目配图" loading="lazy" decoding="async" class="search-image">
-           <span class="image-zoom-hint">${ICONS.zoom}<span>点击放大</span></span>
+         <button type="button" class="search-image-btn" data-zoom-src="${escapeHtml(stemImgSrc)}" data-zoom-caption="${escapeHtml(t('search.imageCaption', { num: idx + 1 }))}" aria-label="${escapeHtml(t('aria.zoomStem'))}">
+           <img src="${escapeHtml(stemImgSrc)}" alt="${escapeHtml(t('quiz.stemImageAlt'))}" loading="lazy" decoding="async" class="search-image">
+           <span class="image-zoom-hint">${ICONS.zoom}<span>${escapeHtml(t('quiz.zoomHint'))}</span></span>
          </button>
        </div>`
     : '';
@@ -1444,8 +1533,8 @@ function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
               <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
               ${optText ? `<span>${highlightText(optText, keyword)}</span>` : ''}
             </div>
-            <button type="button" class="search-opt-img-btn" data-zoom-src="${escapeHtml(optImgSrc)}" data-zoom-caption="选项 ${escapeHtml(k)}" aria-label="点击放大查看选项 ${escapeHtml(k)} 图片">
-              <img src="${escapeHtml(optImgSrc)}" alt="选项 ${escapeHtml(k)} 配图" loading="lazy" decoding="async" class="option-img">
+            <button type="button" class="search-opt-img-btn" data-zoom-src="${escapeHtml(optImgSrc)}" data-zoom-caption="${escapeHtml(t('quiz.optCaption', { key: k }))}" aria-label="${escapeHtml(t('aria.zoomOption', { key: k }))}">
+              <img src="${escapeHtml(optImgSrc)}" alt="${escapeHtml(t('quiz.optImageAlt', { key: k }))}" loading="lazy" decoding="async" class="option-img">
             </button>
           </div>
         `;
@@ -1460,25 +1549,25 @@ function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
     })
     .join('');
 
-  const expLabel = getExplanationLabel(q);
+  const expLabel = i18n.getExplanationLabel(q);
   const answerBarHtml = `
     <div class="search-answer-bar">
-      <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
+      <div>${escapeHtml(t('quiz.correctAnswer', { answer: getCorrectAnswerText(q) }))}</div>
       ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
     </div>
   `;
   const answerBlockHtml = revealed
     ? answerBarHtml
-    : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">查看答案</button>`;
+    : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">${escapeHtml(t('search.reveal'))}</button>`;
 
   item.innerHTML = `
     <div class="search-item-head">
       <div class="search-item-badges">
         <span class="search-q-num">#${idx + 1}</span>
-        <span class="badge badge-type">${escapeHtml(getQuestionTypeLabel(q))}</span>
-        <span class="badge badge-cat">${escapeHtml(bank.getCategoryShortName(q))}</span>
+        <span class="badge badge-type">${escapeHtml(i18n.getQuestionTypeLabel(q))}</span>
+        <span class="badge badge-cat">${escapeHtml(getCategoryDisplayName(q))}</span>
       </div>
-      <button type="button" class="glass-icon-btn ${isFav ? 'is-active-fav' : ''}" data-search-fav="${escapeHtml(q.id)}" aria-label="${isFav ? '取消收藏' : '收藏题目'}">
+      <button type="button" class="glass-icon-btn ${isFav ? 'is-active-fav' : ''}" data-search-fav="${escapeHtml(q.id)}" aria-label="${escapeHtml(isFav ? t('aria.favRemove') : t('aria.favAdd'))}">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
         </svg>
@@ -1492,7 +1581,7 @@ function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
 
   item.querySelectorAll('[data-zoom-src]').forEach((zoomBtn) => {
     zoomBtn.addEventListener('click', () => {
-      openLightbox(zoomBtn.dataset.zoomSrc, zoomBtn.dataset.zoomCaption || '图片预览');
+      openLightbox(zoomBtn.dataset.zoomSrc, zoomBtn.dataset.zoomCaption || t('lightbox.defaultCaption'));
     });
   });
 
@@ -1500,8 +1589,9 @@ function buildSearchItemElement(q, idx, keyword, showAllAnswers) {
   favBtn.addEventListener('click', () => {
     const added = storage.toggleFavorite(q.id);
     favBtn.classList.toggle('is-active-fav', added);
+    favBtn.setAttribute('aria-label', added ? t('aria.favRemove') : t('aria.favAdd'));
     replayAnimation(favBtn, 'anim-fav-pop');
-    showToast(added ? '已加入收藏夹' : '已取消收藏');
+    showToast(added ? t('toast.favAdded') : t('toast.favRemoved'));
   });
 
   const revealBtn = item.querySelector('[data-reveal-id]');
@@ -1550,8 +1640,8 @@ function appendNextSearchPage() {
     const moreWrap = document.createElement('div');
     moreWrap.className = 'search-load-more-wrap';
     moreWrap.innerHTML = `
-      <button type="button" class="btn btn-glass search-load-more-btn">加载更多（剩余 ${remaining} 题）</button>
-      <span class="search-load-more-hint">已显示 ${end} / ${list.length} 题 · 下滑自动加载</span>
+      <button type="button" class="btn btn-glass search-load-more-btn">${escapeHtml(t('search.loadMore', { remaining }))}</button>
+      <span class="search-load-more-hint">${escapeHtml(t('search.loadMoreHint', { shown: end, total: list.length }))}</span>
     `;
     moreWrap.querySelector('.search-load-more-btn').addEventListener('click', appendNextSearchPage);
     fragment.appendChild(moreWrap);
@@ -1581,12 +1671,16 @@ function renderSearchResults() {
 
   $('btn-clear-search').classList.toggle('hidden', keyword.length === 0);
 
-  const filtered = bank.search({ keyword, categoryId, type });
+  const scopedPool = getScopedQuestions();
+  const filtered = bank.search({ keyword, categoryId, type, source: scopedPool });
   uiState.lastFilteredQuestions = filtered;
   uiState.searchRenderedCount = 0;
   uiState.searchRenderParams = { keyword, showAllAnswers };
 
-  $('search-count-sub').textContent = `匹配 ${filtered.length} / ${bank.getAllQuestions().length} 题`;
+  $('search-count-sub').textContent = t('search.matchedCount', {
+    matched: filtered.length,
+    total: scopedPool.length
+  });
   $('btn-practice-filtered').disabled = filtered.length === 0;
 
   disconnectSearchObserver();
@@ -1594,7 +1688,7 @@ function renderSearchResults() {
   container.innerHTML = '';
 
   if (filtered.length === 0) {
-    container.innerHTML = '<div class="search-item search-empty">未找到匹配的题目，请尝试更换关键词或筛选条件。</div>';
+    container.innerHTML = `<div class="search-item search-empty">${escapeHtml(t('search.empty'))}</div>`;
     return;
   }
 
@@ -1617,9 +1711,9 @@ function scheduleSearchRender() {
 function goHomeFromQuiz() {
   if (uiState.session && uiState.session.mode === 'exam') {
     showConfirm(
-      '退出模拟考试',
-      '当前考试尚未交卷，返回首页将放弃本次考试进度，确认退出吗？',
-      '退出考试',
+      t('confirm.exitExamTitle'),
+      t('confirm.exitExamDesc'),
+      t('confirm.exitExamOk'),
       () => {
         clearExamTimer();
         uiState.session = null;
@@ -1649,15 +1743,15 @@ function handleResetCurrentProgress() {
 
   if (sess.mode === 'wrong') {
     showConfirm(
-      '清空错题本',
-      `确定要清空错题本中的全部 ${storage.getWrongIds().length} 道错题吗？此操作不可撤销。`,
-      '清空错题本',
+      t('confirm.clearWrongTitle'),
+      t('confirm.clearWrongDesc', { count: storage.getWrongIds().length }),
+      t('confirm.clearWrongOk'),
       () => {
         storage.clearWrong();
         uiState.session = null;
         renderHome();
         showView('home');
-        showToast('已清空错题本');
+        showToast(t('toast.clearedWrong'));
       },
       true
     );
@@ -1665,11 +1759,14 @@ function handleResetCurrentProgress() {
   }
 
   if (sess.usePersistedProgress) {
-    const label = sess.scopeKey === 'all' ? '全部题目' : `「${sess.title}」`;
+    const label =
+      sess.scopeKey === 'all'
+        ? t('confirm.clearScopeAll')
+        : t('confirm.clearScopeNamed', { name: getSessionTitle(sess) });
     showConfirm(
-      '清空当前进度',
-      `确定要清空${label}的已答记录并从第 1 题重新开始吗？（不影响收藏夹）`,
-      '确认清空',
+      t('confirm.clearScopeTitle'),
+      t('confirm.clearScopeDesc', { label }),
+      t('confirm.clearOk'),
       () => {
         storage.clearProgress(
           sess.questions.map((q) => q.id),
@@ -1678,7 +1775,7 @@ function handleResetCurrentProgress() {
         sess.index = 0;
         sess.draftMulti = {};
         renderQuizView();
-        showToast('已清空当前进度');
+        showToast(t('toast.clearedCurrent'));
       },
       true
     );
@@ -1701,7 +1798,7 @@ function bindEvents() {
   ['btn-theme-home', 'btn-theme-quiz', 'btn-theme-result', 'btn-theme-search'].forEach((id) => {
     $(id).addEventListener('click', () => {
       const { effective } = themeManager.toggleQuick();
-      showToast(effective === 'dark' ? '已切换为深色模式' : '已切换为浅色模式');
+      showToast(effective === 'dark' ? t('toast.themeDark') : t('toast.themeLight'));
     });
   });
 
@@ -1733,7 +1830,7 @@ function bindEvents() {
     const added = storage.toggleFavorite(q.id);
     renderQuizView();
     replayAnimation($('btn-toggle-fav'), 'anim-fav-pop');
-    showToast(added ? '已加入收藏夹' : '已取消收藏');
+    showToast(added ? t('toast.favAdded') : t('toast.favRemoved'));
   });
 
   $('chk-auto-next').addEventListener('change', (e) => {
@@ -1748,7 +1845,7 @@ function bindEvents() {
     if (!q) return;
     storage.removeWrong(q.id);
     uiState.session.questions.splice(uiState.session.index, 1);
-    showToast('已移出错题本');
+    showToast(t('toast.removedWrong'));
     if (uiState.session.questions.length === 0) {
       uiState.session = null;
       renderHome();
@@ -1840,9 +1937,10 @@ function bindEvents() {
   $('chk-show-all-answers').addEventListener('change', renderSearchResults);
   $('btn-practice-filtered').addEventListener('click', () => {
     if (uiState.lastFilteredQuestions.length === 0) return;
+    const count = uiState.lastFilteredQuestions.length;
     startSession({
       mode: 'filtered',
-      title: `筛选练习（${uiState.lastFilteredQuestions.length} 题）`,
+      getTitle: () => t('session.filteredTitle', { count }),
       usePersistedProgress: false,
       questions: uiState.lastFilteredQuestions.slice()
     });
@@ -1854,8 +1952,15 @@ function bindEvents() {
   $('btn-open-settings').addEventListener('click', () => {
     $('setting-auto-next').checked = storage.getSetting('autoNext');
     $('setting-remove-wrong').checked = storage.getSetting('removeWrongOnCorrect');
+    i18n.apply();
     themeManager.apply();
     openModal('modal-settings');
+  });
+
+  $('locale-chips').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
+    if (!btn || !btn.dataset.localeVal) return;
+    i18n.setLocale(btn.dataset.localeVal);
   });
 
   $('theme-chips').addEventListener('click', (e) => {
@@ -1875,14 +1980,14 @@ function bindEvents() {
 
   $('btn-clear-progress').addEventListener('click', () => {
     showConfirm(
-      '清空全部答题进度',
-      '确定要清空所有分类的答题进度和正确率记录吗？（错题本和收藏夹将保留）',
-      '确认清空',
+      t('confirm.clearAllProgressTitle'),
+      t('confirm.clearAllProgressDesc'),
+      t('confirm.clearOk'),
       () => {
         storage.clearProgress();
         closeModal('modal-settings');
         renderHome();
-        showToast('已清空全部答题进度');
+        showToast(t('toast.clearedAllProgress'));
       },
       true
     );
@@ -1890,14 +1995,14 @@ function bindEvents() {
 
   $('btn-clear-wrong').addEventListener('click', () => {
     showConfirm(
-      '清空错题本',
-      `确定要清空错题本中的全部 ${storage.getWrongIds().length} 道题目吗？`,
-      '确认清空',
+      t('confirm.clearWrongTitle'),
+      t('confirm.clearWrongSimpleDesc', { count: storage.getWrongIds().length }),
+      t('confirm.clearOk'),
       () => {
         storage.clearWrong();
         closeModal('modal-settings');
         renderHome();
-        showToast('已清空错题本');
+        showToast(t('toast.clearedWrong'));
       },
       true
     );
@@ -1905,14 +2010,14 @@ function bindEvents() {
 
   $('btn-clear-favorites').addEventListener('click', () => {
     showConfirm(
-      '清空收藏夹',
-      `确定要清空收藏夹中的全部 ${storage.getFavoriteIds().length} 道题目吗？`,
-      '确认清空',
+      t('confirm.clearFavTitle'),
+      t('confirm.clearFavDesc', { count: storage.getFavoriteIds().length }),
+      t('confirm.clearOk'),
       () => {
         storage.clearFavorites();
         closeModal('modal-settings');
         renderHome();
-        showToast('已清空收藏夹');
+        showToast(t('toast.clearedFav'));
       },
       true
     );
@@ -1995,7 +2100,7 @@ function handleKeyDown(e) {
     const added = storage.toggleFavorite(q.id);
     renderQuizView();
     replayAnimation($('btn-toggle-fav'), 'anim-fav-pop');
-    showToast(added ? '已加入收藏夹' : '已取消收藏');
+    showToast(added ? t('toast.favAdded') : t('toast.favRemoved'));
     return;
   }
   if (lower === 'g') {
@@ -2045,6 +2150,8 @@ function handleKeyDown(e) {
 // 启动入口
 // =========================================================================
 function bootstrap() {
+  i18n.init();
+  uiState.i18nReady = true;
   themeManager.init();
   webAppManager.init();
   bindEvents();

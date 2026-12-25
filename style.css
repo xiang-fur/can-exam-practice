@@ -1708,12 +1708,14 @@ code {
 
 .search-filter-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
   margin-bottom: 10px;
 }
 
 .select-input {
+  width: 100%;
+  min-width: 0;
   height: 38px;
   padding: 0 32px 0 13px;
   border-radius: 13px;
@@ -1729,6 +1731,8 @@ code {
   text-align-last: left;
   font-size: 14px;
   line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease, background-color var(--dur-fast) ease;
 }
 
@@ -2184,6 +2188,10 @@ mark {
   border-radius: var(--radius-pill);
   background: var(--glass-subtle);
   border: 1px solid var(--glass-stroke);
+}
+
+.segmented-control-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .seg-btn {
