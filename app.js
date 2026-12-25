@@ -28,6 +28,8 @@ import { ThemeManager } from './js/theme.js';
 import { WebAppManager } from './js/webapp.js';
 
 const REQUIRED_CATEGORY_IDS = new Set(['cat1', 'cat2', 'cat3', 'cat4', 'cat5']);
+const AUTO_NEXT_DELAY_MS = 1200;
+const MODAL_CLOSE_MS = 250;
 
 const ICONS = {
   sun: '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>',
@@ -44,15 +46,35 @@ const uiState = {
   examResult: null,
   examTimerId: null,
   autoNextTimerId: null,
+  autoNextPending: false,
   toastTimerId: null,
   confirmCallback: null,
   lightboxSelectCallback: null,
   draftOptionalScope: null,
   searchRevealed: new Set(),
-  lastFilteredQuestions: []
+  lastFilteredQuestions: [],
+  modalCloseTimers: new Map(),
+  pendingQuestionTransition: null,
+  pendingGradeFeedback: null,
+  themeInitialized: false
 };
 
 const $ = (id) => document.getElementById(id);
+
+function prefersReducedMotion() {
+  return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+
+function replayAnimation(el, className, groupClasses = [className]) {
+  if (!el || prefersReducedMotion()) return;
+  el.classList.remove(...groupClasses);
+  void el.offsetWidth;
+  el.classList.add(className);
+  const cleanup = () => {
+    el.classList.remove(className);
+  };
+  el.addEventListener('animationend', cleanup, { once: true });
+}
 
 const views = {
   loading: $('loading-view'),
@@ -70,7 +92,11 @@ const themeManager = new ThemeManager({
     const iconHtml = effective === 'dark' ? ICONS.sun : ICONS.moon;
     document.querySelectorAll('.theme-icon').forEach((el) => {
       el.innerHTML = iconHtml;
+      if (uiState.themeInitialized) {
+        replayAnimation(el, 'anim-theme-spin');
+      }
     });
+    uiState.themeInitialized = true;
     document.querySelectorAll('#theme-chips .seg-btn').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.themeVal === preference);
     });
@@ -91,9 +117,21 @@ const webAppManager = new WebAppManager({
   onChange: ({ visible, info }) => {
     const card = $('webapp-guide');
     if (!card) return;
-    card.classList.toggle('hidden', !visible);
-    if (!visible) return;
+    if (!visible) {
+      if (!card.classList.contains('hidden') && !prefersReducedMotion()) {
+        card.classList.add('is-dismissing');
+        setTimeout(() => {
+          card.classList.add('hidden');
+          card.classList.remove('is-dismissing');
+        }, 260);
+      } else {
+        card.classList.add('hidden');
+        card.classList.remove('is-dismissing');
+      }
+      return;
+    }
 
+    card.classList.remove('hidden', 'is-dismissing');
     $('webapp-guide-title').textContent = info.title;
     $('webapp-guide-desc').textContent = info.desc;
 
@@ -140,12 +178,23 @@ function formatDuration(totalSeconds) {
 
 function showToast(msg) {
   const el = $('toast');
+  if (!el) return;
   el.textContent = msg;
-  el.classList.remove('hidden');
+  el.classList.add('is-visible');
   if (uiState.toastTimerId) clearTimeout(uiState.toastTimerId);
   uiState.toastTimerId = setTimeout(() => {
-    el.classList.add('hidden');
-  }, 2000);
+    el.classList.remove('is-visible');
+    uiState.toastTimerId = null;
+  }, 2200);
+}
+
+function hideAutoNextIndicator() {
+  const hintEl = $('q-auto-next-hint');
+  const barEl = $('q-auto-next-bar');
+  const fillEl = $('q-auto-next-bar-fill');
+  if (hintEl) hintEl.classList.add('hidden');
+  if (barEl) barEl.classList.add('hidden');
+  if (fillEl) fillEl.classList.remove('is-draining');
 }
 
 function clearAutoNextTimer() {
@@ -153,6 +202,8 @@ function clearAutoNextTimer() {
     clearTimeout(uiState.autoNextTimerId);
     uiState.autoNextTimerId = null;
   }
+  uiState.autoNextPending = false;
+  hideAutoNextIndicator();
 }
 
 function clearExamTimer() {
@@ -164,33 +215,76 @@ function clearExamTimer() {
 
 function showView(name) {
   clearAutoNextTimer();
+  const prevView = uiState.currentView;
   Object.keys(views).forEach((key) => {
-    views[key].classList.toggle('hidden', key !== name);
+    const viewEl = views[key];
+    const isTarget = key === name;
+    viewEl.classList.toggle('hidden', !isTarget);
+    if (!isTarget) {
+      viewEl.classList.remove('is-entering');
+    }
   });
   uiState.currentView = name;
   window.scrollTo({ top: 0, behavior: 'auto' });
+
+  if (name !== 'loading' && prevView !== name) {
+    replayAnimation(views[name], 'is-entering');
+  }
 }
 
 function openModal(id) {
   const el = $(id);
-  if (el) el.classList.remove('hidden');
+  if (!el) return;
+  const pendingTimer = uiState.modalCloseTimers.get(id);
+  if (pendingTimer) {
+    clearTimeout(pendingTimer);
+    uiState.modalCloseTimers.delete(id);
+  }
+  el.classList.remove('hidden');
+  void el.offsetWidth;
+  el.classList.add('is-open');
 }
 
-function closeModal(id) {
+function closeModal(id, onAfterClose = null) {
   const el = $(id);
-  if (el) el.classList.add('hidden');
+  if (!el) {
+    if (typeof onAfterClose === 'function') onAfterClose();
+    return;
+  }
+  const pendingTimer = uiState.modalCloseTimers.get(id);
+  if (pendingTimer) {
+    clearTimeout(pendingTimer);
+    uiState.modalCloseTimers.delete(id);
+  }
+  el.classList.remove('is-open');
+
+  if (el.classList.contains('hidden')) {
+    if (typeof onAfterClose === 'function') onAfterClose();
+    return;
+  }
+
+  const delay = prefersReducedMotion() ? 0 : MODAL_CLOSE_MS;
+  const timer = setTimeout(() => {
+    el.classList.add('hidden');
+    uiState.modalCloseTimers.delete(id);
+    if (typeof onAfterClose === 'function') onAfterClose();
+  }, delay);
+  uiState.modalCloseTimers.set(id, timer);
 }
 
 function isAnyModalOpen() {
-  return Boolean(document.querySelector('.modal-backdrop:not(.hidden)'));
+  return Boolean(document.querySelector('.modal-backdrop.is-open'));
 }
 
 function closeAllModals() {
-  document.querySelectorAll('.modal-backdrop:not(.hidden)').forEach((el) => {
-    el.classList.add('hidden');
+  document.querySelectorAll('.modal-backdrop.is-open').forEach((el) => {
+    if (el.id === 'modal-lightbox') {
+      closeLightbox();
+    } else {
+      closeModal(el.id);
+    }
   });
   uiState.confirmCallback = null;
-  resetLightboxState();
 }
 
 function resetLightboxState() {
@@ -224,8 +318,8 @@ function openLightbox(src, caption = '图片预览', selectAction = null) {
 }
 
 function closeLightbox() {
-  closeModal('modal-lightbox');
-  resetLightboxState();
+  uiState.lightboxSelectCallback = null;
+  closeModal('modal-lightbox', resetLightboxState);
 }
 
 function toggleLightboxZoom() {
@@ -301,6 +395,16 @@ function computeBreakdown(questions) {
   return counts;
 }
 
+function updateScopeSummaryPill(draft) {
+  const categories = bank.getCategories();
+  const scopedTotal = getScopedQuestions(draft).length;
+  const selectedCatCount = categories.filter((cat) => isCategoryIncluded(cat.categoryId, draft)).length;
+  const pillEl = $('scope-summary-pill');
+  if (pillEl) {
+    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · 共 ${scopedTotal} 题`;
+  }
+}
+
 function renderScopeModalContent() {
   const reqEl = $('scope-required-list');
   const optEl = $('scope-optional-list');
@@ -308,17 +412,14 @@ function renderScopeModalContent() {
 
   const categories = bank.getCategories();
   const draft = uiState.draftOptionalScope || { ...(storage.getSetting('optionalCategories') || {}) };
-  const scopedTotal = getScopedQuestions(draft).length;
+  uiState.draftOptionalScope = draft;
 
   reqEl.innerHTML = '';
   optEl.innerHTML = '';
 
-  let selectedCatCount = 0;
-
   categories.forEach((cat, idx) => {
     const isReq = isCategoryRequired(cat.categoryId);
     const included = isCategoryIncluded(cat.categoryId, draft);
-    if (included) selectedCatCount += 1;
     const tCount = (cat.counts && cat.counts.total) || bank.getQuestionsByCategory(cat.categoryId).length;
     const shortName = cat.shortName || cat.category;
 
@@ -350,19 +451,22 @@ function renderScopeModalContent() {
         </span>
       `;
       const checkbox = row.querySelector('input[type="checkbox"]');
+      const metaEl = row.querySelector('.scope-opt-meta');
       checkbox.addEventListener('change', (e) => {
-        draft[cat.categoryId] = e.target.checked;
+        const checked = e.target.checked;
+        draft[cat.categoryId] = checked;
         uiState.draftOptionalScope = draft;
-        renderScopeModalContent();
+        row.classList.toggle('is-checked', checked);
+        if (metaEl) {
+          metaEl.textContent = `共 ${tCount} 题 · ${checked ? '将纳入刷题与模考范围' : '暂不纳入当前范围'}`;
+        }
+        updateScopeSummaryPill(draft);
       });
       optEl.appendChild(row);
     }
   });
 
-  const pillEl = $('scope-summary-pill');
-  if (pillEl) {
-    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · 共 ${scopedTotal} 题`;
-  }
+  updateScopeSummaryPill(draft);
 }
 
 function openScopeModal() {
@@ -916,6 +1020,11 @@ function renderQuizView() {
     ? normalizeSelected(sess.draftMulti[q.id])
     : [];
 
+  const gradeAnim =
+    uiState.pendingGradeFeedback && uiState.pendingGradeFeedback.questionId === q.id
+      ? uiState.pendingGradeFeedback
+      : null;
+
   const isImgOptions = hasOptionImages(q);
   const optionsEl = $('q-options');
   optionsEl.innerHTML = '';
@@ -929,17 +1038,27 @@ function renderQuizView() {
     const displayKey = q.type === 'judge' ? (key === 'T' ? '✓' : '✗') : key;
 
     let stateClass = '';
+    let animClass = '';
     const locked = isSubmitted && !isExam;
     if (locked) {
-      if (isKeyCorrect) stateClass = 'is-correct';
-      else if (isKeySelected && !isKeyCorrect) stateClass = 'is-wrong';
+      if (isKeyCorrect) {
+        stateClass = 'is-correct';
+        if (gradeAnim && (gradeAnim.isCorrect || isKeyCorrect)) {
+          animClass = 'anim-correct';
+        }
+      } else if (isKeySelected && !isKeyCorrect) {
+        stateClass = 'is-wrong';
+        if (gradeAnim && !gradeAnim.isCorrect) {
+          animClass = 'anim-wrong';
+        }
+      }
     } else if (isKeySelected) {
       stateClass = 'is-selected';
     }
 
     if (optImgSrc) {
       const card = document.createElement('div');
-      card.className = `option-card-img${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}`;
+      card.className = `option-card-img${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}${animClass ? ` ${animClass}` : ''}`;
       card.dataset.optKey = key;
 
       const selectLabel = locked
@@ -989,7 +1108,7 @@ function renderQuizView() {
 
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = `option-btn${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}`;
+    btn.className = `option-btn${isMultiple ? ' is-multi' : ''}${stateClass ? ` ${stateClass}` : ''}${animClass ? ` ${animClass}` : ''}`;
     btn.dataset.optKey = key;
     if (locked) btn.disabled = true;
 
@@ -1029,9 +1148,42 @@ function renderQuizView() {
     } else {
       expEl.classList.add('hidden');
     }
+
+    if (gradeAnim) {
+      replayAnimation(fbEl, 'anim-reveal');
+    }
+
+    const hintEl = $('q-auto-next-hint');
+    const barEl = $('q-auto-next-bar');
+    const fillEl = $('q-auto-next-bar-fill');
+    if (uiState.autoNextPending && rec.isCorrect) {
+      if (hintEl) hintEl.classList.remove('hidden');
+      if (barEl) barEl.classList.remove('hidden');
+      if (fillEl) {
+        fillEl.style.setProperty('--auto-next-duration', `${AUTO_NEXT_DELAY_MS}ms`);
+        fillEl.classList.remove('is-draining');
+        void fillEl.offsetWidth;
+        fillEl.classList.add('is-draining');
+      }
+    } else {
+      hideAutoNextIndicator();
+    }
   } else {
     fbEl.classList.add('hidden');
+    hideAutoNextIndicator();
   }
+
+  if (uiState.pendingQuestionTransition) {
+    const dirClass =
+      uiState.pendingQuestionTransition === 'next'
+        ? 'q-enter-next'
+        : uiState.pendingQuestionTransition === 'prev'
+        ? 'q-enter-prev'
+        : 'q-enter-jump';
+    replayAnimation($('question-card'), dirClass, ['q-enter-next', 'q-enter-prev', 'q-enter-jump']);
+    uiState.pendingQuestionTransition = null;
+  }
+  uiState.pendingGradeFeedback = null;
 
   $('btn-prev-q').disabled = sess.index === 0;
   const nextBtn = $('btn-next-q');
@@ -1111,16 +1263,25 @@ function gradeQuestion(q, selected) {
     }
   }
 
+  const shouldAutoNext = ok && storage.getSetting('autoNext') && sess.index < sess.questions.length - 1;
+  clearAutoNextTimer();
+  uiState.autoNextPending = shouldAutoNext;
+  uiState.pendingGradeFeedback = {
+    questionId: q.id,
+    isCorrect: ok,
+    selectedKeys: normalizeSelected(selected)
+  };
+
   renderQuizView();
 
-  if (ok && storage.getSetting('autoNext') && sess.index < sess.questions.length - 1) {
-    clearAutoNextTimer();
+  if (shouldAutoNext) {
     uiState.autoNextTimerId = setTimeout(() => {
+      uiState.autoNextTimerId = null;
+      uiState.autoNextPending = false;
       if (uiState.currentView === 'quiz' && uiState.session === sess && sess.index < sess.questions.length - 1) {
-        sess.index += 1;
-        renderQuizView();
+        navigateQuestion(1);
       }
-    }, 480);
+    }, AUTO_NEXT_DELAY_MS);
   }
 }
 
@@ -1131,6 +1292,7 @@ function navigateQuestion(delta) {
   const nextIdx = sess.index + delta;
   if (nextIdx < 0 || nextIdx >= sess.questions.length) return;
   sess.index = nextIdx;
+  uiState.pendingQuestionTransition = delta > 0 ? 'next' : 'prev';
   renderQuizView();
 }
 
@@ -1180,8 +1342,12 @@ function openAnswerSheet() {
     cell.textContent = String(idx + 1);
     cell.addEventListener('click', () => {
       clearAutoNextTimer();
+      const changed = sess.index !== idx;
       sess.index = idx;
       closeModal('modal-sheet');
+      if (changed) {
+        uiState.pendingQuestionTransition = 'jump';
+      }
       renderQuizView();
     });
     grid.appendChild(cell);
@@ -1277,7 +1443,7 @@ function renderSearchResults() {
 
         if (optImgSrc) {
           return `
-            <div class="search-opt search-opt-img-card ${isAns ? 'is-answer' : ''}">
+            <div class="search-opt search-opt-img-card ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
               <div class="search-opt-img-head">
                 <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
                 ${optText ? `<span>${highlightText(optText, keyword)}</span>` : ''}
@@ -1290,7 +1456,7 @@ function renderSearchResults() {
         }
 
         return `
-          <div class="search-opt ${isAns ? 'is-answer' : ''}">
+          <div class="search-opt ${isAns ? 'is-answer' : ''}" data-search-opt="${escapeHtml(k)}">
             <span class="search-opt-key">${escapeHtml(keyLabel)}</span>
             <span>${highlightText(optText, keyword)}</span>
           </div>
@@ -1299,11 +1465,14 @@ function renderSearchResults() {
       .join('');
 
     const expLabel = getExplanationLabel(q);
+    const answerBarHtml = `
+      <div class="search-answer-bar">
+        <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
+        ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
+      </div>
+    `;
     const answerBlockHtml = revealed
-      ? `<div class="search-answer-bar">
-           <div>正确答案：${escapeHtml(getCorrectAnswerText(q))}</div>
-           ${expText ? `<div class="search-exp"><span class="exp-label">${escapeHtml(expLabel)}：</span>${escapeHtml(expText)}</div>` : ''}
-         </div>`
+      ? answerBarHtml
       : `<button type="button" class="btn btn-glass search-reveal-btn" data-reveal-id="${escapeHtml(q.id)}">查看答案</button>`;
 
     item.innerHTML = `
@@ -1335,6 +1504,7 @@ function renderSearchResults() {
     favBtn.addEventListener('click', () => {
       const added = storage.toggleFavorite(q.id);
       favBtn.classList.toggle('is-active-fav', added);
+      replayAnimation(favBtn, 'anim-fav-pop');
       showToast(added ? '已加入收藏夹' : '已取消收藏');
     });
 
@@ -1342,7 +1512,16 @@ function renderSearchResults() {
     if (revealBtn) {
       revealBtn.addEventListener('click', () => {
         uiState.searchRevealed.add(q.id);
-        renderSearchResults();
+        item.querySelectorAll('[data-search-opt]').forEach((optEl) => {
+          if (correctKeys.includes(optEl.dataset.searchOpt)) {
+            optEl.classList.add('is-answer');
+          }
+        });
+        const tpl = document.createElement('div');
+        tpl.innerHTML = answerBarHtml.trim();
+        const barEl = tpl.firstElementChild;
+        revealBtn.replaceWith(barEl);
+        replayAnimation(barEl, 'anim-reveal');
       });
     }
 
@@ -1473,6 +1652,7 @@ function bindEvents() {
     if (!q) return;
     const added = storage.toggleFavorite(q.id);
     renderQuizView();
+    replayAnimation($('btn-toggle-fav'), 'anim-fav-pop');
     showToast(added ? '已加入收藏夹' : '已取消收藏');
   });
 
@@ -1497,6 +1677,7 @@ function bindEvents() {
       if (uiState.session.index >= uiState.session.questions.length) {
         uiState.session.index = uiState.session.questions.length - 1;
       }
+      uiState.pendingQuestionTransition = 'next';
       renderQuizView();
     }
   });
@@ -1666,7 +1847,7 @@ function bindEvents() {
         if (backdrop.id === 'modal-lightbox') {
           closeLightbox();
         } else {
-          backdrop.classList.add('hidden');
+          closeModal(backdrop.id);
         }
       }
     });
@@ -1692,7 +1873,7 @@ function handleKeyDown(e) {
   if (uiState.currentView !== 'quiz' || !uiState.session) return;
 
   if (isAnyModalOpen()) {
-    if (e.key.toLowerCase() === 'g' && !$('modal-sheet').classList.contains('hidden')) {
+    if (e.key.toLowerCase() === 'g' && $('modal-sheet').classList.contains('is-open')) {
       e.preventDefault();
       closeModal('modal-sheet');
     }
@@ -1720,6 +1901,7 @@ function handleKeyDown(e) {
     e.preventDefault();
     const added = storage.toggleFavorite(q.id);
     renderQuizView();
+    replayAnimation($('btn-toggle-fav'), 'anim-fav-pop');
     showToast(added ? '已加入收藏夹' : '已取消收藏');
     return;
   }

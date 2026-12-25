@@ -309,9 +309,15 @@
 
           <!-- 判题反馈区 -->
           <div id="q-feedback" class="feedback-box hidden" aria-live="polite">
-            <div id="q-feedback-head" class="feedback-head"></div>
+            <div class="feedback-head-row">
+              <div id="q-feedback-head" class="feedback-head"></div>
+              <span id="q-auto-next-hint" class="auto-next-hint hidden">即将跳下一题…</span>
+            </div>
             <div id="q-feedback-answer" class="feedback-answer"></div>
             <div id="q-feedback-explanation" class="feedback-explanation hidden"></div>
+            <div id="q-auto-next-bar" class="auto-next-bar hidden" aria-hidden="true">
+              <div id="q-auto-next-bar-fill" class="auto-next-bar-fill"></div>
+            </div>
           </div>
         </article>
 
@@ -565,7 +571,7 @@
           <div class="setting-row">
             <div>
               <div class="setting-name">答对自动跳下一题</div>
-              <div class="setting-desc">练习模式下选对后短暂停留并自动进入下一题</div>
+              <div class="setting-desc">练习模式下选对后停留约 1.2 秒，再平滑进入下一题</div>
             </div>
             <label class="switch-inline">
               <input id="setting-auto-next" type="checkbox">
@@ -666,7 +672,7 @@
     </div>
 
     <!-- 液态玻璃轻提示 Toast -->
-    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
   </div>
 
   <script type="module" src="./app.js"></script>
