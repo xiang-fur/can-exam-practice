@@ -8,7 +8,7 @@
  * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
 
-const CACHE_NAME = 'can-exam-practice-v5';
+const CACHE_NAME = 'can-exam-practice-v7';
 
 const PRECACHE_ASSETS = [
   './',

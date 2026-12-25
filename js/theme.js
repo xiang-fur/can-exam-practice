@@ -9,8 +9,8 @@
  */
 
 const THEME_COLORS = {
-  light: '#edf3fb',
-  dark: '#090e1a'
+  light: '#f7f5f0',
+  dark: '#121210'
 };
 
 export class ThemeManager {
