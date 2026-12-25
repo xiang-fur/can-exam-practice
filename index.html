@@ -94,6 +94,12 @@
               <button id="btn-theme-home" type="button" class="glass-icon-btn" aria-label="切换深浅色主题" title="切换主题">
                 <span class="theme-icon" aria-hidden="true"></span>
               </button>
+              <button id="btn-open-scope" type="button" class="glass-icon-btn" aria-label="题库范围选择" title="题库范围">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </button>
               <button id="btn-open-settings" type="button" class="glass-icon-btn" aria-label="设置与数据管理" title="设置">
                 <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <circle cx="12" cy="12" r="3"></circle>
@@ -148,17 +154,6 @@
             <button id="btn-install-webapp" type="button" class="btn btn-primary btn-sm">立即添加到主屏幕</button>
           </div>
         </aside>
-
-        <!-- 题库范围选择 -->
-        <section class="glass-card scope-card" aria-label="题库范围选择">
-          <div class="scope-header">
-            <h2 class="section-title">题库范围选择</h2>
-            <span id="scope-summary-pill" class="scope-summary-pill">已选 7 / 7 个题库</span>
-          </div>
-          <div id="scope-required-list" class="scope-required-list" aria-label="必选题库"></div>
-          <div id="scope-optional-list" class="scope-optional-list" aria-label="可选题库"></div>
-          <p class="scope-note">练习题库一、二、三、四、五为每个考生都要学习的内容，有6，7区的要学习《控制区通行证机坪飞行区专项安全知识》，申请引领人资质需要学习引领人的题。</p>
-        </section>
 
         <!-- 快捷刷题模式 -->
         <section class="section-block" aria-label="刷题模式">
@@ -599,6 +594,36 @@
               <button id="btn-clear-favorites" type="button" class="btn btn-outline-danger btn-block">清空收藏夹</button>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 题库范围选择弹窗（首次打开默认弹出，保存后不主动弹出） -->
+    <div id="modal-scope" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="scope-modal-title">
+      <div class="glass-modal modal-dialog">
+        <div class="modal-header modal-header-centered">
+          <span class="modal-header-spacer" aria-hidden="true"></span>
+          <h3 id="scope-modal-title" class="modal-title">题库范围选择</h3>
+          <button type="button" class="glass-icon-btn modal-close" data-close="modal-scope" aria-label="关闭">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+        <div class="modal-body form-stack">
+          <div class="scope-modal-summary">
+            <span id="scope-summary-pill" class="scope-summary-pill">已选 7 / 7 个题库 · 535 题</span>
+          </div>
+          <div class="form-group">
+            <div class="form-label">必选题库（默认锁定）</div>
+            <div id="scope-required-list" class="scope-required-list" aria-label="必选题库"></div>
+          </div>
+          <div class="form-group">
+            <div class="form-label">可选题库（按申办资质勾选）</div>
+            <div id="scope-optional-list" class="scope-optional-list" aria-label="可选题库"></div>
+          </div>
+          <p class="scope-note">练习题库一、二、三、四、五为每个考生都要学习的内容，有6，7区的要学习《控制区通行证机坪飞行区专项安全知识》，申请引领人资质需要学习引领人的题。</p>
+        </div>
+        <div class="modal-footer modal-footer-row">
+          <button id="btn-save-scope" type="button" class="btn btn-primary btn-block">保存范围</button>
         </div>
       </div>
     </div>

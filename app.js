@@ -47,6 +47,7 @@ const uiState = {
   toastTimerId: null,
   confirmCallback: null,
   lightboxSelectCallback: null,
+  draftOptionalScope: null,
   searchRevealed: new Set(),
   lastFilteredQuestions: []
 };
@@ -258,6 +259,11 @@ async function initData() {
     updateExamCustomMax();
     renderHome();
     showView('home');
+
+    // 首次打开时默认弹出题库范围选择弹窗，保存后不再主动弹出
+    if (!storage.getSetting('scopeConfigured')) {
+      openScopeModal();
+    }
   } catch (err) {
     console.error('加载题库失败:', err);
     const isFileProto = window.location.protocol === 'file:';
@@ -269,29 +275,20 @@ async function initData() {
 }
 
 // =========================================================================
-// 题库范围选择（1～5 必选，6～7 可选并持久化到 localStorage）
+// 题库范围选择（1～5 必选，6～7 可选，独立弹窗保存并持久化）
 // =========================================================================
 function isCategoryRequired(categoryId) {
   return REQUIRED_CATEGORY_IDS.has(categoryId);
 }
 
-function isCategoryIncluded(categoryId) {
+function isCategoryIncluded(categoryId, optMapOverride = null) {
   if (isCategoryRequired(categoryId)) return true;
-  const optMap = storage.getSetting('optionalCategories') || {};
+  const optMap = optMapOverride || storage.getSetting('optionalCategories') || {};
   return optMap[categoryId] !== false;
 }
 
-function setOptionalCategoryIncluded(categoryId, included) {
-  if (isCategoryRequired(categoryId)) return;
-  const current = { ...(storage.getSetting('optionalCategories') || {}) };
-  current[categoryId] = Boolean(included);
-  storage.setSetting('optionalCategories', current);
-  updateExamCustomMax();
-  renderHome();
-}
-
-function getScopedQuestions() {
-  return bank.getAllQuestions().filter((q) => isCategoryIncluded(q.categoryId));
+function getScopedQuestions(optMapOverride = null) {
+  return bank.getAllQuestions().filter((q) => isCategoryIncluded(q.categoryId, optMapOverride));
 }
 
 function computeBreakdown(questions) {
@@ -304,10 +301,14 @@ function computeBreakdown(questions) {
   return counts;
 }
 
-function renderScopeSelector(categories, scopedTotal) {
+function renderScopeModalContent() {
   const reqEl = $('scope-required-list');
   const optEl = $('scope-optional-list');
   if (!reqEl || !optEl) return;
+
+  const categories = bank.getCategories();
+  const draft = uiState.draftOptionalScope || { ...(storage.getSetting('optionalCategories') || {}) };
+  const scopedTotal = getScopedQuestions(draft).length;
 
   reqEl.innerHTML = '';
   optEl.innerHTML = '';
@@ -316,7 +317,7 @@ function renderScopeSelector(categories, scopedTotal) {
 
   categories.forEach((cat, idx) => {
     const isReq = isCategoryRequired(cat.categoryId);
-    const included = isCategoryIncluded(cat.categoryId);
+    const included = isCategoryIncluded(cat.categoryId, draft);
     if (included) selectedCatCount += 1;
     const tCount = (cat.counts && cat.counts.total) || bank.getQuestionsByCategory(cat.categoryId).length;
     const shortName = cat.shortName || cat.category;
@@ -341,7 +342,7 @@ function renderScopeSelector(categories, scopedTotal) {
             <span class="scope-tag scope-tag-opt">可选</span>
             ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
           </div>
-          <div class="scope-opt-meta">共 ${tCount} 题 · ${included ? '已纳入刷题与模考范围' : '未纳入当前范围'}</div>
+          <div class="scope-opt-meta">共 ${tCount} 题 · ${included ? '将纳入刷题与模考范围' : '暂不纳入当前范围'}</div>
         </div>
         <span class="switch-inline scope-switch">
           <input type="checkbox" ${included ? 'checked' : ''} data-scope-cat="${escapeHtml(cat.categoryId)}">
@@ -350,7 +351,9 @@ function renderScopeSelector(categories, scopedTotal) {
       `;
       const checkbox = row.querySelector('input[type="checkbox"]');
       checkbox.addEventListener('change', (e) => {
-        setOptionalCategoryIncluded(cat.categoryId, e.target.checked);
+        draft[cat.categoryId] = e.target.checked;
+        uiState.draftOptionalScope = draft;
+        renderScopeModalContent();
       });
       optEl.appendChild(row);
     }
@@ -358,8 +361,26 @@ function renderScopeSelector(categories, scopedTotal) {
 
   const pillEl = $('scope-summary-pill');
   if (pillEl) {
-    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · ${scopedTotal} 题`;
+    pillEl.textContent = `已选 ${selectedCatCount} / ${categories.length} 个题库 · 共 ${scopedTotal} 题`;
   }
+}
+
+function openScopeModal() {
+  uiState.draftOptionalScope = { ...(storage.getSetting('optionalCategories') || {}) };
+  renderScopeModalContent();
+  openModal('modal-scope');
+}
+
+function saveScopeModal() {
+  const nextScope = uiState.draftOptionalScope || { ...(storage.getSetting('optionalCategories') || {}) };
+  storage.setSetting('optionalCategories', nextScope);
+  storage.setSetting('scopeConfigured', true);
+  uiState.draftOptionalScope = null;
+  updateExamCustomMax();
+  renderHome();
+  closeModal('modal-scope');
+  const total = getScopedQuestions().length;
+  showToast(`已保存题库范围（共 ${total} 题）`);
 }
 
 // =========================================================================
@@ -400,9 +421,8 @@ function renderHome() {
   $('badge-wrong-count').textContent = String(storage.getWrongIds().length);
   $('badge-fav-count').textContent = String(storage.getFavoriteIds().length);
 
-  renderScopeSelector(categories, scopedQuestions.length);
-
-  $('category-count-hint').textContent = `共 ${categories.length} 个分类`;
+  const includedCount = categories.filter((c) => isCategoryIncluded(c.categoryId)).length;
+  $('category-count-hint').textContent = `已纳入 ${includedCount} / ${categories.length} 个分类`;
 
   const listEl = $('category-list');
   listEl.innerHTML = '';
@@ -420,6 +440,27 @@ function renderHome() {
 
     const card = document.createElement('div');
     card.className = `glass-card cat-card${included ? '' : ' is-excluded'}`;
+
+    if (!included) {
+      // 未纳入当前范围：不显示进度与刷题按钮，且不可点击进入
+      card.setAttribute('aria-disabled', 'true');
+      card.innerHTML = `
+        <div class="cat-card-top cat-card-top-excluded">
+          <div class="cat-title-col">
+            <div class="cat-name-row">
+              <span class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</span>
+              <span class="scope-tag scope-tag-opt">可选</span>
+              ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
+              <span class="scope-tag scope-tag-excluded">未纳入当前范围</span>
+            </div>
+            <div class="cat-counts">单选 ${sCount} · 判断 ${jCount} · 共 ${tCount} 题</div>
+          </div>
+        </div>
+      `;
+      listEl.appendChild(card);
+      return;
+    }
+
     card.innerHTML = `
       <div class="cat-card-top">
         <div class="cat-title-col">
@@ -427,7 +468,6 @@ function renderHome() {
             <span class="cat-name">${idx + 1}. ${escapeHtml(cat.shortName || cat.category)}</span>
             <span class="scope-tag ${isReq ? 'scope-tag-req' : 'scope-tag-opt'}">${isReq ? '必选' : '可选'}</span>
             ${cat.hasImages ? '<span class="scope-tag scope-tag-img">图文</span>' : ''}
-            ${included ? '' : '<span class="scope-tag scope-tag-excluded">未纳入当前范围</span>'}
           </div>
           <div class="cat-counts">单选 ${sCount} · 判断 ${jCount} · 共 ${tCount} 题</div>
         </div>
@@ -518,6 +558,9 @@ function startRandomAll() {
 }
 
 async function startCategoryPractice(catMeta, isRandom) {
+  if (!isCategoryIncluded(catMeta.categoryId)) {
+    return;
+  }
   const qs = await bank.loadCategory(catMeta.categoryId);
   if (!qs || qs.length === 0) {
     showToast('该分类暂无题目');
@@ -1530,6 +1573,9 @@ function bindEvents() {
       questions: uiState.lastFilteredQuestions.slice()
     });
   });
+
+  $('btn-open-scope').addEventListener('click', openScopeModal);
+  $('btn-save-scope').addEventListener('click', saveScopeModal);
 
   $('btn-open-settings').addEventListener('click', () => {
     $('setting-auto-next').checked = storage.getSetting('autoNext');

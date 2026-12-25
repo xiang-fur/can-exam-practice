@@ -23,6 +23,7 @@ export class ExamStorage {
         removeWrongOnCorrect: true,
         theme: 'system',
         webappGuideDismissed: false,
+        scopeConfigured: false,
         optionalCategories: {
           cat6: true,
           cat7: true
@@ -57,6 +58,7 @@ export class ExamStorage {
               ? parsed.settings.theme
               : 'system',
           webappGuideDismissed: Boolean(parsed && parsed.settings && parsed.settings.webappGuideDismissed),
+          scopeConfigured: Boolean(parsed && parsed.settings && parsed.settings.scopeConfigured),
           optionalCategories: {
             cat6: typeof savedOptional.cat6 === 'boolean' ? savedOptional.cat6 : true,
             cat7: typeof savedOptional.cat7 === 'boolean' ? savedOptional.cat7 : true,
