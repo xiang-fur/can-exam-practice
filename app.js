@@ -963,11 +963,13 @@ function finalizeExam() {
       };
       if (ok) {
         correctCount += 1;
+        syncExamAnswerToProgress(sess, q, savedSel);
       } else {
         wrongCount += 1;
         storage.addWrong(q.id);
+        // 考试答错时，即使刷题时曾答对，也算作错误并覆盖进度记录
+        storage.recordAnswer(q.id, savedSel, false);
       }
-      syncExamAnswerToProgress(sess, q, savedSel);
     }
   });
 
