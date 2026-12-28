@@ -43,6 +43,7 @@ import {
   gradeAndRecordExamSession
 } from './js/exam-rules.js';
 import { OverlayManager } from './js/overlays.js';
+import { renderCheatsheetView, bindCheatsheetNavigation } from './js/cheatsheet.js';
 
 const SEARCH_PAGE_SIZE = 30;
 
@@ -85,7 +86,8 @@ const views = {
   home: $('home-view'),
   quiz: $('quiz-view'),
   result: $('exam-result-view'),
-  search: $('search-view')
+  search: $('search-view'),
+  cheatsheet: $('cheatsheet-view')
 };
 
 const i18n = new I18nManager({
@@ -113,6 +115,7 @@ const i18n = new I18nManager({
       else if (uiState.currentView === 'quiz') renderQuizView();
       else if (uiState.currentView === 'result') renderExamResult();
       else if (uiState.currentView === 'search') renderSearchResults();
+      else if (uiState.currentView === 'cheatsheet') renderCheatsheet();
       if ($('modal-scope') && $('modal-scope').classList.contains('is-open')) {
         renderScopeModalContent();
       }
@@ -1609,6 +1612,26 @@ function handleResetCurrentProgress() {
 }
 
 // =========================================================================
+// 易混淆考点速记视图
+// =========================================================================
+function renderCheatsheet() {
+  const tocEl = $('cheatsheet-toc');
+  const contentEl = $('cheatsheet-content');
+  renderCheatsheetView({
+    tocEl,
+    contentEl,
+    isCategoryIncluded: (catId) => isCategoryIncluded(catId),
+    t
+  });
+  bindCheatsheetNavigation(tocEl);
+}
+
+function openCheatsheetView() {
+  renderCheatsheet();
+  showView('cheatsheet');
+}
+
+// =========================================================================
 // 事件绑定与键盘快捷键
 // =========================================================================
 function bindEvents() {
@@ -1621,7 +1644,7 @@ function bindEvents() {
     webAppManager.promptInstall();
   });
 
-  ['btn-theme-home', 'btn-theme-quiz', 'btn-theme-result', 'btn-theme-search'].forEach((id) => {
+  ['btn-theme-home', 'btn-theme-quiz', 'btn-theme-result', 'btn-theme-search', 'btn-theme-cheatsheet'].forEach((id) => {
     $(id).addEventListener('click', () => {
       const { effective } = themeManager.toggleQuick();
       showToast(effective === 'dark' ? t('toast.themeDark') : t('toast.themeLight'));
@@ -1634,6 +1657,18 @@ function bindEvents() {
   $('btn-mode-wrong').addEventListener('click', startWrongBook);
   $('btn-mode-favorite').addEventListener('click', startFavorites);
   $('btn-mode-search').addEventListener('click', openSearchView);
+  $('btn-mode-cheatsheet').addEventListener('click', openCheatsheetView);
+
+  $('btn-cheatsheet-back').addEventListener('click', () => {
+    renderHome();
+    showView('home');
+  });
+  $('btn-cheatsheet-top').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  $('btn-cheatsheet-exam').addEventListener('click', () => {
+    openModal('modal-exam-config');
+  });
 
   $('btn-quiz-back').addEventListener('click', goHomeFromQuiz);
   $('btn-prev-q').addEventListener('click', () => navigateQuestion(-1));

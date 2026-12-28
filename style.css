@@ -3267,6 +3267,377 @@ mark {
 }
 
 /* ==========================================================================
+   考前易混淆考点速记入口与杂志化阅读视图（全左对齐）
+   ========================================================================== */
+.mode-card-wide {
+  grid-column: 1 / -1;
+  min-height: 0;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 18px;
+}
+
+.mode-wide-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  flex: 1;
+}
+
+.mode-wide-main .mode-icon {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.mode-wide-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.mode-wide-chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform 0.22s var(--ease-spring), color var(--dur-fast) ease;
+}
+
+@media (hover: hover) {
+  .mode-card-wide:hover .mode-wide-chevron {
+    color: var(--text);
+    transform: translateX(2px);
+  }
+}
+
+.cheatsheet-main {
+  padding-top: 20px;
+  padding-bottom: calc(56px + env(safe-area-inset-bottom));
+  flex: 1;
+}
+
+.cs-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cs-toc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1;
+  transition:
+    background-color var(--dur-fast) ease,
+    border-color var(--dur-fast) ease,
+    color var(--dur-fast) ease,
+    transform 0.2s var(--ease-spring);
+}
+
+.cs-toc-num {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (hover: hover) {
+  .cs-toc-pill:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+}
+
+.cs-toc-pill:active {
+  transform: scale(0.97);
+}
+
+.cs-toc-pill.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-text);
+}
+
+.cs-toc-pill.is-active .cs-toc-num {
+  color: var(--primary-text);
+  opacity: 0.72;
+}
+
+.cs-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cs-section {
+  scroll-margin-top: 84px;
+  padding: 22px 20px;
+  text-align: left;
+}
+
+.cs-section-head {
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cs-section-kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cs-section-num {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-scope-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: var(--radius-xs);
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+}
+
+.cs-scope-tag.is-included {
+  background: var(--correct-bg);
+  border-color: var(--correct-border);
+  color: var(--correct);
+}
+
+.cs-scope-tag.is-excluded {
+  background: var(--surface-subtle);
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+
+.cs-section-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.38;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.cs-section-sub {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.cs-section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cs-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cs-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13.5px;
+  line-height: 1.56;
+}
+
+.cs-table thead th {
+  padding: 8px 10px 10px 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+.cs-table tbody td {
+  padding: 11px 10px 11px 0;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  color: var(--text-secondary);
+}
+
+.cs-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cs-table td.cs-col-key {
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-table th:last-child,
+.cs-table td:last-child {
+  padding-right: 0;
+}
+
+.cs-callout {
+  padding: 14px 16px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  background: var(--surface-subtle);
+  text-align: left;
+}
+
+.cs-callout.is-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  border-left-color: var(--warn);
+}
+
+.cs-callout.is-danger {
+  background: var(--wrong-bg);
+  border-color: var(--wrong-border);
+  border-left-color: var(--wrong-solid);
+}
+
+.cs-callout.is-accent {
+  background: var(--accent-soft);
+  border-color: var(--border-strong);
+  border-left-color: var(--accent);
+}
+
+.cs-callout-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  margin-bottom: 5px;
+}
+
+.cs-callout.is-warn .cs-callout-label {
+  color: var(--warn);
+}
+
+.cs-callout.is-danger .cs-callout-label {
+  color: var(--wrong);
+}
+
+.cs-callout.is-accent .cs-callout-label {
+  color: var(--accent);
+}
+
+.cs-callout-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.64;
+  color: var(--text);
+}
+
+.cs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cs-list-item {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cs-list-item:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.cs-list-lead {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.cs-list-text {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.cs-phone-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.cs-phone-card {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-base);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cs-phone-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.cs-phone-num {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-phone-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.cs-bottom-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ==========================================================================
    自适应多比例响应式布局（拖动窗口/旋转屏幕即时动态更新，不中断刷题）
    ========================================================================== */
 
@@ -3333,6 +3704,18 @@ mark {
 
   .result-actions .btn {
     flex: 1 1 180px;
+  }
+
+  .cs-phone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cs-bottom-actions {
+    flex-direction: row;
+  }
+
+  .cs-bottom-actions .btn {
+    flex: 1;
   }
 
   .modal-backdrop {
@@ -3411,6 +3794,11 @@ mark {
     padding: 20px;
   }
 
+  .mode-card-wide {
+    min-height: 0;
+    padding: 18px 22px;
+  }
+
   /* 分类目录升级为杂志感双栏排布 */
   .category-list {
     display: grid;
@@ -3424,14 +3812,25 @@ mark {
     padding-top: 6px;
   }
 
-  /* 刷题页保持舒适阅读行宽，避免超宽行影响阅读节奏 */
+  /* 刷题页与考点速记保持舒适阅读行宽，避免超宽行影响阅读节奏 */
   .quiz-helper-bar,
   .question-card,
   .shortcut-hint,
-  .quiz-footer-inner {
+  .quiz-footer-inner,
+  .cs-toc,
+  .cs-content,
+  .cs-bottom-actions {
     max-width: 840px;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .cs-section {
+    padding: 28px 30px;
+  }
+
+  .cs-phone-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   /* 搜题/背题卡片在宽屏下自动变为双栏杂志网格 */
@@ -3469,7 +3868,10 @@ mark {
   .quiz-helper-bar,
   .question-card,
   .shortcut-hint,
-  .quiz-footer-inner {
+  .quiz-footer-inner,
+  .cs-toc,
+  .cs-content,
+  .cs-bottom-actions {
     max-width: 880px;
   }
 

@@ -225,6 +225,19 @@
               <span class="mode-card-title" data-i18n="home.mode.favorite">收藏夹</span>
               <span class="mode-card-desc" data-i18n="home.mode.favoriteDesc">随时回顾重点题目</span>
             </button>
+
+            <button id="btn-mode-cheatsheet" type="button" class="glass-card mode-card mode-card-wide">
+              <div class="mode-wide-main">
+                <span class="mode-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path><line x1="8" y1="7" x2="16" y2="7"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+                <div class="mode-wide-copy">
+                  <span class="mode-card-title" data-i18n="home.mode.cheatsheet">易混淆考点速记</span>
+                  <span class="mode-card-desc" data-i18n="home.mode.cheatsheetDesc">区域代码 · 记分阶梯 · 应急电话 · 四条跑道口诀</span>
+                </div>
+              </div>
+              <svg class="mode-wide-chevron" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
           </div>
         </section>
 
@@ -482,6 +495,39 @@
 
       <main class="container search-main">
         <div id="search-results" class="search-results"></div>
+      </main>
+    </section>
+
+    <!-- 易混淆考点速记视图 -->
+    <section id="cheatsheet-view" class="view hidden">
+      <header class="floating-header-wrap">
+        <div class="container">
+          <div class="glass-bar quiz-header-inner header-centered">
+            <button id="btn-cheatsheet-back" type="button" class="glass-icon-btn" data-i18n-aria="aria.backHome" aria-label="返回首页">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <div class="quiz-title-wrap">
+              <div class="quiz-title" data-i18n="cheatsheet.title">易混淆考点速记</div>
+              <div class="quiz-subtitle" data-i18n="cheatsheet.subtitle">2025 题库高频坑点与口诀 · 7 大专题</div>
+            </div>
+            <div class="quiz-header-right">
+              <button id="btn-theme-cheatsheet" type="button" class="glass-icon-btn" data-i18n-aria="aria.toggleTheme" aria-label="切换主题">
+                <span class="theme-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container cheatsheet-main">
+        <nav id="cheatsheet-toc" class="cs-toc" aria-label="考点目录"></nav>
+        <div id="cheatsheet-content" class="cs-content"></div>
+        <div class="cs-bottom-actions">
+          <button id="btn-cheatsheet-top" type="button" class="btn btn-glass" data-i18n="cheatsheet.backTop">回到顶部</button>
+          <button id="btn-cheatsheet-exam" type="button" class="btn btn-primary" data-i18n="cheatsheet.startExam">去模拟考试检验</button>
+        </div>
       </main>
     </section>
 
